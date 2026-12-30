@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "E37B988",
+  "sig": "5d282499195b07fcd22c",
+  "en": "Kill Ii Naosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B998",
+  "sig": "e0179855cd3ad59988b2",
+  "en": "Melee",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B9A0",
+  "sig": "5c49578e396dba24039e",
+  "en": "Kill the VIP",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B9B0",
+  "sig": "44a9f87524502efe37ff",
+  "en": "Kill Official",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B9C0",
+  "sig": "1108c5d47b7c2a4617ee",
+  "en": "Kill a Traitor",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B9D0",
+  "sig": "c9a5d2cce127e64e9de9",
+  "en": "Trade Advocate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B9E0",
+  "sig": "ab7fed195465ce75e3db",
+  "en": "Foreign Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B9F0",
+  "sig": "d61e24d33ebeafb7b520",
+  "en": "Repel Ronin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA00",
+  "sig": "71b463ccf6a8bf807105",
+  "en": "Wipe Out Ronin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA10",
+  "sig": "b69e18c2c8df7d53c41d",
+  "en": "Stop the Riot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA20",
+  "sig": "42c7075691cc2a8d16c2",
+  "en": "Free-for-All",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA28",
+  "sig": "1dafeca75257cb85d847",
+  "en": "Sparring",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA38",
+  "sig": "15ee0af295afbd4a327c",
+  "en": "Secret Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA48",
+  "sig": "24418939f46287c14170",
+  "en": "Kill Yoshida",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA58",
+  "sig": "32301f1640694c56aa91",
+  "en": "Scout Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA68",
+  "sig": "66c81948c65040c441e6",
+  "en": "Tail a Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA78",
+  "sig": "cba3de2691af85f402c6",
+  "en": "Guard an Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA88",
+  "sig": "0df4181d5df7d7609ca2",
+  "en": "Shogunate Spy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BA98",
+  "sig": "8b1fbd53c3a03878abb2",
+  "en": "Repel Outlaws",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BAA8",
+  "sig": "a9156b04bf0f2cfb83bf",
+  "en": "Kill the Spy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BAB8",
+  "sig": "47b5a232e17223564085",
+  "en": "Guard the VIP",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BAC8",
+  "sig": "d44f7ea641e992f76c32",
+  "en": "Kill Inoue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BAD8",
+  "sig": "2ec6b7711333e2eec40a",
+  "en": "Kill Honma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BAE8",
+  "sig": "c8b39e6f29f5c66cbd4a",
+  "en": "Katsu's Estate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BAF8",
+  "sig": "7cd89b327d28538c872f",
+  "en": "Join Kiheitai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB08",
+  "sig": "d8465bcacc82c8b1f5b3",
+  "en": "Decoy Duty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB10",
+  "sig": "82e8623337d126013a3d",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB20",
+  "sig": "ed510435ce968295f492",
+  "en": "Win Them Over",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB30",
+  "sig": "64a189b48bf97ca86170",
+  "en": "Night Watch",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB40",
+  "sig": "9231cb6f0c2fcda722a0",
+  "en": "Guard Katsura",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB58",
+  "sig": "74721143428968cd7652",
+  "en": "Fight Busshoji",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB68",
+  "sig": "71b6140fa2252edf1282",
+  "en": "Choshu Marches",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB78",
+  "sig": "8d83c9cf01b51f6b61d6",
+  "en": "Hold the Line",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB88",
+  "sig": "727e6ef8e690d69b6fdf",
+  "en": "Duel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BB90",
+  "sig": "dab5ae77d696974f4aef",
+  "en": "Force a Path",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBA0",
+  "sig": "81512d63006ca13abf72",
+  "en": "Stop Hardliners",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBB0",
+  "sig": "0c4eb0ac7ccba933c0c4",
+  "en": "Hold Out",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBB8",
+  "sig": "3641b32e44d8e8ccc0ee",
+  "en": "Break the Line",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBC8",
+  "sig": "e155d8ae0106f7ca477e",
+  "en": "Train Recruits",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBD8",
+  "sig": "5ec47eb5b8e21fb57812",
+  "en": "Takasugi Rises",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBE8",
+  "sig": "6b6d62a6be64adb53500",
+  "en": "Rout Hardliners",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BBF8",
+  "sig": "587517038c3dd0defd85",
+  "en": "Defend Nomizu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC08",
+  "sig": "8ae4a5e0ee6b91c98fc7",
+  "en": "Scout the Camp",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC18",
+  "sig": "bc6284ed53bd23fa1a0a",
+  "en": "Hunt the Ronin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC28",
+  "sig": "b90b410408f6db22be8d",
+  "en": "Search a Shop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC38",
+  "sig": "2b8233b90e58247cad29",
+  "en": "Hunt the Killer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC48",
+  "sig": "5a7fd6bc4e4bf0d291a7",
+  "en": "Free an Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC58",
+  "sig": "1ee118e817c110dbb1bb",
+  "en": "Rescue Akane",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC68",
+  "sig": "7a749e8764c46d957aba",
+  "en": "Guard Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC78",
+  "sig": "a58f47ce77367a137261",
+  "en": "Guard the Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC88",
+  "sig": "084ec4e72d99f7d5a0fc",
+  "en": "Shogunal Army",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BC98",
+  "sig": "2d2e3ab9c50985d50332",
+  "en": "Repel Kishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BCA8",
+  "sig": "83e9289765ca0a6b855a",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BCB8",
+  "sig": "54a8bfea99e850d4ef78",
+  "en": "Drive Off Ronin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BCC8",
+  "sig": "6be407f5ee14564bedc6",
+  "en": "Guard Saigo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BCD8",
+  "sig": "6b439fd28f44716705e4",
+  "en": "Defeat Miura",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BCE8",
+  "sig": "1619a953427d5d12bbd9",
+  "en": "Rout Old Army",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BCF8",
+  "sig": "314a079f17a786c04a0e",
+  "en": "Join Roshigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD08",
+  "sig": "c976df5539c1b0f9b353",
+  "en": "Hunt Outlaws",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD18",
+  "sig": "fcd3171f452df0432e13",
+  "en": "Repel Outlaws",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD28",
+  "sig": "02d55f22f118cef074d4",
+  "en": "Ask Around",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD38",
+  "sig": "3dd1cd759c297a623991",
+  "en": "Purge Tonouchi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD48",
+  "sig": "6a4fe07af6de0dac6e55",
+  "en": "Curb Outlaws",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD58",
+  "sig": "43896508af15c7940bd1",
+  "en": "Fake Roshigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD68",
+  "sig": "4770f70fb39e1ea77c85",
+  "en": "Purge Serizawa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD78",
+  "sig": "9b42cc3b41864453f420",
+  "en": "Assassination",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD80",
+  "sig": "05a3ecf2bb0c2a5bad78",
+  "en": "Disguised Ronin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BD90",
+  "sig": "bcaae0cbd72335cd0ca2",
+  "en": "Arrest Ronin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BDA0",
+  "sig": "239e9a2c4ed107bcdd56",
+  "en": "Impostors",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BDB0",
+  "sig": "f11aef1b36906778b12b",
+  "en": "Arrest Masuya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BDC0",
+  "sig": "143d7ec49c9400ffd356",
+  "en": "Search Ikedaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BDD0",
+  "sig": "dc2d6b19645e019d9f21",
+  "en": "Shikokuya Hunt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BDE0",
+  "sig": "dbcbc08dd8d1073215c5",
+  "en": "Repel Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BDF0",
+  "sig": "3beba078d985d9ba3efd",
+  "en": "Stop the Killer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE00",
+  "sig": "a9b198c2339a37bcb1cc",
+  "en": "Ambush Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE10",
+  "sig": "7537ac174f29d32285ef",
+  "en": "Arrest Sasaki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE20",
+  "sig": "f7080017ded9a590d540",
+  "en": "Defeat Suzuki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE30",
+  "sig": "c21100c81900f42db0a0",
+  "en": "Chase Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE40",
+  "sig": "4c4579f59dcd718cd12b",
+  "en": "Search the Town",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE50",
+  "sig": "e8c9892ea59cee285998",
+  "en": "Win Him Over",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE60",
+  "sig": "228b53f881acc949736a",
+  "en": "Escort Akane",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE70",
+  "sig": "1f99a4b3ee1633bc17ff",
+  "en": "Arrest Osawa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE80",
+  "sig": "c164dd03c11f398268f3",
+  "en": "Patrol Town",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BE90",
+  "sig": "5618139ecf97045a85c3",
+  "en": "Ambush Ito",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BEA0",
+  "sig": "e9d41f6545d2ba29b44a",
+  "en": "Rescue an Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BEB0",
+  "sig": "27c88fb5c6eadb6ed25d",
+  "en": "Inspect Town",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BEC0",
+  "sig": "50c6d5571eaebbcf2d54",
+  "en": "Guard Miura",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BED0",
+  "sig": "eabd8258554bd357fb3b",
+  "en": "Satsuma Manor",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BEE0",
+  "sig": "65b3f1ee3d8a67dada9f",
+  "en": "Crush Rebels",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BEF0",
+  "sig": "1cb8dbb6b6048817eb92",
+  "en": "Rout Commander",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF00",
+  "sig": "8982bc7615ead06f6d83",
+  "en": "Repel New Army",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF10",
+  "sig": "49a1943ffbe59175782b",
+  "en": "Intercept Army",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF20",
+  "sig": "31bc2e08d8324aa9626f",
+  "en": "Futamataguchi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF30",
+  "sig": "5274cab3f32dd65f0543",
+  "en": "Hold Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF40",
+  "sig": "cb22d3260db504acbd92",
+  "en": "Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF58",
+  "sig": "ce8e853f847fb1fe59c7",
+  "en": "Encounter",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF60",
+  "sig": "fbe2ce37fcdde9c89a0f",
+  "en": "Satcho Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF70",
+  "sig": "65d00bf4e47421d8c379",
+  "en": "Flee Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF80",
+  "sig": "f9f706c2fa7c91607b65",
+  "en": "Omiya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BF90",
+  "sig": "15ba881c9a9e0eb26f17",
+  "en": "Loyal Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BFA0",
+  "sig": "068daac4b1a8433a83fd",
+  "en": "Guard Katsu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BFB0",
+  "sig": "3c26ae8e8af1871579d7",
+  "en": "Fencing Meet",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BFC0",
+  "sig": "43f89a13d3821cbbb870",
+  "en": "Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BFD0",
+  "sig": "a24bc3decec10cce2e9e",
+  "en": "Flee Yoshidaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BFE0",
+  "sig": "6ea590bac90b5b2d1166",
+  "en": "Burn Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37BFF8",
+  "sig": "417fa6038e49d142225f",
+  "en": "Kyohoji Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C008",
+  "sig": "9aeb6bfdfebddb51a7ca",
+  "en": "Kozanji Rising",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C018",
+  "sig": "8ddca24f7cb50a567830",
+  "en": "Battle of Aka",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C028",
+  "sig": "d9ec241229dce886fb55",
+  "en": "Choshu War II",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C038",
+  "sig": "43044a2842873f64cf70",
+  "en": "Kinmon Clash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C048",
+  "sig": "3e02a97f2521f787f6fe",
+  "en": "Choshu Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C058",
+  "sig": "6c2587e7fcc95f0a4860",
+  "en": "Alliance Sealed",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C068",
+  "sig": "8d4bffb1a7ce92d9ba6b",
+  "en": "Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C078",
+  "sig": "e1483d18a98c1ee5c66e",
+  "en": "Teradaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C088",
+  "sig": "6c4d0707c00a0bd463ba",
+  "en": "Secret Orders",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C090",
+  "sig": "0ed8f9da3281e8891784",
+  "en": "Kill Sakuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0A0",
+  "sig": "690920821ede85835aa9",
+  "en": "Choshu War I",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0B0",
+  "sig": "9437c16477ce6f8cf162",
+  "en": "Winds of Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0C0",
+  "sig": "aa9587e9a426f27e8c38",
+  "en": "Tennozan Chase",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0D0",
+  "sig": "97129f346e375de92c7c",
+  "en": "Surprise Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0D8",
+  "sig": "ec483d649c568df378b4",
+  "en": "Parting",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0E0",
+  "sig": "bcc1e1dd29c7652fd15f",
+  "en": "Burning Hearts",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C0F0",
+  "sig": "5a6052f46119bb8361e0",
+  "en": "Code Breach",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C100",
+  "sig": "958d09a97ff2df742d5a",
+  "en": "Kill Serizawa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C110",
+  "sig": "aee347fae1a7a40239e6",
+  "en": "Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C120",
+  "sig": "3c6957967cf992a996dc",
+  "en": "Storm Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C130",
+  "sig": "24453acbcf7ff6c8587a",
+  "en": "Oath of Honor",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C140",
+  "sig": "52002a944cb3b6c6d26e",
+  "en": "Catch Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C150",
+  "sig": "d1e042a039f2492a9cd8",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C158",
+  "sig": "dd553ec50aeb83060d30",
+  "en": "Storm Brewing",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C168",
+  "sig": "a061b788e85cbd6d452d",
+  "en": "The Bonfire",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C180",
+  "sig": "5059c34c90747b9a4af9",
+  "en": "Sumo Brawl",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C1A0",
+  "sig": "965892b3067445eb714f",
+  "en": "Yamatoya Fire",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C1B8",
+  "sig": "38ba3312c1d4c9750762",
+  "en": "Showdown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C1C0",
+  "sig": "ce4893d5ffe31f387652",
+  "en": "Kill Kiyokawa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C1D8",
+  "sig": "b37176af63730d79b9b6",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C1E8",
+  "sig": "05e6ef9e01298d7357ac",
+  "en": "Kill Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C1F8",
+  "sig": "5372e7da8ba7c33a7b56",
+  "en": "Subjugation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C200",
+  "sig": "f3a814424cd310ce8468",
+  "en": "Annihilation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C208",
+  "sig": "1bf3e5d3841fe00798f8",
+  "en": "Breakthrough",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C210",
+  "sig": "f22b35988b084e4a1810",
+  "en": "Tough Rivals",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C218",
+  "sig": "fd2341716571d1df6c0b",
+  "en": "100 Kills",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C228",
+  "sig": "0ebb59da0ccaa5fe11a5",
+  "en": "Dummy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C230",
+  "sig": "af00b35e473bfa7241fd",
+  "en": "Edit Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C240",
+  "sig": "f56a604970348f774371",
+  "en": "How to Play",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C250",
+  "sig": "a1566ef5a4376ede2fa8",
+  "en": "Versus",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C258",
+  "sig": "aa8c353abb08762c86cb",
+  "en": "Tennen Rishin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C268",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C278",
+  "sig": "5bf6a5501510997b0451",
+  "en": "Ono Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C288",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C298",
+  "sig": "490a24d1552bd5391b20",
+  "en": "Jigen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2A0",
+  "sig": "04753f53c37e96944ad4",
+  "en": "Yagyu Shinkage",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2B0",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2B8",
+  "sig": "cc7cf897f32b86728c45",
+  "en": "Hozoin Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2C8",
+  "sig": "f4752b088181fe14881d",
+  "en": "Bayonet",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2D0",
+  "sig": "b0ded8f6833e69ae6ce8",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2E0",
+  "sig": "0118365e0184ce40f5b1",
+  "en": "New Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C2F0",
+  "sig": "710aaff12a5e71871fe5",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C300",
+  "sig": "e305bcae2d06ca6f9c0f",
+  "en": "Kobusho",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C310",
+  "sig": "d8e561bbe4a0d44c8084",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C320",
+  "sig": "61c18d96c8af704531a9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C330",
+  "sig": "d1f02bd781e71467cdef",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C340",
+  "sig": "d8a4b59fe99ecc2f7143",
+  "en": "Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C350",
+  "sig": "6bc4667bb3c07d704f86",
+  "en": "High",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C358",
+  "sig": "98296d12a649fe1b7a66",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C360",
+  "sig": "e627ff83936e6b97fa5b",
+  "en": "Low",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C368",
+  "sig": "f0d66225fee9dcba499a",
+  "en": "Hasso",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37C348",
+  "sig": "d5ddbef8ec66b5d10d9d",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393018",
+  "sig": "08394cdea8d7d26eb787",
+  "en": "Styles",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393030",
+  "sig": "e103c4fab0d79ba0419b",
+  "en": "None",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3931F0",
+  "sig": "935b7f766fabec3b72c3",
+  "en": "Key    Allies: %s",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393210",
+  "sig": "ff5cbaa673a5ef4339d7",
+  "en": "Regular    Allies: %s",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393230",
+  "sig": "81128bcc1f56af4b4877",
+  "en": "Special    Allies: %s",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.070",
+  "sig": "ec68a6984c4763e02e78",
+  "en": "Styles to Learn",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.075",
+  "sig": "ec68a6984c4763e02e78",
+  "en": "Styles to Learn",
+  "status": "reviewed"
+ }
+]

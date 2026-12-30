@@ -1,0 +1,158 @@
+[
+ {
+  "id": "T963.092",
+  "sig": "6f1dd57a06e6cffe6629",
+  "en": "Special",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.017",
+  "sig": "970eaa223c2e5e36c3b0",
+  "en": "Retreat",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.018",
+  "sig": "a29894318589f4b54b5a",
+  "en": "The End",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.006",
+  "sig": "fd82f72629e778bcff20",
+  "en": "Invite|Drop|Back|OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.041",
+  "sig": "4b252e67e472a379228f",
+  "en": "Skills to Learn",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.042",
+  "sig": "37397c451848374159f5",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.043",
+  "sig": "d8bd57d89c43947039f9",
+  "en": "Target Info",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.044",
+  "sig": "81f54853f29fb385a682",
+  "en": "Special",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.050",
+  "sig": "d16de56eb6c30274dbc5",
+  "en": "E",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.076",
+  "sig": "9791b5d70cef518b3a32",
+  "en": "Auto|Others",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.003",
+  "sig": "4fa9e062289d36f2837b",
+  "en": "P1 Red|P2 White|P1|P2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.013",
+  "sig": "4fa9e062289d36f2837b",
+  "en": "P1 Red|P2 White|P1|P2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.028",
+  "sig": "4fa9e062289d36f2837b",
+  "en": "P1 Red|P2 White|P1|P2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.060",
+  "sig": "9791b5d70cef518b3a32",
+  "en": "Auto|Others",
+  "status": "reviewed"
+ },
+ {
+  "id": "T990.001",
+  "sig": "e1d581ab3f695cb9f054",
+  "en": "HP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1273.000",
+  "sig": "66f48199dd40791f3c39",
+  "en": "Ikedaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1273.002",
+  "sig": "e57f67a15b58b194d012",
+  "en": "Ikedaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1274.007",
+  "sig": "e76d7c5ab6cb4bddd506",
+  "en": "Slay!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.000",
+  "sig": "599831ca11a0d4801bc0",
+  "en": "D",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.001",
+  "sig": "9f306768219bf610b03e",
+  "en": "D",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.002",
+  "sig": "251182bb592619e2c250",
+  "en": "O",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.003",
+  "sig": "e9374fb6b23c2e56f934",
+  "en": "E",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.004",
+  "sig": "9a6372dfc48944ec8b5a",
+  "en": "O",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.005",
+  "sig": "651e5da551b8f3ca713b",
+  "en": "N",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.006",
+  "sig": "c6cbbd5746173cf36ab3",
+  "en": "N",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1275.007",
+  "sig": "611df715b2a6cb439aaa",
+  "en": "E",
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "D1334.000",
+  "sig": "c5e0e4c6ddecdb0ec5d5",
+  "en": "%p057On a mission, the main thing is\nto stay alive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.001",
+  "sig": "f507511bb6fdc523b82f",
+  "en": "%p057Mind you, failing some missions\nmeans game over, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.002",
+  "sig": "f16d1a8832cdd29f1267",
+  "en": "%p057Oh, and if your health hits zero\nwhile sparring, you won't die.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.003",
+  "sig": "9cd536f4ef200f71bd1f",
+  "en": "%p057You can keep right on going.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.004",
+  "sig": "82358385ee7c931fee8e",
+  "en": "%p057Now, you see folks around town\nsometimes, right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.005",
+  "sig": "f98fb8f49501e062aa3c",
+  "en": "%p057Stand in front of them and press X\nto talk to them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.006",
+  "sig": "86617e60acc002227bbb",
+  "en": "%p057That's only if there's no fighting\nand your sword's sheathed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.007",
+  "sig": "0cd4f0afb8a177b72f3f",
+  "en": "%p057They're innocent, you hear me?\nKeep them out of the fighting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.008",
+  "sig": "8cc7055ddaf23b41a47e",
+  "en": "%p057Slash three or more townsfolk in one\nmission and it's game over.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.009",
+  "sig": "9821324d4bdfa71865f4",
+  "en": "%p057Don't forget you're fighting\nto protect this country.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.010",
+  "sig": "9f6de89fce7508bbec71",
+  "en": "%p057Out of combat, with your sword sheathed,\npress X by a sliding door to open or shut it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.011",
+  "sig": "316fdebde72e8c1fc060",
+  "en": "%p057You can slash it open with your sword,\nbut it's more polite to use your hands.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.012",
+  "sig": "922f1d92d9ca6b3133a1",
+  "en": "%p057That way you won't accidentally\nslash a townsperson inside.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.013",
+  "sig": "aae65141d08f90ddd6e6",
+  "en": "%p057You might even avoid a fight\nyou didn't need to pick.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.014",
+  "sig": "1a247d4708a2e2bf9232",
+  "en": "%p057Of course, if you're holding a spear or\nrifle, your weapon isn't sheathed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.015",
+  "sig": "652af393678d379caf2b",
+  "en": "%p057You can usually quit anytime, except on key\nmissions, special assignments or in sparring.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.016",
+  "sig": "bdf10b2f438f6c64447f",
+  "en": "%p057Head to the edge of town and a prompt\nwill ask if you want to quit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.017",
+  "sig": "f6199c51a605d5b09296",
+  "en": "%p057Once you're dead, that's it.\nDon't push your luck.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1334.018",
+  "sig": "1cb1d739b46dfb621f21",
+  "en": "%p057Quit whenever you need to.",
+  "status": "reviewed"
+ }
+]

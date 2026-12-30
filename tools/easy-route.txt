@@ -1,0 +1,33 @@
+step 520
+step 510 550 5+start 210 4+start 80
+step 4+up 30 4+circle 350
+step 4+down 24 4+circle 170 4+left 20 4+down 24 4+down 24 4+down 24 4+circle 50 4+cross 100
+step 220 5+start 90 5+circle 280 4+circle 310 4+down 25
+step 4+circle 300 4+circle 165 4+start 60 4+circle 60 4+start 20 4+circle 100 4+circle 360 5+start 370 210 240 600 300 5+start 240
+step 600
+step 55+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up 5+up+circle 9+up
+step 120+up 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9 5+circle 9
+step 135+up 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9
+step 125+up 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9 4+circle 9
+step 220+up 5+circle 15 5+circle 15 5+circle 70
+step 40+up+left 80+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up 4+up+circle 10+up
+step 65+up 4+cross 50 4+circle 100 180
+step 30+left 80+up 26+right 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11 4+circle 11
+step 430
+step 330
+step 244
+step 520
+step 490
+step 350
+step 580 420
+step 600 550 400
+step 5+circle 290
+step 5+start 600
+step 5+start 600
+step 4+up 20 4+circle 120
+step 200
+step 4+circle 270
+step 4+left 15 4+circle 120
+step 580
+step 4+circle 100
+step 4+left 15 4+circle 450

@@ -1,0 +1,308 @@
+[
+ {
+  "id": "T978.005",
+  "sig": "623a17df7f651036296d",
+  "en": "HP|STR|Bond|AGI|Style|I|II|III|Rk",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.014",
+  "sig": "cfea345706dde9e27983",
+  "en": "Great|Good|Fair|Poor|Awful",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.029",
+  "sig": "78966d167d6212074062",
+  "en": "Open",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.034",
+  "sig": "5d720760e30512e9a08c",
+  "en": "Deploy",
+  "status": "reviewed"
+ },
+ {
+  "id": "T978.045",
+  "sig": "ba13e4e92ed5effa9113",
+  "en": "Confirm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.005",
+  "sig": "91d971e8ecdf6e85e263",
+  "en": "Ikedaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.040",
+  "sig": "ec68a6984c4763e02e78",
+  "en": "Styles to Learn",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.041",
+  "sig": "652e6f4c786454df1e3e",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.042",
+  "sig": "3f64b71908aab54af30a",
+  "en": "Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.015",
+  "sig": "3da1ce3932f98b9eb597",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T994.017",
+  "sig": "0c777b9d414ef6305d23",
+  "en": "Versus",
+  "status": "reviewed"
+ },
+ {
+  "id": "T994.018",
+  "sig": "3da1ce3932f98b9eb597",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T994.019",
+  "sig": "81300430eb2b5fb199e8",
+  "en": "Faction|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T994.020",
+  "sig": "5c097c926c6fa5993d49",
+  "en": "OK|Remove",
+  "status": "reviewed"
+ },
+ {
+  "id": "T994.021",
+  "sig": "3abc3a34ba18541c259f",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.016",
+  "sig": "3da1ce3932f98b9eb597",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.017",
+  "sig": "749bb3150033f9b92e85",
+  "en": "Solo Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.018",
+  "sig": "21d386d18a9ebd032271",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.019",
+  "sig": "b73b6a0585c4404c14ed",
+  "en": "Co-op Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.020",
+  "sig": "84d0dd9333dc8a6d8834",
+  "en": "Character",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.022",
+  "sig": "81300430eb2b5fb199e8",
+  "en": "Faction|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.023",
+  "sig": "f9e8c6c569c39d509cf4",
+  "en": "Choose a fighter for this mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.024",
+  "sig": "2439a3e249c001448670",
+  "en": "Choose Confirm to accept this mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.025",
+  "sig": "60fec4baa54d01d98070",
+  "en": "Mission details.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.026",
+  "sig": "149f75f9f53a18341c16",
+  "en": "Choose a mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.027",
+  "sig": "5c097c926c6fa5993d49",
+  "en": "OK|Remove",
+  "status": "reviewed"
+ },
+ {
+  "id": "T995.028",
+  "sig": "3abc3a34ba18541c259f",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.002",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.003",
+  "sig": "06c5c5b70f27ad04db27",
+  "en": "KO",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.005",
+  "sig": "8f8249459ccaefa2a49c",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.007",
+  "sig": "7d195f67656372023fb6",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.035",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.038",
+  "sig": "7d195f67656372023fb6",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.046",
+  "sig": "8f8249459ccaefa2a49c",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.053",
+  "sig": "ad9eb22e32c57851e596",
+  "en": "Near Exit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.002",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.003",
+  "sig": "06c5c5b70f27ad04db27",
+  "en": "KO",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.005",
+  "sig": "8f8249459ccaefa2a49c",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.007",
+  "sig": "7d195f67656372023fb6",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.017",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.018",
+  "sig": "06c5c5b70f27ad04db27",
+  "en": "KO",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.020",
+  "sig": "8f8249459ccaefa2a49c",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.022",
+  "sig": "7d195f67656372023fb6",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.029",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.030",
+  "sig": "06c5c5b70f27ad04db27",
+  "en": "KO",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.032",
+  "sig": "8f8249459ccaefa2a49c",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.034",
+  "sig": "7d195f67656372023fb6",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.039",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.047",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.052",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1001.063",
+  "sig": "ad9eb22e32c57851e596",
+  "en": "Near Exit!",
+  "status": "reviewed"
+ }
+]

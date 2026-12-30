@@ -1,0 +1,596 @@
+[
+ {
+  "id": "T969.003",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.004",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.011",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.012",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.014",
+  "sig": "cc8de1d97e018be72b13",
+  "en": "Skip saving the rankings?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.018",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.019",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.021",
+  "sig": "743ca4174aa03eea6cb0",
+  "en": "Leave Challenge mode?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.025",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.026",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.028",
+  "sig": "2656a02d1e69fd1b2771",
+  "en": "Your ranking changed.\nSave it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.032",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.033",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.035",
+  "sig": "9d55163819cf7b4e2224",
+  "en": "Start a game using your clear data?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.039",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.040",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.042",
+  "sig": "ccc3fb99780bd8d8d863",
+  "en": "Abandon the mission and return?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.046",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.047",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.049",
+  "sig": "1ed8e6cbf067c542d6df",
+  "en": "Swap them?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.053",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.054",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.056",
+  "sig": "a45ebf45e2f9a0dd29d7",
+  "en": "This setup will reset\nyour current techniques.\nProceed?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.061",
+  "sig": "067cc1f8267820370749",
+  "en": "Techniques equipped.\nReview or change them\nin Forms or Draw Skills.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.065",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.066",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.068",
+  "sig": "ab9f0eeeea26bb38e0c1",
+  "en": "Is this correct?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.072",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.073",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.075",
+  "sig": "c8bd36b19dfd8fe86405",
+  "en": "Start the mission?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.079",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.080",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.082",
+  "sig": "ccc3fb99780bd8d8d863",
+  "en": "Abandon the mission and return?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.083",
+  "sig": "c4be2a49a9d715bc8dab",
+  "en": "Watch again?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.087",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.088",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.090",
+  "sig": "6c1443a2c20844af536e",
+  "en": "Equip this item?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.091",
+  "sig": "ba552339697ad9eae238",
+  "en": "Unequip this item?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.095",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.096",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.098",
+  "sig": "37ca69aecbd7a9075b98",
+  "en": "Return to the title screen?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.102",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.103",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.105",
+  "sig": "65761ef254ed188b1538",
+  "en": "Leave Versus mode?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.109",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.110",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T969.112",
+  "sig": "ab9f0eeeea26bb38e0c1",
+  "en": "Is this correct?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.008",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.009",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.011",
+  "sig": "ccc3fb99780bd8d8d863",
+  "en": "Abandon the mission and return?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.007",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.008",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.010",
+  "sig": "4986ae001cca787d9cf9",
+  "en": "Return to HQ and restart from\njust before the mission?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.014",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.015",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T974.017",
+  "sig": "083efcb5570b1708e56e",
+  "en": "Return to Battle Prep and restart\nfrom just before the mission?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.003",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.004",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.006",
+  "sig": "638c5ad95fd027ccfb07",
+  "en": "Quit the challenge?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.010",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.011",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.013",
+  "sig": "ccc3fb99780bd8d8d863",
+  "en": "Abandon the mission and return?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.017",
+  "sig": "eacd4e9bb2b342b76d9c",
+  "en": "No",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.018",
+  "sig": "0dd4a709bb324c25b1c3",
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T998.020",
+  "sig": "8a916f98b4f099fb6255",
+  "en": "End this match?",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1062.002",
+  "sig": "7720c2957276f1fdd823",
+  "en": "This game depicts historical\nfigures, but its story is\na work of fiction.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.000",
+  "sig": "328149c0cef66eb3217a",
+  "en": "Story",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.001",
+  "sig": "875eab628849966e237f",
+  "en": "Legends",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.002",
+  "sig": "054f2b2e4fffa5c554f3",
+  "en": "System",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.003",
+  "sig": "85f162439d6c2a464c4d",
+  "en": "Archives",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.004",
+  "sig": "f7287b42f49d71da24a4",
+  "en": "Versus",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.005",
+  "sig": "63f58d69a1b82c03158a",
+  "en": "Challenge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T962.006",
+  "sig": "11d2d833959ef67cd9a8",
+  "en": "Training",
+  "status": "reviewed"
+ },
+ {
+  "id": "T999.001",
+  "sig": "5639feac6a8a33c640b9",
+  "en": "This game contains scenes of violence",
+  "status": "reviewed"
+ },
+ {
+  "id": "T999.003",
+  "sig": "5ebf4c99ac4dfad46bd1",
+  "en": "and graphic imagery.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.092",
+  "sig": "ad0159853e3c13daf8cc",
+  "en": "Loading",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.093",
+  "sig": "7d4b093ac84b95f3d4e7",
+  "en": "Save",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.094",
+  "sig": "f649416c84bca8f97598",
+  "en": "System",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.095",
+  "sig": "b2d5720fd1fc07d195ac",
+  "en": "Display|Sound|Pad",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.100",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.101",
+  "sig": "3abc3a34ba18541c259f",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.102",
+  "sig": "b52141309b599f045902",
+  "en": "OK|Next",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.002",
+  "sig": "fa86c00f2a09cab3985e",
+  "en": "Display|Sound|Controls|Screen|Colors",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.003",
+  "sig": "b6632a1c7fe291f86760",
+  "en": "P2 Controls|P1 Controls|Effects|Blade Clash|Defaults|Done|Music|-|+|Ally Info|Enemy HP|Target Info|Hide|Names|Show|Map|Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.008",
+  "sig": "b6632a1c7fe291f86760",
+  "en": "P2 Controls|P1 Controls|Effects|Blade Clash|Defaults|Done|Music|-|+|Ally Info|Enemy HP|Target Info|Hide|Names|Show|Map|Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.011",
+  "sig": "b6632a1c7fe291f86760",
+  "en": "P2 Controls|P1 Controls|Effects|Blade Clash|Defaults|Done|Music|-|+|Ally Info|Enemy HP|Target Info|Hide|Names|Show|Map|Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.020",
+  "sig": "2709233eef4ab63ff053",
+  "en": "Target|Orders|Rumble On|Formation|Attack|Rumble Off|Stance|Guard|Defaults|Draw/Sheathe|Feint/Break|Done",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.024",
+  "sig": "58c752eb14df0cb99941",
+  "en": "Exit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.025",
+  "sig": "2fe8a74ff214a3b2af10",
+  "en": "Load",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.026",
+  "sig": "2f903de1b497ea50def6",
+  "en": "Save",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.027",
+  "sig": "963cc32bfd0a3f8015bb",
+  "en": "Options",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.099",
+  "sig": "b0a414e2292d3f14d205",
+  "en": "P1|P2|Controls",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.013",
+  "sig": "13ef2bf83138a5d862c8",
+  "en": "Your Name",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.014",
+  "sig": "a09e3dcc480665bf0329",
+  "en": "Choose Path",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.015",
+  "sig": "001db5f171ea61f1553f",
+  "en": "Choose a given name.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.016",
+  "sig": "8bdeb2d63931ee65938e",
+  "en": "Choose a family name.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.017",
+  "sig": "97fd79f5be0787039cfc",
+  "en": "Choose a side to play.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.018",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T996.019",
+  "sig": "6a6bc7b1fbbd94ab2348",
+  "en": "Move cursor|Del|OK|Back",
+  "status": "reviewed"
+ }
+]

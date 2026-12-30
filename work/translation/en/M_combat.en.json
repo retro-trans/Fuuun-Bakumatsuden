@@ -1,0 +1,5816 @@
+[
+ {
+  "id": "M33EDF8",
+  "sig": "3802e77d96e8bec6bbe3",
+  "en": "Here they come. Fall back for now.\nWe're too close to the domain residence.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EDFC",
+  "sig": "caece96fe9e5af7ec10f",
+  "en": "That lead guard's in the way. Let's follow\nfrom the far bank so they won't see us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE00",
+  "sig": "b77f76d7ae57269ed5bf",
+  "en": "Easy. It's too soon.\nWait for your chance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE04",
+  "sig": "1a2b16eee8ebdad97c65",
+  "en": "Keep them in sight.\nFollow at a distance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE08",
+  "sig": "92937b8be304a5f52ddd",
+  "en": "Let's go. We'll sneak up behind them\nand strike before they notice us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE0C",
+  "sig": "45a87f7e313e8a3052e6",
+  "en": "Who's there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE10",
+  "sig": "911eabbbb0dfd8c7ee31",
+  "en": "You damned fools!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE14",
+  "sig": "204cbd04e4cf4727f56f",
+  "en": "I won't fall to the likes of you...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE18",
+  "sig": "ba3170a76e8f647c41f9",
+  "en": "Eek! Treason! Samurai, sir!\nThere are traitors here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE1C",
+  "sig": "29c28efd6025df13c37a",
+  "en": "They spotted us!\nNo choice now. Let's do it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE20",
+  "sig": "a2c1d9669c91a3f4e8eb",
+  "en": "Damn! Did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE24",
+  "sig": "3256e8de1c6a9a401f7e",
+  "en": "Let's just head for the exit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE28",
+  "sig": "5e5dbbc0b174523f30e8",
+  "en": "Gah! We can't escape with enemies in the way.\nWe'll fight through if we have to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE2C",
+  "sig": "5e5dbbc0b174523f30e8",
+  "en": "Gah! We can't escape with enemies in the way.\nWe'll fight through if we have to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE30",
+  "sig": "ad19bf0d0812383e25f4",
+  "en": "You ain't getting past me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE34",
+  "sig": "af031f1d29534fa6bbcd",
+  "en": "I won't let you through.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE38",
+  "sig": "682b71e29887e853693b",
+  "en": "...Now we're in a fix.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE3C",
+  "sig": "874170516f95915ef7ce",
+  "en": "Hm. You're good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE40",
+  "sig": "435798cef1a7a33badf9",
+  "en": "Damn! Only a minute left!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EE44",
+  "sig": "836b15fab07a49992f95",
+  "en": "Damn, they're still here! Take them\nall out and let's get out of here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF60",
+  "sig": "0812f1264485a01e5959",
+  "en": "Don't let any townsfolk die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF64",
+  "sig": "a2eeea7cca1333de4403",
+  "en": "No more casualties!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF68",
+  "sig": "d4fd4bd3a70edb3c9fac",
+  "en": "With so many bystanders\ncaught up in this...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF6C",
+  "sig": "e4f4bb878984e51b6a4c",
+  "en": "Gah... Damn you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF70",
+  "sig": "27a8218ea6d304355f5f",
+  "en": "If this keeps up...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF74",
+  "sig": "a4c225e6c188184ecbef",
+  "en": "Damn it. Is this it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF78",
+  "sig": "5caf474489f5146523b3",
+  "en": "I-I can't keep this up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF7C",
+  "sig": "dac361d8f5abb6eaa867",
+  "en": "You just won't quit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF80",
+  "sig": "93cc9fe22134500a6ea0",
+  "en": "I-I've had enough of this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EF84",
+  "sig": "435798cef1a7a33badf9",
+  "en": "Damn! Only a minute left!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFB0",
+  "sig": "d233cc0a9fae14a15dc2",
+  "en": "The wound's deep. I must avoid a fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFB4",
+  "sig": "e95b76dfb5179aaf469d",
+  "en": "I'll survive, no matter what!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFB8",
+  "sig": "20dd0e135feb6d28604c",
+  "en": "I don't want to die.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFBC",
+  "sig": "21dc86847bb7a2f1432f",
+  "en": "If I shake them off, I win.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFC0",
+  "sig": "aa3afe349655ff22364b",
+  "en": "I'm getting away from here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFC4",
+  "sig": "ffc4885a94b3e974a8d6",
+  "en": "If I get away, I win.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFC8",
+  "sig": "a2c1d9669c91a3f4e8eb",
+  "en": "Damn! Did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFD8",
+  "sig": "37e6e7b384cb85036b92",
+  "en": "I have to slip in unseen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFDC",
+  "sig": "a26ebf8eea2be6175b4c",
+  "en": "A frontal assault... That won't work.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFE0",
+  "sig": "610d8fe9ddb658df863e",
+  "en": "Katsu's room...\nIt's probably in the back...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFE4",
+  "sig": "3e470d16424929382f30",
+  "en": "I sense someone nearby.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFE8",
+  "sig": "45a87f7e313e8a3052e6",
+  "en": "Who's there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EFEC",
+  "sig": "cd85918e4e0c8c25d2f4",
+  "en": "I'd better keep quiet near the enemy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F000",
+  "sig": "50f3a98e23e227424353",
+  "en": "I'll never forgive you bastards.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F004",
+  "sig": "6b86554800aee2df9e68",
+  "en": "Mother...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F008",
+  "sig": "ee2f68583f70edcbc2e5",
+  "en": "Gah! S-someone help!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F00C",
+  "sig": "30f85df31985f0af6eff",
+  "en": "You won't get away with this tyranny!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F010",
+  "sig": "e999e5a8bf7b598b0e3c",
+  "en": "I'm not done yet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F014",
+  "sig": "166be8e2b002163ccbce",
+  "en": "Guh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F0F0",
+  "sig": "ef8be0d1cd0529c4aa42",
+  "en": "Let's head for the exit. The back\ndoor should be lightly guarded.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F0F4",
+  "sig": "c1dabf31c4688e60eaf1",
+  "en": "Shinsengumi Commander Kondo Isami...!\nThis way's no good. Let's find the back door.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F0F8",
+  "sig": "69d887c9585c1ec03a3e",
+  "en": "There are too many of them.\nWe can't get through here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F0FC",
+  "sig": "dd37bb512e95c56b3104",
+  "en": "Right. Let's clear them out\nand get out of the Ikedaya!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F100",
+  "sig": "24f7c4f77e5ad6b97154",
+  "en": "Gah! Damn it, I'm wounded!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F104",
+  "sig": "5131afbbf32d57a49ce2",
+  "en": "Ugh... Is this where it ends?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F108",
+  "sig": "8f259802b5d34bf4e076",
+  "en": "You're tough!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F10C",
+  "sig": "2f844a676ad53506cee2",
+  "en": "Oh dear. This doesn't look good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F110",
+  "sig": "837a9d5ace5da1bb0d73",
+  "en": "This is... I'll have to give it my all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F114",
+  "sig": "c0432ab273b9d76a2d47",
+  "en": "Should I fall back for now?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F118",
+  "sig": "29e1260ce14fac89981f",
+  "en": "Y-you're pretty good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F11C",
+  "sig": "8ca33d57e31a41460346",
+  "en": "I'm beat. Time to retreat?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F120",
+  "sig": "e38d7edd422fdfa0a814",
+  "en": "Katsura... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F140",
+  "sig": "8f714ffd7a1403e44936",
+  "en": "Gah.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F144",
+  "sig": "dd3a262ab01650f37850",
+  "en": "Tch.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F148",
+  "sig": "bf6a9c9f93e3d55b5506",
+  "en": "...I let my guard down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F168",
+  "sig": "2a1f3c9168864617a3f4",
+  "en": "Come on, then. I'll take you on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F16C",
+  "sig": "09414c988e01b8184602",
+  "en": "Hmph. You've got some skill.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F170",
+  "sig": "e999e5a8bf7b598b0e3c",
+  "en": "I'm not done yet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F174",
+  "sig": "cae4371aae539982600b",
+  "en": "Gah... Why?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F190",
+  "sig": "151e7044318257174bcb",
+  "en": "Aagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F194",
+  "sig": "464171079edf068a34e1",
+  "en": "Ugh... I'm sorry.\nDaddy couldn't make it home...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F198",
+  "sig": "79538c19568cd371f6a8",
+  "en": "Master Nakamura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F19C",
+  "sig": "cd05ea991630997878d6",
+  "en": "I can't back down now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1A0",
+  "sig": "85246e89badf871d31a9",
+  "en": "Damn you, Satsuma!\nI'll never forgive you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1A4",
+  "sig": "90fef6e28ea8dc65d1e6",
+  "en": "Why don't you understand? Why...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1A8",
+  "sig": "271d5a66d82e1cd37de7",
+  "en": "Ngh! I-I won't lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1AC",
+  "sig": "c03180b84f0616ef0ffe",
+  "en": "Gah! I'm fine. I-I can keep going.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1B0",
+  "sig": "1ee1526ac7335bbf2c1f",
+  "en": "My... my vision's blurring.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1B4",
+  "sig": "4226ae84acffc12aedf5",
+  "en": "Kusaka... I couldn't protect you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1B8",
+  "sig": "5fa2917816f123382e09",
+  "en": "Damn it! Beaten by the likes of them!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1BC",
+  "sig": "e4553d4d0bc67e8efe7e",
+  "en": "It's a deep wound... Is this it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1C0",
+  "sig": "34fa6cce5cc25f1aa102",
+  "en": "Irie... I couldn't protect you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1C4",
+  "sig": "ed7aa50a74c3ed548f1b",
+  "en": "Damn it, they got me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1C8",
+  "sig": "e4840dd0ed5a72871c78",
+  "en": "Gah! I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F1CC",
+  "sig": "e9d28d12493d46ce0740",
+  "en": "Terashima... I couldn't protect you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F280",
+  "sig": "9a7b7411534ee112ebb7",
+  "en": "So this... is the end?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F284",
+  "sig": "e4211b732db62696e3dc",
+  "en": "Aaargh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F288",
+  "sig": "bc81eeb032fcef31f1c9",
+  "en": "Wh-what a bitter end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F28C",
+  "sig": "6a055fa4998edbd4639e",
+  "en": "I-I won't lose! I won't!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2D0",
+  "sig": "4264a660444debaab57b",
+  "en": "Am I... going to die...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2D4",
+  "sig": "82f47d734f6aca5223a9",
+  "en": "I wanted to make it home alive...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2D8",
+  "sig": "a5dc82e49c331c22048d",
+  "en": "Guh... The rest... is up to you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2DC",
+  "sig": "29c4c4e2993249a213b3",
+  "en": "You young punk!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2E0",
+  "sig": "435798cef1a7a33badf9",
+  "en": "Damn! Only a minute left!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2E4",
+  "sig": "fb4bac82d2e20f6cd7a1",
+  "en": "Oh, hell... This wasn't\nsupposed to happen...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2E8",
+  "sig": "c6f9fe8b0f9483845bc2",
+  "en": "Fighting our own people...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2EC",
+  "sig": "60d1e16d08cbaed13fe2",
+  "en": "Y-you bastard!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2F0",
+  "sig": "4e63dab5ef501aaec278",
+  "en": "Impossible! You dare\nunderestimate me, Awaya?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F2F8",
+  "sig": "a0eb939168195404dfa0",
+  "en": "S-surrender quietly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F320",
+  "sig": "9dd9842b82a0df8005f2",
+  "en": "Gah! A sneak attack? Cowards!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F324",
+  "sig": "b1a1325d2c8fd957bcea",
+  "en": "Damn it, I don't want to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F328",
+  "sig": "553a1ad5536d08e4a3f6",
+  "en": "Aagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F32C",
+  "sig": "131e44b9f7b6c77df4ff",
+  "en": "Come on! Show no mercy!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F330",
+  "sig": "ae5efbbada9136b94467",
+  "en": "We've nothing to fear\nfrom the conservatives!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F334",
+  "sig": "008c77971b867326c44f",
+  "en": "Keep fighting! Once we're\nthrough this, victory's ours!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F338",
+  "sig": "93e4894b5e0f1917f04f",
+  "en": "Let's settle this! Come and get me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F33C",
+  "sig": "aed25568fbdcbd61cd1b",
+  "en": "It can't be!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F410",
+  "sig": "78b4ebeabf1faa95b704",
+  "en": "Kondo and Ito of the Shinsengumi, eh?\nNow that's a fight worth having.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F414",
+  "sig": "d657189e36a9de2b58e1",
+  "en": "Ngh! You're good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F418",
+  "sig": "237c3b5cb003bdee30fb",
+  "en": "Gah. Perhaps I should\nget a little more serious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F438",
+  "sig": "ea86ef1a836c199d0de0",
+  "en": "Yamano, that's Ryoma.\nDon't let your guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F43C",
+  "sig": "81a1995a5c8699fcfebc",
+  "en": "Guh... Oh, it's nothing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F440",
+  "sig": "baa4b549b77d72e30b34",
+  "en": "Y-you're strong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F444",
+  "sig": "34dc5d1972ab87fb82f8",
+  "en": "I can't lose here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F448",
+  "sig": "c333b419bcb7ef6d621e",
+  "en": "Ugh! Oh, it's just a scratch.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F44C",
+  "sig": "31c8e6977c3eab99f5ed",
+  "en": "Gah! A blade that never\nwavers is a fearsome thing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F450",
+  "sig": "970f82e34c316d956ebd",
+  "en": "I'm in trouble.\nMy eyes are getting blurry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F454",
+  "sig": "b26c815391da953df4d0",
+  "en": "Sakamoto... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F460",
+  "sig": "667da793f1c2afafd022",
+  "en": "You're not getting past this fence!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F464",
+  "sig": "516433c76aeb4d82b80e",
+  "en": "I'll defend it to the last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F468",
+  "sig": "2d535bbb05b98b166d05",
+  "en": "Damn... Are there more coming?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F46C",
+  "sig": "5ddedc6521a44d8c82f0",
+  "en": "Sakamoto! You came!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F470",
+  "sig": "516433c76aeb4d82b80e",
+  "en": "I'll defend it to the last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F474",
+  "sig": "acb1bc3b54e0ecb8043c",
+  "en": "Damn it, I couldn't hold them off...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F478",
+  "sig": "4f6438ad9b59787623b4",
+  "en": "Good! Now that we've\nmade it this far...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F488",
+  "sig": "667da793f1c2afafd022",
+  "en": "You're not getting past this fence!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F48C",
+  "sig": "516433c76aeb4d82b80e",
+  "en": "I'll defend it to the last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F490",
+  "sig": "2d535bbb05b98b166d05",
+  "en": "Damn... Are there more coming?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F494",
+  "sig": "5ddedc6521a44d8c82f0",
+  "en": "Sakamoto! You came!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F498",
+  "sig": "516433c76aeb4d82b80e",
+  "en": "I'll defend it to the last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F49C",
+  "sig": "acb1bc3b54e0ecb8043c",
+  "en": "Damn it, I couldn't hold them off...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F4A0",
+  "sig": "4f6438ad9b59787623b4",
+  "en": "Good! Now that we've\nmade it this far...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F4D8",
+  "sig": "5c7a51fb69e7e4619aaa",
+  "en": "Hey, this is the moment of truth.\nI'm counting on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F4DC",
+  "sig": "0edfc5bdf430f0a11b3b",
+  "en": "Damn it! Beaten by the likes of you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F4E0",
+  "sig": "38f041e129c5db238a68",
+  "en": "I'll make it back alive...\nI swear... to you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F4E4",
+  "sig": "f0b5cda714ef75de71ba",
+  "en": "This is bad. I'm going all out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F550",
+  "sig": "b1a1325d2c8fd957bcea",
+  "en": "Damn it, I don't want to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F554",
+  "sig": "bc81eeb032fcef31f1c9",
+  "en": "Wh-what a bitter end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F558",
+  "sig": "547c1d50a2eb0db9c73d",
+  "en": "Like hell... I'm gonna die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F55C",
+  "sig": "1987314e0db1f0b95021",
+  "en": "H-help me! Agh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F560",
+  "sig": "54300dfecc2f42ef5e67",
+  "en": "How could I, of all people...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5A0",
+  "sig": "347bb3110e7537a19de9",
+  "en": "S-Saigo! Please wait!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5A4",
+  "sig": "517d719a8496634d6a8b",
+  "en": "Mmph!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5A8",
+  "sig": "ea4b7bf270c51ee6aad5",
+  "en": "Gah... I can't fall here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5AC",
+  "sig": "da388ea0e064d4b839d1",
+  "en": "Gah! It can't be... Not here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5B0",
+  "sig": "e78a8aa1112788ad205d",
+  "en": "Saigo... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5B4",
+  "sig": "36721074efb1e530891c",
+  "en": "Damn you for getting in my way!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5B8",
+  "sig": "7213021f93899f3544e4",
+  "en": "Is that... Saigo?!\nDon't let him escape! Finish him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5BC",
+  "sig": "1c6a4e5331e430754694",
+  "en": "There he is! It's Saigo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5C0",
+  "sig": "58d6d1dadf70963ef4aa",
+  "en": "Saigo! You've gone too far this time!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5C4",
+  "sig": "08b4def4db8029082e0a",
+  "en": "Stubborn fool! Won't you join\nthe young men's ranks?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5F0",
+  "sig": "7fefd18154b06b5bfbf5",
+  "en": "Miura's upstairs. Let's go after Nakai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5F4",
+  "sig": "920d5fc8cc52a68bf5e3",
+  "en": "This is for Sakamoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5F8",
+  "sig": "d10b8010330278e9e36f",
+  "en": "Wh-what did you say?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F5FC",
+  "sig": "20e9b3baa78f88ebaa51",
+  "en": "Ow! What are you doing?\nDrive them back, now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F600",
+  "sig": "dc9c92a39725ab8b0f2c",
+  "en": "Ngh... You're good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F604",
+  "sig": "dd3a262ab01650f37850",
+  "en": "Tch.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F640",
+  "sig": "16c1c4ae793e6b0a9ecc",
+  "en": "I'm not done. This is just the start.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F644",
+  "sig": "ba0123626252565758ea",
+  "en": "That hurt, you bastard!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F648",
+  "sig": "f81c5765a125c1c0ac1f",
+  "en": "You're... pretty good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F64C",
+  "sig": "f743235c4fd30f5b874d",
+  "en": "N-not here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F650",
+  "sig": "c89cf5354e004acd74ea",
+  "en": "M-Mother...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F654",
+  "sig": "9306947f56f2f20f0c43",
+  "en": "I-it can't be.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F658",
+  "sig": "54dfe707443ea8815770",
+  "en": "Gah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F690",
+  "sig": "2a254c8ff78b497c05f5",
+  "en": "Our feud ends here. Stand and fight!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F694",
+  "sig": "dd3a262ab01650f37850",
+  "en": "Tch.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F698",
+  "sig": "ba0123626252565758ea",
+  "en": "That hurt, you bastard!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F69C",
+  "sig": "f81c5765a125c1c0ac1f",
+  "en": "You're... pretty good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6A0",
+  "sig": "9306947f56f2f20f0c43",
+  "en": "I-it can't be.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6A4",
+  "sig": "f465cc230dc694c05adb",
+  "en": "I don't... want to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6A8",
+  "sig": "dfad703f673cc86407be",
+  "en": "Aaargh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6AC",
+  "sig": "ba6c3b03156f7cb9ea13",
+  "en": "Gah! You...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6E0",
+  "sig": "3431ce72e600e30119d8",
+  "en": "...Let's go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6E4",
+  "sig": "0e9a34956c2c568892a4",
+  "en": "Give me everything you've got!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F6E8",
+  "sig": "6976f0d96fe845d18295",
+  "en": "Not yet! It won't end like this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F730",
+  "sig": "38d46a444c5a7cf68c15",
+  "en": "Hmph. You'll regret this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F734",
+  "sig": "13d3e253be0318a60f42",
+  "en": "What?! You bunch of country samurai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F738",
+  "sig": "db7c32298bcf5e5e7ab6",
+  "en": "Eek! ...I-I just let my guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F73C",
+  "sig": "ae3954e28a3c38ffc780",
+  "en": "Ngh. You're better than I thought.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F780",
+  "sig": "75cd6b625a72f8d9bb15",
+  "en": "It's for the Roshigumi. Let's give\nthis mission everything we've got.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F784",
+  "sig": "3739b151fe880cff317e",
+  "en": "Gah! I won't let it end here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7A8",
+  "sig": "fa9aedc9a807396ce7e7",
+  "en": "It's even hotter with you fat slobs\naround. I'll scatter the lot of you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7AC",
+  "sig": "dfad703f673cc86407be",
+  "en": "Aaargh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7B0",
+  "sig": "6c061af6daf8c01c9375",
+  "en": "Damn you, Serizawa!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7B4",
+  "sig": "744fe8c09b49e8e815dc",
+  "en": "That's not fair!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7B8",
+  "sig": "fc6e01cb971f10d4a728",
+  "en": "Ngh. You're good, ain't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7BC",
+  "sig": "732424a6d0b039db7b66",
+  "en": "You all seem to be arguing, but one\nway or another, this is the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7C0",
+  "sig": "435798cef1a7a33badf9",
+  "en": "Damn! Only a minute left!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7D0",
+  "sig": "6477ae32296fd1670181",
+  "en": "I'll ask around first... Find out what\nthe man extorting loans looks like.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7D4",
+  "sig": "6f4e322f032129641327",
+  "en": "Y-you're doing fine work indeed, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7D8",
+  "sig": "cfdcddcff734d9ca75bd",
+  "en": "Thank you for your service.\nEr... I'm off duty today, so...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7DC",
+  "sig": "972c46c7b3592a15afcd",
+  "en": "I-I'm off duty today, indeed I am. Er...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7E0",
+  "sig": "83507b21fde04d870329",
+  "en": "Hey, don't scare me like that!\nI'm off duty today.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7E4",
+  "sig": "17c3c4cb53d6bea77040",
+  "en": "Good work! Oh, I'm off today.\nI keep work and play strictly separate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7E8",
+  "sig": "c43a92b4f0f7f0617f7e",
+  "en": "Aye! That robber? Looked to me\nlike one of the Mibu Roshigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7EC",
+  "sig": "abf86b368e864968453a",
+  "en": "Who knows? I haven't\nheard anything like that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7F0",
+  "sig": "efc2a045dd95511261b1",
+  "en": "I'm only here to buy supplies today.\nI'm not from around here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7F4",
+  "sig": "9956aeae19e3aafee888",
+  "en": "My, all the way from the backwoods\nof Edo... What do you want?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7F8",
+  "sig": "e7860b322f678dc13747",
+  "en": "Um, I-I'm rooting for you!\nEek! He actually spoke to me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F7FC",
+  "sig": "f5a7d8454b851b8aac5c",
+  "en": "Hey, lad, are you Mibu Roshigumi?\nI'm an easterner, so I'm on your side.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F800",
+  "sig": "bc75425d7cdd56d33a39",
+  "en": "I've only just come down from the mountains.\nI haven't the faintest idea what you mean.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F804",
+  "sig": "d4e0aced9678950935a4",
+  "en": "Hmm, he seemed nasty. He only acts\ntough around people weaker than him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F808",
+  "sig": "a74b2ee60b4b3c0b50fb",
+  "en": "Of course! I'll pass on any news at once!\nAnd for new uniforms, do come to our shop...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F80C",
+  "sig": "e8ddd3b3020c14b4fe07",
+  "en": "Huh? Oh, a Wolf of Mibu.\nI wouldn't tell you even if I knew.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F810",
+  "sig": "9d74e2bb07a609345e6b",
+  "en": "Eek! Um, I don't know... anything at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F814",
+  "sig": "74a6810165fc4466e96b",
+  "en": "Could he be from Choshu?\nHe sounded like he was.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F818",
+  "sig": "a3f63d39e3c1c1e067c9",
+  "en": "Choshu folk have such a way of talking.\nAlways saying things like \"indeed.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F81C",
+  "sig": "7bfb2e51c58761c8fb04",
+  "en": "He boasted of his disguises. He may still\nbe in town posing as one of the Roshigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F820",
+  "sig": "5ed18d216f0297486404",
+  "en": "That coward? When I faced him, he turned\naway and wouldn't look me in the eye.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F824",
+  "sig": "79e9bf770fc32f6bb8ae",
+  "en": "The man extorting loans? I know him.\nHe was standing in the square just now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F828",
+  "sig": "c9f6fcfcc575ee2ec656",
+  "en": "Oh, him. He was nervous\nand spoke in a funny dialect.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F82C",
+  "sig": "651aea2741f6eda99076",
+  "en": "Like hell I'll let you take me down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F830",
+  "sig": "8ed10427a8a20d28a663",
+  "en": "I cut down one of our own...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F834",
+  "sig": "10b7b6b80799d4736e1a",
+  "en": "Is he hiding among the off-duty men?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F848",
+  "sig": "ecffecaa596ca12ef267",
+  "en": "Let's find the room where\nSerizawa's sleeping.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F84C",
+  "sig": "8bb7c094f1c9f688e154",
+  "en": "I used to hear him snore\nsomething awful when he slept...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F850",
+  "sig": "4c2b1973df26311bb096",
+  "en": "I'd better keep quiet...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F854",
+  "sig": "45a87f7e313e8a3052e6",
+  "en": "Who's there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F858",
+  "sig": "22e6eda728603bfa8aa5",
+  "en": "Hmph. I'm finally warmed up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F85C",
+  "sig": "4b9c207b8edd25b27af6",
+  "en": "Hah... Hah... Damn it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F860",
+  "sig": "696943b9c5c51a758fd9",
+  "en": "Oh, you're with the Roshigumi?\nI've got something nice for you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F870",
+  "sig": "aa2c886e9a0f35d98b04",
+  "en": "Serizawa... It's time you\npaid for all your crimes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F874",
+  "sig": "22e6eda728603bfa8aa5",
+  "en": "Hmph. I'm finally warmed up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F878",
+  "sig": "4b9c207b8edd25b27af6",
+  "en": "Hah... Hah... Damn it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8C0",
+  "sig": "0812f1264485a01e5959",
+  "en": "Don't let any townsfolk die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8C4",
+  "sig": "a2eeea7cca1333de4403",
+  "en": "No more casualties!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8C8",
+  "sig": "d4fd4bd3a70edb3c9fac",
+  "en": "With so many bystanders\ncaught up in this...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8CC",
+  "sig": "dac361d8f5abb6eaa867",
+  "en": "You just won't quit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8D0",
+  "sig": "9d444019dadc10adeb2e",
+  "en": "Damn it! Haven't you given up yet?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8D4",
+  "sig": "6bd02ceca012e389a216",
+  "en": "Hah... Hah...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8D8",
+  "sig": "c744120af1c9e3939bd2",
+  "en": "...Has my luck finally run out?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8E8",
+  "sig": "1b9459cd7ce9c5a78e12",
+  "en": "We need prisoners... I must\ntake care not to kill the enemy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8EC",
+  "sig": "ab7d957b43600f97c26f",
+  "en": "While we look for Masuya,\nI'll explain how to capture him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8F0",
+  "sig": "9356ab3bc0b976851217",
+  "en": "To capture someone,\nuse a team move with me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8F4",
+  "sig": "759e29ec05b6c0a57f98",
+  "en": "But if the enemy has too much health\nleft, the capture move will fail.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8F8",
+  "sig": "8e55d8b79264ea4be1da",
+  "en": "To use our capture move, line up\nwith the enemy or catch them between us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F8FC",
+  "sig": "95540a8e6854bdaad013",
+  "en": "Position is key to team moves. Keep\nyour distance from the enemy and form up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F900",
+  "sig": "e0addbb187ceeb726e30",
+  "en": "You can use a team move\neven while guarding.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F904",
+  "sig": "c3dca8fa61210e1fbc27",
+  "en": "Right, let's take him alive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F908",
+  "sig": "8d278f8e170d03deee46",
+  "en": "Damn it. You're toying with me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F90C",
+  "sig": "935b26a137fbeb90422c",
+  "en": "Good! He's weak enough now.\nLet's use a team move.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F910",
+  "sig": "5ca51c25f2d8a1b5cbd3",
+  "en": "I told you not to kill him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F914",
+  "sig": "1e34236ca5c070ee875b",
+  "en": "Without Takeda here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F918",
+  "sig": "050bef2f005c99aee98d",
+  "en": "The master? I haven't seen him today.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F91C",
+  "sig": "a6626746723e146a09d4",
+  "en": "I'll get scolded if I don't\nkeep the garden tidy...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F920",
+  "sig": "7b424423f8d1292e0027",
+  "en": "That good-for-nothing?\nHe's probably off with some geisha again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F938",
+  "sig": "dda8bcead323f806ad90",
+  "en": "I won't let our cause die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F93C",
+  "sig": "50fdcdc4d9d9fa2c9a65",
+  "en": "I, Yoshida, unworthy though I am, offer\nmy life to drive out the foreigners!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F940",
+  "sig": "36b87aa6adc628aec0f6",
+  "en": "Yoshida! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F944",
+  "sig": "1b2bd16f0ea1c2bd37ff",
+  "en": "Miyabe! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F960",
+  "sig": "0d60e73c6c2ca2fc93d9",
+  "en": "Search the area and wipe out the lawless\nronin. Don't let a single one escape!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F964",
+  "sig": "9e90ff2f4d03ffa17f27",
+  "en": "Is this it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F968",
+  "sig": "872e95451138a1815195",
+  "en": "Hah... Hah... If I'd known\nit'd come to this...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F96C",
+  "sig": "1c4a4de7cae60246d490",
+  "en": "Damn it, I'm getting out of here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F970",
+  "sig": "732424a6d0b039db7b66",
+  "en": "You all seem to be arguing, but one\nway or another, this is the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F974",
+  "sig": "66dadf3ac07be50df018",
+  "en": "I'd better make a run for it soon!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F978",
+  "sig": "7fb364468639b2cf45a5",
+  "en": "Right, I'm getting out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F97C",
+  "sig": "c28997c91334b32d2dad",
+  "en": "The tide's turned. Let's run!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F988",
+  "sig": "9e90ff2f4d03ffa17f27",
+  "en": "Is this it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F98C",
+  "sig": "86a0e49ce9a845c9cc8d",
+  "en": "Ow! Now I'm in trouble.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F990",
+  "sig": "65bd34ade3e1c89cb266",
+  "en": "Gah! I won't let you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F9B0",
+  "sig": "1e116e5486ba220c9a38",
+  "en": "Gah, you bastards!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F9B4",
+  "sig": "f743235c4fd30f5b874d",
+  "en": "N-not here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F9B8",
+  "sig": "9306947f56f2f20f0c43",
+  "en": "I-it can't be.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F9BC",
+  "sig": "0a2d2a3b224f2ed9093e",
+  "en": "Stay sharp!\nRout them in one fell swoop!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33F9C0",
+  "sig": "b62d011b3d9e2a2aacb9",
+  "en": "Gah! I'll pull through\nthis, just watch me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA50",
+  "sig": "521b9928ac8ae8f8cc30",
+  "en": "Gah. This won't do.\nI must be getting rusty.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA54",
+  "sig": "e2de09346803d676e5cc",
+  "en": "There it is again... I always have\nbad luck when I'm with Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA58",
+  "sig": "97aaaf7da60b308f4054",
+  "en": "I can't afford to lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA78",
+  "sig": "654e212586c4cd5cd6a4",
+  "en": "We need prisoners... I'll weaken\nthe enemy and use a team move.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA7C",
+  "sig": "ab143b4ac26ddf478b43",
+  "en": "You can capture the enemy by\nperforming a team move with me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA80",
+  "sig": "aabaf1483e5d3506d280",
+  "en": "Weaken the enemy enough\nbefore you use a team move.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA84",
+  "sig": "e009f27630380482ea21",
+  "en": "Wear down their health,\nthen use a team move.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA88",
+  "sig": "99fee2a531b6c027569e",
+  "en": "Our capture move works\nin Normal or Attack Formation.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA8C",
+  "sig": "89c0ee19748a794adc6e",
+  "en": "Good! Keep it up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA90",
+  "sig": "e650aa49b1616d97b55f",
+  "en": "You're getting the hang of it.\nLet's capture one more.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FA94",
+  "sig": "4684b8090d78422d348d",
+  "en": "Without Yamazaki here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAA0",
+  "sig": "26d67bd69900fa01eac8",
+  "en": "I'll settle this here and now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAA4",
+  "sig": "eb403a3df0d02536d60c",
+  "en": "Tch! You just won't let up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAA8",
+  "sig": "a2c1d9669c91a3f4e8eb",
+  "en": "Damn! Did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAC8",
+  "sig": "741c834d2fc2add22f67",
+  "en": "Leave this to me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FACC",
+  "sig": "d2a038b81cd80e071505",
+  "en": "You bastards!\nYou won't get away with this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAD0",
+  "sig": "72b31e9bf71262654f7c",
+  "en": "Good, good. I'll deliver\nthe finishing blow.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAF0",
+  "sig": "b9b5fcbe022d2cc503f2",
+  "en": "Don't hold back. Give me your best.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAF4",
+  "sig": "24649c5fe369de61621c",
+  "en": "Yes. Just as I thought.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAF8",
+  "sig": "7e4d2c09ccd762b9ab5a",
+  "en": "I'm impressed. I had no\nidea you were this good...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FAFC",
+  "sig": "a74695d779b4769d20e7",
+  "en": "You look busy. Use this to keep your\nbelongings from slipping off your sash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FB18",
+  "sig": "f00fec6faf732f194a56",
+  "en": "We've got company.\nLet's get out of here for now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FB1C",
+  "sig": "eb580f7bedf860f8b020",
+  "en": "Right, let's clear out the enemies\nnearby and make our escape.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FB20",
+  "sig": "8173471143fb28c71dfe",
+  "en": "Yamanami... I couldn't protect you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FBE0",
+  "sig": "1ececa5fab41af42ac63",
+  "en": "Well, now. You're pretty good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FBE4",
+  "sig": "09d917dabe6629468e07",
+  "en": "Ow! ...I told you so.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC08",
+  "sig": "bfac9e1f03b9f6fac411",
+  "en": "We can't let Sasaki kill Osawa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC0C",
+  "sig": "bd3b01db20b233bcc1a1",
+  "en": "We must capture Osawa at all\ncosts before he's killed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC10",
+  "sig": "0f3b474d0160249115a9",
+  "en": "I know I'm repeating myself, but you must\nuse a team move with me to capture him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC14",
+  "sig": "357da8f336f9c5d1debb",
+  "en": "You dare interfere?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC18",
+  "sig": "54dfe707443ea8815770",
+  "en": "Gah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC1C",
+  "sig": "d8b932c077710e3b220c",
+  "en": "Oh no, we mustn't kill Osawa...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC20",
+  "sig": "4684b8090d78422d348d",
+  "en": "Without Yamazaki here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC24",
+  "sig": "dc178e6cf1fd65cb334a",
+  "en": "Hm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC30",
+  "sig": "ff2072fea3906878a3a1",
+  "en": "You dogs of the shogunate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC34",
+  "sig": "b412531f956e3aff9de2",
+  "en": "Everything about you disgusts me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC58",
+  "sig": "60a0d42213aadc2953a2",
+  "en": "He's wary. Wait for him\nto let his guard down...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC5C",
+  "sig": "23fd284925f0e1f07a17",
+  "en": "Gah, so you came after all. If you'll\nexcuse me, I'll be taking my leave.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC60",
+  "sig": "d725c680c25d26d2d3e3",
+  "en": "You?! ...Very well. Come at me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC64",
+  "sig": "6ef244e6039bb6d9fe6c",
+  "en": "How could I, of all people...?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC68",
+  "sig": "925bb237251bab4b5db5",
+  "en": "Damn... Did he get away?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC6C",
+  "sig": "6782336fce0c1ff56381",
+  "en": "Keep this quiet. Japan's bound to open its\nports. This is the weapon of the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC70",
+  "sig": "d3aff57d0e9c1059dc08",
+  "en": "Hm! Has he let his guard down?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC80",
+  "sig": "596d1467acf5498d869e",
+  "en": "Hey, stay sharp. You won't beat\nthis opponent if you hold back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC84",
+  "sig": "3010060b29fea29c1f9e",
+  "en": "Come on, give it your all!\nI know you're stronger than that!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC88",
+  "sig": "383963673d4814044ed3",
+  "en": "You damn traitor!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FC8C",
+  "sig": "3d08094eea14bf535256",
+  "en": "I'll never forgive you! Never!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD70",
+  "sig": "1fb7e2deb14feb20d72e",
+  "en": "Ugh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD74",
+  "sig": "d8079c8ec4311ddb9117",
+  "en": "Gah! Damn it, do a better\njob of protecting me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD78",
+  "sig": "f824e9eb53ce423f5c12",
+  "en": "Guh. Is it... too late?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD7C",
+  "sig": "920d5fc8cc52a68bf5e3",
+  "en": "This is for Sakamoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD80",
+  "sig": "990832561e104816ec0d",
+  "en": "Shinsengumi!\nYou mean to get in our way?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD84",
+  "sig": "b375f8476ecfe5462d51",
+  "en": "Gah. You're good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FD88",
+  "sig": "22612b9e9cbe1824f6bc",
+  "en": "Miura! I couldn't protect you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDC0",
+  "sig": "ddf96a09b385758ed75c",
+  "en": "I have to slip in unseen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDC4",
+  "sig": "c59985769e7ae46f0b94",
+  "en": "There's a patrol.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDC8",
+  "sig": "8856539a55b55d92e05e",
+  "en": "...Maybe this way's no good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDCC",
+  "sig": "45a87f7e313e8a3052e6",
+  "en": "Who's there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDD0",
+  "sig": "d5e28efb5e4747345c5c",
+  "en": "I've been expecting you.\nI'll give you a quick report...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDE8",
+  "sig": "6cb630978ae9006575d6",
+  "en": "Gah! I'll show you the grit\nof the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDEC",
+  "sig": "a4b83856a6bde693eb8a",
+  "en": "Aargh! ...I might not make it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDF0",
+  "sig": "14c12072e7e3b88f6eed",
+  "en": "Is this the end?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDF4",
+  "sig": "2bc089a5602c7559929d",
+  "en": "Inoue... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FDF8",
+  "sig": "b375f8476ecfe5462d51",
+  "en": "Gah. You're good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE10",
+  "sig": "26bb73a33c90db9669df",
+  "en": "...We're pulling back. Everyone,\ndon't throw your lives away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE14",
+  "sig": "5d02d2ca127d04f2ffaf",
+  "en": "I'm pulling back first!\nStay alive till we meet again!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE18",
+  "sig": "ef66455969dbecd292d3",
+  "en": "Sorry! I'm making a run for it,\ntoo! Don't die on me... Please.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE1C",
+  "sig": "30f75a96129b8a95437e",
+  "en": "...! This is bad... It's a deep wound.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE20",
+  "sig": "5432269bb9f2057589c4",
+  "en": "Not yet! I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE24",
+  "sig": "c5c254e61be14686171f",
+  "en": "Ow! Now I'm... really in trouble.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE28",
+  "sig": "eb1ac84ba0018424d895",
+  "en": "Saito... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE2C",
+  "sig": "ef2a086b183451f762d9",
+  "en": "Nagakura... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE30",
+  "sig": "7dd2ef9bf269ad2c01a2",
+  "en": "Harada... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE34",
+  "sig": "64a591fde351450bcd41",
+  "en": "This is for Ito!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE38",
+  "sig": "f2adf2f138db9a9380d7",
+  "en": "Damn it! You're strong.\nBut I won't lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE3C",
+  "sig": "dd27b933170408a0f3bf",
+  "en": "I'll cover you all until\neveryone's out safely!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE60",
+  "sig": "bc3f8daea431fe8cc0bf",
+  "en": "Hmph! It's barely a scratch!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE64",
+  "sig": "2640a6f3e3205809201f",
+  "en": "Hijikata... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE68",
+  "sig": "cc0f90d2a805d32f50b5",
+  "en": "Hm. I'd expect no less\nof the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FE6C",
+  "sig": "f5384959894ceaf1ec9e",
+  "en": "To fight such a worthy opponent...\nIt was well worth the trip.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF00",
+  "sig": "b915fde8698c1fabc06f",
+  "en": "Don't let the enemy take\na single step past here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF04",
+  "sig": "516433c76aeb4d82b80e",
+  "en": "I'll defend it to the last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF08",
+  "sig": "e1bccff8898e542a66d2",
+  "en": "Gah, more of them?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF0C",
+  "sig": "143dabddfe4f7604698b",
+  "en": "Gah! You rebel dogs!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF10",
+  "sig": "5fb570d5392887b1c8c2",
+  "en": "Gah. I couldn't hold them off...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF14",
+  "sig": "d2e57a54c334cbd71eae",
+  "en": "All right, forget the small fry.\nLet's take down their commander!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF28",
+  "sig": "c49f45cda6abb098cf6e",
+  "en": "This is it! We'll meet\nthe enemy head-on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF2C",
+  "sig": "f0792c37d8bc5d9f0cd8",
+  "en": "I'll defend this spot with my life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF30",
+  "sig": "e1bccff8898e542a66d2",
+  "en": "Gah, more of them?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF34",
+  "sig": "657ed3342fca55614619",
+  "en": "You bastards just won't die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF38",
+  "sig": "5fb570d5392887b1c8c2",
+  "en": "Gah. I couldn't hold them off...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF50",
+  "sig": "5d2753557fae8caf146a",
+  "en": "Hmph! So this is a last stand\nwith our backs to the water.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF54",
+  "sig": "d3ae4e70fadd942ecb7c",
+  "en": "Gah! The enemy's desperate, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF58",
+  "sig": "cdcd6b469f8a5d0d971d",
+  "en": "Not yet! I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF5C",
+  "sig": "6217d5262289d0fff361",
+  "en": "Ugh! This is... I suppose\nI should prepare for the end...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF60",
+  "sig": "8a64f7f9e04eed31b036",
+  "en": "Aargh! This is bad... It's a deep wound.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF64",
+  "sig": "cdcd6b469f8a5d0d971d",
+  "en": "Not yet! I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF68",
+  "sig": "6217d5262289d0fff361",
+  "en": "Ugh! This is... I suppose\nI should prepare for the end...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF6C",
+  "sig": "2640a6f3e3205809201f",
+  "en": "Hijikata... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF70",
+  "sig": "bf818cc6227950714b70",
+  "en": "Shimada! Damn you, imperial troops!\nI'll never forgive you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF74",
+  "sig": "6fba98b0c2d36da26d36",
+  "en": "Soma...! Damn it, it's not over!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF78",
+  "sig": "9fa7d7d48afeeb5a0159",
+  "en": "Corner them! We'll finish them here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF7C",
+  "sig": "ba6c3b03156f7cb9ea13",
+  "en": "Gah! You...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF80",
+  "sig": "b53eb3b0e4e3de57b402",
+  "en": "Don't falter! Advance!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF84",
+  "sig": "f465cc230dc694c05adb",
+  "en": "I don't... want to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF88",
+  "sig": "dfad703f673cc86407be",
+  "en": "Aaargh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FF8C",
+  "sig": "aeb3a02fc334de8d9f1e",
+  "en": "Eek! S-stay back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFC8",
+  "sig": "f80aaa5ac20f572ac25a",
+  "en": "Don't flinch! The enemy's exhausted!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFCC",
+  "sig": "29613f636cf5e1984076",
+  "en": "You just won't give up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFD0",
+  "sig": "0177f93bb64197ed5951",
+  "en": "I-it can't be. No...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFD4",
+  "sig": "2754db291118b5d79e4a",
+  "en": "Impossible! With these numbers...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFD8",
+  "sig": "32702196523b5f85e990",
+  "en": "Surround them and run them through!\nWe can't win if we hold back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFDC",
+  "sig": "4138fe653cefbf5bab6e",
+  "en": "You're my enemy, but... well... done.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFE0",
+  "sig": "7c7485a01db4f3f440b5",
+  "en": "Impossible. It's impossible!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFE4",
+  "sig": "844e88244a6864a8c403",
+  "en": "Are... are they monsters?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33FFE8",
+  "sig": "2869708b88c752fd8f2c",
+  "en": "They're demons...\nWe don't stand a chance...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340090",
+  "sig": "219e973374a79b67a7e2",
+  "en": "Master Sakamoto, I won't stand\nfor you going easy on me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340094",
+  "sig": "be16136f9a352cad27df",
+  "en": "Ah! You're...\njust as strong as I thought!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400B8",
+  "sig": "e37877f5e05748070228",
+  "en": "Sakamoto, I'm going\nall out from the start!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400BC",
+  "sig": "4e39c38a597a081e2eb8",
+  "en": "Gah! I never thought...\nyou'd be this good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400E0",
+  "sig": "ba24ecda9ec68576bd14",
+  "en": "Reckon I'll cut loose a little.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400E4",
+  "sig": "f6ce272505589a98fed6",
+  "en": "Who the hell are these guys?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400E8",
+  "sig": "1f8fc51b08f52511727e",
+  "en": "They're strong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400EC",
+  "sig": "b793945da082b132211f",
+  "en": "Gah, protect Master Katsu!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3400F0",
+  "sig": "99f235b6e61aba94dce6",
+  "en": "Gah! Everyone, hold them back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340108",
+  "sig": "9aa277f3c7268eeba355",
+  "en": "I'm heading straight\nfor Komatsu's estate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34010C",
+  "sig": "ae430674715fe27eb256",
+  "en": "You lot! I won't let\nyou ruin these talks!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340110",
+  "sig": "b3887c6bf35650c92622",
+  "en": "I couldn't protect them...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340114",
+  "sig": "8d120eb23c402af77a43",
+  "en": "That takes care of most of 'em.\nNow we just need to seal the deal.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340130",
+  "sig": "92b5b3aee05b8e8821b5",
+  "en": "First things first,\nI'll make for the exit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340134",
+  "sig": "08559d6daeb5208cbd9b",
+  "en": "Uh-oh, there sure are a lot\nof 'em. Can we get out?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340138",
+  "sig": "7bd660e1b2919b3feab1",
+  "en": "Let's take out the ones\naround us and get out of here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34013C",
+  "sig": "2a94cefb0f1172ce52a1",
+  "en": "Gah. Now... I'm in trouble.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340140",
+  "sig": "ed2bf004711d6e27860b",
+  "en": "...Miyoshi. I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340158",
+  "sig": "449121712cae5a91245b",
+  "en": "Sakamoto! Surrender quietly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34015C",
+  "sig": "739d4ac517773989a948",
+  "en": "Sakamoto! At least save yourself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340160",
+  "sig": "3bc3d2b39535a32b8f70",
+  "en": "Nakaoka! Don't talk like that.\nI won't let you die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340164",
+  "sig": "83afcfdd11b9a15580af",
+  "en": "Nakaoka!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340168",
+  "sig": "62a6eb8fc72dd3ab3d0d",
+  "en": "Ngh. I'd expect no less from the Ko-Chiba\ndojo's head pupil! But this ends now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34016C",
+  "sig": "7c03d51c7e01c43ac636",
+  "en": "M-Master Sasaki!\nThese men... They're strong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340170",
+  "sig": "33c719e0c6115fba1942",
+  "en": "This is where you'll be buried!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340220",
+  "sig": "415fceb32c591ba590cc",
+  "en": "You won't get away!\nI'm coming after you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340224",
+  "sig": "21dc86847bb7a2f1432f",
+  "en": "If I shake them off, I win.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340228",
+  "sig": "aa3afe349655ff22364b",
+  "en": "I'm getting away from here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34022C",
+  "sig": "7d23372537b6c00e8a70",
+  "en": "Gah. I've got to be patient.\nIf I get away, I win.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340248",
+  "sig": "37d54d2b086b5a818235",
+  "en": "How could I lose to the likes of them...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340270",
+  "sig": "1e10e6eb8afe124ffd00",
+  "en": "Master, you can leave this to me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340274",
+  "sig": "459289ecede655d3032c",
+  "en": "Violence? Well, that's hardly civil.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340278",
+  "sig": "147c3964c2a6bc5d68f2",
+  "en": "Gah! You people can't take a joke.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34027C",
+  "sig": "c739224c88b770ab8170",
+  "en": "Master! Sakamoto...\nI couldn't keep my promise.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340280",
+  "sig": "680c1f2fdcf233e2eed4",
+  "en": "Damn it! If only Izo weren't here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403B0",
+  "sig": "0e3afe264d391386f1ae",
+  "en": "Here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403B4",
+  "sig": "15560f9b27db7e076a65",
+  "en": "...So strong! Someone\nlike me could never...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403B8",
+  "sig": "846c2dd982632aa1e843",
+  "en": "Come at me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403BC",
+  "sig": "f84ad52c3de8551f9a10",
+  "en": "I see... So this is the famous Katsura...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403C0",
+  "sig": "5fd54859ca4f4840e942",
+  "en": "Well then, let's see what you can do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403C4",
+  "sig": "64ad72f45601853b8946",
+  "en": "So fast! I'd better stay on my toes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3403C8",
+  "sig": "68e3413b244f008cddf3",
+  "en": "...You're the real thing.\nI'd sure like to win.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340400",
+  "sig": "b7e0365a1e67589f9911",
+  "en": "Now then... How do I get out of this?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340404",
+  "sig": "c321dccf4603f17bf9ba",
+  "en": "Good, I've made it this far...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340408",
+  "sig": "ab8e126a9e3ddd5eb44d",
+  "en": "The enemy's in my way...\nCan I shake them off?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34040C",
+  "sig": "dd9894726eaf114d2412",
+  "en": "I sense enemies...\nIt's dangerous this way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340410",
+  "sig": "60d289661f54d9582aee",
+  "en": "I sense enemies...\nBut I think there's a place to hide.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340414",
+  "sig": "3b4129bf1364fd64e0b9",
+  "en": "I'll escape down the path at the back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340418",
+  "sig": "456bcd39201aad22eb1b",
+  "en": "There he is! It's Katsura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34041C",
+  "sig": "03b73844ae579480363b",
+  "en": "With so many men surrounding me...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340428",
+  "sig": "9f4d3192a4aca40e9d14",
+  "en": "Good grief. All I ever do is run.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34042C",
+  "sig": "1d4302fe31c40ca308f8",
+  "en": "There's the exit... But I need\nto lose these pursuers first...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340430",
+  "sig": "c321dccf4603f17bf9ba",
+  "en": "Good, I've made it this far...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340540",
+  "sig": "834c4f44e19cf8e403c9",
+  "en": "All right! Just the thing to get us fired\nup! Let's wipe these guys out, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340568",
+  "sig": "50f3a98e23e227424353",
+  "en": "I'll never forgive you bastards.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34056C",
+  "sig": "6b86554800aee2df9e68",
+  "en": "Mother...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340570",
+  "sig": "ee2f68583f70edcbc2e5",
+  "en": "Gah! S-someone help!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340574",
+  "sig": "6cbf1a38cdaca246b04a",
+  "en": "I won't stand for tyranny.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340590",
+  "sig": "17167e00240e1b5efdaa",
+  "en": "T-to die like this...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340594",
+  "sig": "07b9b300bc910c22c846",
+  "en": "That's... impossible...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340598",
+  "sig": "bc81eeb032fcef31f1c9",
+  "en": "Wh-what a bitter end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34059C",
+  "sig": "cbb078fe4d5fe21b1d25",
+  "en": "I won't lose! I can't afford to lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405B8",
+  "sig": "9496e753f7f7241c25e7",
+  "en": "A sneak attack? You cowards!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405BC",
+  "sig": "7d149da98063e1d37180",
+  "en": "N-no, I don't want to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405C0",
+  "sig": "1757b6a6a08d321cbb5c",
+  "en": "Gah! Th-this wasn't\nsupposed to happen...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405C4",
+  "sig": "131e44b9f7b6c77df4ff",
+  "en": "Come on! Show no mercy!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405C8",
+  "sig": "ae5efbbada9136b94467",
+  "en": "We've nothing to fear\nfrom the conservatives!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405CC",
+  "sig": "008c77971b867326c44f",
+  "en": "Keep fighting! Once we're\nthrough this, victory's ours!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405D0",
+  "sig": "a0eb939168195404dfa0",
+  "en": "S-surrender quietly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405D4",
+  "sig": "93e4894b5e0f1917f04f",
+  "en": "Let's settle this! Come and get me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3405D8",
+  "sig": "aed25568fbdcbd61cd1b",
+  "en": "It can't be!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340608",
+  "sig": "21a10f9367c29ed5fa80",
+  "en": "Hey, this is the moment of truth.\nI'm counting on all of you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34060C",
+  "sig": "0edfc5bdf430f0a11b3b",
+  "en": "Damn it! Beaten by the likes of you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340610",
+  "sig": "2487f5b11845709719d5",
+  "en": "I still have things left to do...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340614",
+  "sig": "117ebe456b071958aa7b",
+  "en": "This is bad. I'm going all out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340630",
+  "sig": "b1a1325d2c8fd957bcea",
+  "en": "Damn it, I don't want to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340634",
+  "sig": "bc81eeb032fcef31f1c9",
+  "en": "Wh-what a bitter end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340638",
+  "sig": "547c1d50a2eb0db9c73d",
+  "en": "Like hell... I'm gonna die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34063C",
+  "sig": "1987314e0db1f0b95021",
+  "en": "H-help me! Agh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340640",
+  "sig": "eb78f8870fd1b477597e",
+  "en": "How could I, of all people...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3406D0",
+  "sig": "2a3bdbb353c1617f352e",
+  "en": "I'll never forgive you, Satsuma!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3406D4",
+  "sig": "2d1922706f7b69073b2e",
+  "en": "I-I can't forgive you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3406D8",
+  "sig": "e4f2bc135cc315cbbbf7",
+  "en": "You Satsuma scum!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3406DC",
+  "sig": "73b11eb436b6ffc9f8c7",
+  "en": "See how I live my life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3406F8",
+  "sig": "b4d97fc957ebaa1e7e66",
+  "en": "Not before such important talks...\nI can't let these people come to harm.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3406FC",
+  "sig": "99cc53d9c4964eb56c80",
+  "en": "Give your all and find\nno fault with others!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340700",
+  "sig": "1605f597ff6a904944d8",
+  "en": "If I turn my back on them\nnow, these talks will fail.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340704",
+  "sig": "1605f597ff6a904944d8",
+  "en": "If I turn my back on them\nnow, these talks will fail.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340708",
+  "sig": "7aae6fc2f29e9003fd4f",
+  "en": "Gah! I lashed out without thinking.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34070C",
+  "sig": "d163e3f59cd9959e1198",
+  "en": "Gah. To back down now would be defeat.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340710",
+  "sig": "d163e3f59cd9959e1198",
+  "en": "Gah. To back down now would be defeat.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340714",
+  "sig": "6745a4f9d9cb12ba01cf",
+  "en": "Revere Heaven, love humanity.\nViolence achieves nothing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340718",
+  "sig": "40fd16742bd150e2f558",
+  "en": "Please believe in my sincerity.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340720",
+  "sig": "53042b01136be880db24",
+  "en": "I won't let you disrupt these talks.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340724",
+  "sig": "776a080ca064e944a0f0",
+  "en": "You're good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340728",
+  "sig": "3c7feca91111c7536ad9",
+  "en": "You're every bit as bold as they say!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34072C",
+  "sig": "3ea815e411d9be6f4014",
+  "en": "Ha ha! I'm Saigo, and I'm right here!\nThere's nobody inside.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340730",
+  "sig": "f883d37ac155452e42ac",
+  "en": "Ow! ...Now I'm in trouble.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340734",
+  "sig": "295e3458ca02699d4716",
+  "en": "Without Sakamoto here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340748",
+  "sig": "0b8d90ee59419fc4d940",
+  "en": "We'll force that gate\nopen and flush them out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34074C",
+  "sig": "bc3f8daea431fe8cc0bf",
+  "en": "Hmph! It's barely a scratch!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340860",
+  "sig": "e1013fe82c03ee484ad4",
+  "en": "Upstairs?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340864",
+  "sig": "2e16a2ccf33ca7cd9d97",
+  "en": "Ngh! I won't back down! Okubo,\nwe must drive out the foreigners!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340868",
+  "sig": "9d2a1a35b3b85134a715",
+  "en": "Then you leave me no choice!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340888",
+  "sig": "9719b6272d7bce1a1a54",
+  "en": "You're Nakamura, right?\nThe peddler has the secret letter.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34088C",
+  "sig": "e10bced5f1a4c41efbb0",
+  "en": "There are some strange types prowling\naround tonight, too. Be careful.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3408B0",
+  "sig": "2a3bdbb353c1617f352e",
+  "en": "I'll never forgive you, Satsuma!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3408B4",
+  "sig": "2d1922706f7b69073b2e",
+  "en": "I-I can't forgive you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3408B8",
+  "sig": "e4f2bc135cc315cbbbf7",
+  "en": "You Satsuma scum!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3408BC",
+  "sig": "73b11eb436b6ffc9f8c7",
+  "en": "See how I live my life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3408D8",
+  "sig": "35c7e0bc30effc3cd8fe",
+  "en": "Choshu's fate hangs in the balance.\nI can't back down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3408DC",
+  "sig": "2d0d429dad215a09aab7",
+  "en": "You tricked me, you Satsuma scum!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340900",
+  "sig": "16c1c4ae793e6b0a9ecc",
+  "en": "I'm not done. This is just the start.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340904",
+  "sig": "6976f0d96fe845d18295",
+  "en": "Not yet! It won't end like this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3409F0",
+  "sig": "bc7b4226f22a75e75fce",
+  "en": "Fool! Do you know who I am? I'm Sakuma!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3409F4",
+  "sig": "45e7874db4a829a2495b",
+  "en": "I can't die yet! Japan needs me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A18",
+  "sig": "f80aaa5ac20f572ac25a",
+  "en": "Don't flinch! The enemy's exhausted!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A1C",
+  "sig": "193f7a882fb42ef00894",
+  "en": "Mother... I'll go on ahead of you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A20",
+  "sig": "ba6c3b03156f7cb9ea13",
+  "en": "Gah! You...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A24",
+  "sig": "4ee69228f6f4f4f75132",
+  "en": "I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A28",
+  "sig": "18b89f3ae1b74103b875",
+  "en": "Kunishi... I couldn't protect you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A40",
+  "sig": "271d5a66d82e1cd37de7",
+  "en": "Ngh! I-I won't lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A44",
+  "sig": "5f4d58c42193e2d84131",
+  "en": "Gah! You're my enemy,\nbut you fight superbly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A68",
+  "sig": "f94634c6d867e0ec3bbe",
+  "en": "I'd better stay out\nof sight of the enemy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A6C",
+  "sig": "1d2945a0683336cb2d6a",
+  "en": "I sense someone nearby...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A70",
+  "sig": "1d2945a0683336cb2d6a",
+  "en": "I sense someone nearby...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A74",
+  "sig": "08853b8a5f18565457aa",
+  "en": "Now that I've made it this far...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A78",
+  "sig": "45a87f7e313e8a3052e6",
+  "en": "Who's there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A7C",
+  "sig": "b7300a323962aff5aa71",
+  "en": "If I strike from behind, can I keep\nthem from raising the alarm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A90",
+  "sig": "0edfc5bdf430f0a11b3b",
+  "en": "Damn it! Beaten by the likes of you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A94",
+  "sig": "38f041e129c5db238a68",
+  "en": "I'll make it back alive...\nI swear... to you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340A98",
+  "sig": "117ebe456b071958aa7b",
+  "en": "This is bad. I'm going all out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340B80",
+  "sig": "1a465860dd02453d9e40",
+  "en": "Damn it, who are these people?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BA8",
+  "sig": "dda8bcead323f806ad90",
+  "en": "I won't let our cause die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BAC",
+  "sig": "50fdcdc4d9d9fa2c9a65",
+  "en": "I, Yoshida, unworthy though I am, offer\nmy life to drive out the foreigners!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BB0",
+  "sig": "36b87aa6adc628aec0f6",
+  "en": "Yoshida! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BB4",
+  "sig": "1b2bd16f0ea1c2bd37ff",
+  "en": "Miyabe! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BD0",
+  "sig": "1e116e5486ba220c9a38",
+  "en": "Gah, you bastards!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BD4",
+  "sig": "f743235c4fd30f5b874d",
+  "en": "N-not here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BD8",
+  "sig": "9306947f56f2f20f0c43",
+  "en": "I-it can't be.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BDC",
+  "sig": "0c773693da97e6a27b58",
+  "en": "Even if I fall here,\nChoshu will rise again!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BF8",
+  "sig": "aa425657c9681a31b333",
+  "en": "Commander, let's just get out of here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340BFC",
+  "sig": "0de3c832217b19de9b8e",
+  "en": "This is bad. Too many of them...\nWe need to find another way out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C00",
+  "sig": "0de3c832217b19de9b8e",
+  "en": "This is bad. Too many of them...\nWe need to find another way out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C04",
+  "sig": "0de3c832217b19de9b8e",
+  "en": "This is bad. Too many of them...\nWe need to find another way out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C08",
+  "sig": "69a3fc0718036cf5c51c",
+  "en": "Commander! Let's escape\ndown this back street.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C0C",
+  "sig": "2cda880fb99b84f30f41",
+  "en": "Commander! Are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C10",
+  "sig": "9c70389b15eb1a089913",
+  "en": "Ngh! You don't know when to quit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C14",
+  "sig": "dc78867a2fb6ac448264",
+  "en": "...Master Ito!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C18",
+  "sig": "00a56fa4f2c8819f5076",
+  "en": "Commander! Enemy reinforcements!\nThere's no way out here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C48",
+  "sig": "c6e959012f588ac424ed",
+  "en": "What's wrong? Is that all\nthe head of Tennen Rishin can do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C4C",
+  "sig": "4e55ce32ef7d07fd7d42",
+  "en": "You're strong. So why would you...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C50",
+  "sig": "4d3b143cba187dec3b9c",
+  "en": "If that's all you've got,\nI can't accept you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340C54",
+  "sig": "a23daf557f39b370e65b",
+  "en": "So I couldn't change you after all...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D10",
+  "sig": "d7fdcf8c047ae1364967",
+  "en": "Come on, let's get this over with.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D14",
+  "sig": "11365f9694e77fa97093",
+  "en": "Is that all?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D18",
+  "sig": "7907c0921a3a335e8101",
+  "en": "You're not worth my time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D38",
+  "sig": "dd01a104e199a6c882bc",
+  "en": "It's time you made\nyour peace with death.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D3C",
+  "sig": "1b4beaca35fbe3f754ca",
+  "en": "Eek! Damn it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D40",
+  "sig": "2cb8bfbb7c0a88647c2d",
+  "en": "Stay back! Don't come near me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D60",
+  "sig": "3c3ad5f254397cfbccd1",
+  "en": "I'd best find Serizawa's room.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D64",
+  "sig": "cb2e64b136064ce623f2",
+  "en": "I mustn't make a sound...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D68",
+  "sig": "45a87f7e313e8a3052e6",
+  "en": "Who's there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D6C",
+  "sig": "5696ed3269f85e8264fa",
+  "en": "Hmph. I'm finally waking up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D70",
+  "sig": "4b9c207b8edd25b27af6",
+  "en": "Hah... Hah... Damn it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D88",
+  "sig": "5696ed3269f85e8264fa",
+  "en": "Hmph. I'm finally waking up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340D8C",
+  "sig": "4b9c207b8edd25b27af6",
+  "en": "Hah... Hah... Damn it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DB0",
+  "sig": "36d33b74569c7bde4ff5",
+  "en": "Hurry to the Ikedaya!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DB4",
+  "sig": "56956d5824dac55e353c",
+  "en": "Ngh. There are a lot of them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DB8",
+  "sig": "17a78491272770667872",
+  "en": "Gen... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DBC",
+  "sig": "dda8bcead323f806ad90",
+  "en": "I won't let our cause die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DC0",
+  "sig": "50fdcdc4d9d9fa2c9a65",
+  "en": "I, Yoshida, unworthy though I am, offer\nmy life to drive out the foreigners!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DC4",
+  "sig": "36b87aa6adc628aec0f6",
+  "en": "Yoshida! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DC8",
+  "sig": "1b2bd16f0ea1c2bd37ff",
+  "en": "Miyabe! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DCC",
+  "sig": "63b78a79d26c1e663bf2",
+  "en": "Toshi! What took you so long?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340DD0",
+  "sig": "8c6c42794d080f1ca189",
+  "en": "Hijikata! Looks like\nwe picked the right place.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E00",
+  "sig": "59953ed1bb000d94ba75",
+  "en": "Hmph! It's barely a scratch!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E04",
+  "sig": "cc0f90d2a805d32f50b5",
+  "en": "Hm. I'd expect no less\nof the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E28",
+  "sig": "8a64f7f9e04eed31b036",
+  "en": "Aargh! This is bad... It's a deep wound.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E2C",
+  "sig": "cdcd6b469f8a5d0d971d",
+  "en": "Not yet! I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E30",
+  "sig": "6217d5262289d0fff361",
+  "en": "Ugh! This is... I suppose\nI should prepare for the end...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E34",
+  "sig": "7bde0efe09609ed2b7df",
+  "en": "Shimada! Damn you, imperial troops!\nI'll never forgive you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E38",
+  "sig": "ba8af1173107f7c579dc",
+  "en": "Soma...! Damn it! I'm not done yet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E3C",
+  "sig": "5cfc7297f4e3aac1ffe0",
+  "en": "Don't flinch! The enemy's exhausted!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E40",
+  "sig": "29613f636cf5e1984076",
+  "en": "You just won't give up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E44",
+  "sig": "856bc4f6961d73d0f38d",
+  "en": "I-impossible! They're too strong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E48",
+  "sig": "f06de651bab6fc3dd6f1",
+  "en": "Why?! Why won't you give up?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E4C",
+  "sig": "056b5b5142835fef61a3",
+  "en": "If only Hijikata weren't here...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E50",
+  "sig": "b9f870b3e36ebd7e9c7f",
+  "en": "Impossible!\nThe bastard's still standing!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340E54",
+  "sig": "651aea2741f6eda99076",
+  "en": "Like hell I'll let you take me down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340EA0",
+  "sig": "651aea2741f6eda99076",
+  "en": "Like hell I'll let you take me down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340EC8",
+  "sig": "dda8bcead323f806ad90",
+  "en": "I won't let our cause die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340ECC",
+  "sig": "5a728f56ea601714f0b5",
+  "en": "I, Yoshida, unworthy though I am,\noffer my life for the Restoration!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340ED0",
+  "sig": "36b87aa6adc628aec0f6",
+  "en": "Yoshida! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340ED4",
+  "sig": "1b2bd16f0ea1c2bd37ff",
+  "en": "Miyabe! ...Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340EF0",
+  "sig": "e0335268e047a9037fa4",
+  "en": "Gah! What are you doing?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340EF4",
+  "sig": "ea6a11fbff09e2170237",
+  "en": "...This is... bad.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340EF8",
+  "sig": "a02c79999245efec7735",
+  "en": "Akesato... I'm sorry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340EFC",
+  "sig": "218c46df0aaef75f04ba",
+  "en": "Yamanami... I couldn't protect you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340F18",
+  "sig": "53824b5f6e636243c180",
+  "en": "I'm fine. I feel light on my feet today...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340F1C",
+  "sig": "3d7d6fbc10b6bd7d39f0",
+  "en": "Heh heh. If I can die... in battle...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M340F20",
+  "sig": "84bbd1d9955cf959c225",
+  "en": "Damn you! Why won't you die?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341030",
+  "sig": "a1d0434ae01399d98623",
+  "en": "If the townsfolk raise a fuss,\nI might be in a bit of trouble...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341034",
+  "sig": "e0808ada13bae367adc3",
+  "en": "Eek! Samurai, sir! It's treason!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341038",
+  "sig": "ac0335765f0ad1ce36ef",
+  "en": "Wh-who are you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34103C",
+  "sig": "8a269ecc21edb84d1f39",
+  "en": "Gah! Are you with the Tengu Party?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341040",
+  "sig": "2deed3920de13016db7d",
+  "en": "Tch. Did they get away?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341044",
+  "sig": "5e5f82240c6d5bb146a2",
+  "en": "Tch. Too many people on this street.\nI'll have to hold off for a while.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341058",
+  "sig": "4004894470c8136e1c86",
+  "en": "Damn it. You're a handful.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34105C",
+  "sig": "4cb5a83535eae544347a",
+  "en": "Who on earth is this?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341060",
+  "sig": "e7a5df5498088429ccdb",
+  "en": "Hm. You can back up your boasts.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341080",
+  "sig": "fa9aedc9a807396ce7e7",
+  "en": "It's even hotter with you fat slobs\naround. I'll scatter the lot of you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341084",
+  "sig": "dfad703f673cc86407be",
+  "en": "Aaargh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341088",
+  "sig": "6c061af6daf8c01c9375",
+  "en": "Damn you, Serizawa!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34108C",
+  "sig": "744fe8c09b49e8e815dc",
+  "en": "That's not fair!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341090",
+  "sig": "fc6e01cb971f10d4a728",
+  "en": "Ngh. You're good, ain't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3410A8",
+  "sig": "5cfc7b2a5d27dea326d8",
+  "en": "Ngh. You're strong.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3410D0",
+  "sig": "10fdc8ce4e08cf83774b",
+  "en": "And that's when you're drunk...?\nYou're a monster.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3410D4",
+  "sig": "7cb6fe316bb1eb2d511e",
+  "en": "Ha ha! You're good! Really good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411C0",
+  "sig": "84fc5b9cb136f2901dfa",
+  "en": "I won't let it end here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411E8",
+  "sig": "0f2d0443cb99ef438b1b",
+  "en": "Let's show the Shinsengumi\nthe might of the Mimawarigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411EC",
+  "sig": "0adba8c233b45a5d3597",
+  "en": "I'll give you an opening!\nYou deliver the finishing blow.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411F0",
+  "sig": "be2b274431da7977f3e7",
+  "en": "If I beat them myself, that proves nothing\nabout the Mimawarigumi's strength.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411F4",
+  "sig": "3055fd0caad3bbceac2d",
+  "en": "It won't show how strong\nthe Mimawarigumi is if I beat them myself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411F8",
+  "sig": "1dd90197564fbf1ceb79",
+  "en": "If I beat them myself, how will they\nsee the strength of the Mimawarigumi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3411FC",
+  "sig": "848452717bf552969707",
+  "en": "That's it! Keep it up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341200",
+  "sig": "d7ba214ae24ba5e162bc",
+  "en": "Good! Next!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341204",
+  "sig": "f466d35fb0bfc7c3236e",
+  "en": "There! I knew you could\ndo it if you tried!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341208",
+  "sig": "5444b440a1a4ff38b4b7",
+  "en": "Damn. If it were just the Shinsengumi...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341238",
+  "sig": "449121712cae5a91245b",
+  "en": "Sakamoto! Surrender quietly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34123C",
+  "sig": "c8b19827e49ce517832b",
+  "en": "Uh-oh. I don't like where this is going.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341240",
+  "sig": "f03f8403b87a1a49c45c",
+  "en": "Sakamoto! Are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341244",
+  "sig": "672d1ca7a7ae3263e7da",
+  "en": "Don't die, Sakamoto! ...Do you bastards\nhave any idea what you've done?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341248",
+  "sig": "b1819eb63d01358fedd4",
+  "en": "Sakamoto! At least save yourself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34124C",
+  "sig": "3bc3d2b39535a32b8f70",
+  "en": "Nakaoka! Don't talk like that.\nI won't let you die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341250",
+  "sig": "6edd77a7f6847c24690e",
+  "en": "Nakaoka! ...You bastards,\nI'll never forgive you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341254",
+  "sig": "0311efdb17ad020c69c3",
+  "en": "Ngh. A worthy foe indeed.\nBut this ends now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341258",
+  "sig": "ea1ce50e08cde8b6e947",
+  "en": "Eek! Hurry up and die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34125C",
+  "sig": "7c03d51c7e01c43ac636",
+  "en": "M-Master Sasaki!\nThese men... They're strong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341260",
+  "sig": "33c719e0c6115fba1942",
+  "en": "This is where you'll be buried!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3413F0",
+  "sig": "e72d21f4f385e777282f",
+  "en": "I'm Todo Heisuke of the Shinsengumi.\nI'm up first. Let's have a good match!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3413F4",
+  "sig": "65ed327568010fd73a62",
+  "en": "Ow! Hey, you're good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3413F8",
+  "sig": "51796b4f5d2501903411",
+  "en": "Uh-oh, this is bad. Am I losing ground?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3413FC",
+  "sig": "e1da5f130e0419269f5c",
+  "en": "Huh? But I was holding back...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341400",
+  "sig": "90af747631212dacbd94",
+  "en": "I'm Chiba Sanako of the Ko-Chiba dojo.\nLet us fight fair and square!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341404",
+  "sig": "16b1f9273276ee1aa817",
+  "en": "Chiba Sanako, at your service!\nYou're out of breath already, I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341408",
+  "sig": "fae9df28ac29f632d79a",
+  "en": "Ah! I let my guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34140C",
+  "sig": "bbfdf350122ddaf0a5e5",
+  "en": "You're strong! But I won't lose.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341410",
+  "sig": "8b22a87eafc2653a55eb",
+  "en": "Hee hee. That settles it!\nYou've still got a long way to go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341414",
+  "sig": "048f1d2dc0884658d7e4",
+  "en": "I'm Nagakura Shinpachi.\nLet's see what you can really do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341418",
+  "sig": "0c0575b72e22aff1e30c",
+  "en": "Nagakura Shinpachi of the Shinsengumi.\nYou've taken quite a beating.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34141C",
+  "sig": "8da8cf1e3604c0ba4c3e",
+  "en": "Hm, you're good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341420",
+  "sig": "7b6bf39644430ed8e52d",
+  "en": "Looks like... I'll have to get serious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341424",
+  "sig": "3b4af0fe13476ef3433a",
+  "en": "Hm. That was a decent match.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341428",
+  "sig": "e24a9f9a1b99c22ab947",
+  "en": "Name is Terry. Pleased to meet you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34142C",
+  "sig": "b3f292b3197d54f094b0",
+  "en": "Name is Terry. You all beat up.\nI think I can win!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341430",
+  "sig": "7b1103de4f4a0b8055aa",
+  "en": "Wow! International incident!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341434",
+  "sig": "b1f465702e545b194311",
+  "en": "This is trouble! In English,\nwe say \"in a pinch.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341438",
+  "sig": "6babc36aabd4390eb0c9",
+  "en": "You need much more practice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34143C",
+  "sig": "5badbe66965f4aa868dc",
+  "en": "All right, my turn!\nYou bastards sure kept me waiting!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341440",
+  "sig": "0f0f0f81a13740f50bab",
+  "en": "I'm Harada Sanosuke of the Shinsengumi!\nHey, hey, you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341444",
+  "sig": "a194bf3b3a1749f001ff",
+  "en": "You're pretty damn good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341448",
+  "sig": "82e120984ea2e24086e7",
+  "en": "Yeah! Now I'm fired up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34144C",
+  "sig": "104e2397fdb3b372961c",
+  "en": "So close! Come try again!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341450",
+  "sig": "8242294136f13ddfbdf2",
+  "en": "Kumakawa Kumajiro, wrestler of the\nOnogawa stable. Pleased to meet you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341454",
+  "sig": "dad3c06c8aac4d2090ff",
+  "en": "Kumakawa Kumajiro, wrestler\nof the Onogawa stable. I won't hold back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341458",
+  "sig": "6b20169229d27c4ae81d",
+  "en": "Ngh. You're good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34145C",
+  "sig": "d5608a1c3200d8013c1f",
+  "en": "Gah! How could I let that happen?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341460",
+  "sig": "98c36be11cbb932184fb",
+  "en": "That's what you get for underestimating\nan Osaka wrestler!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341464",
+  "sig": "b48388e4dcd2ab44c1fd",
+  "en": "I'm Okita of the Shinsengumi.\nAlmost there! Don't let your guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341468",
+  "sig": "21f3d809dd7522509e53",
+  "en": "I'm Okita of the Shinsengumi.\nOne more push! Let's do our best.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34146C",
+  "sig": "7cb6fe316bb1eb2d511e",
+  "en": "Ha ha! You're good! Really good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341470",
+  "sig": "fa69f8d48ece265e8af0",
+  "en": "Well... I can't keep laughing this off...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341474",
+  "sig": "4b06fda1735118388984",
+  "en": "Oh? Is it over? You must've just\nhad bad luck. Yes, that's it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341478",
+  "sig": "c4ff16588011d9855d24",
+  "en": "I'm Hijikata. Let's go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34147C",
+  "sig": "9a4eeefdaaf87b6aacc5",
+  "en": "I'm Hijikata. Hmph.\nThink you can win in that state?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341480",
+  "sig": "cb8d841064982109eb09",
+  "en": "Gah! I got cocky.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341484",
+  "sig": "65bd34ade3e1c89cb266",
+  "en": "Gah! I won't let you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341488",
+  "sig": "790cec19679fef953935",
+  "en": "Hmph. Is that all?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34148C",
+  "sig": "4ef6e10ee6f505f5f1f0",
+  "en": "Name's Sakamoto Ryoma, from Tosa.\nYou look like a tough one.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341490",
+  "sig": "29eb5183137086f0a426",
+  "en": "Name's Sakamoto Ryoma, from Tosa.\nIt's been a while since I had a bout.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341494",
+  "sig": "eb770368ff1650f6c7ff",
+  "en": "You're good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341498",
+  "sig": "58c8537fe3f1d186ec10",
+  "en": "...You're the real thing.\nI'd sure like to win.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34149C",
+  "sig": "6f563fff8386f1e1cdac",
+  "en": "Aw, hell. Looks like\nI put an end to your run.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414A0",
+  "sig": "4ad5488078294978fc4f",
+  "en": "Kondo Isami, commander of the Shinsengumi!\nThis is the final match! Here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414A4",
+  "sig": "f5285ddfbaa827e155fa",
+  "en": "Kondo Isami, commander of the Shinsengumi!\nLast match. No mercy! Prepare yourself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414A8",
+  "sig": "9799e543a419e4858985",
+  "en": "Hm! Impressive. I acknowledge\nyou as a worthy opponent!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414AC",
+  "sig": "1838e327df5f141b4f41",
+  "en": "Well done! No wonder\nyou made it this far.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414B0",
+  "sig": "e991baf3c7931582060f",
+  "en": "So close! I look forward\nto our next match.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414E0",
+  "sig": "a82c99b2c5665823fc30",
+  "en": "You can't suspend this mission!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414E4",
+  "sig": "4eac43c228ba8ed8963d",
+  "en": "Damn it! They found me out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414E8",
+  "sig": "c3ee9182f76dea95e197",
+  "en": "You want a fight, punk?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414EC",
+  "sig": "98c63e0d33cd1f3ccaf9",
+  "en": "What is it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3414F0",
+  "sig": "41d0dcb734b80f1475ea",
+  "en": "You're wide open!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341670",
+  "sig": "c3d960c273797da21619",
+  "en": "It's a comfort having you with me.\nI'm counting on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341674",
+  "sig": "a2ecb97990cac42f18ae",
+  "en": "Sh-Shinbei the Manslayer?! D-damn it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3416C0",
+  "sig": "409a9eb838ae8e6aa92c",
+  "en": "Wh-who's there?!\nS-someone come quickly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3416C4",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3416C8",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341710",
+  "sig": "3340b4db2b13b82d88c0",
+  "en": "Aha! Found you, you scoundrels! I'll cut\nyou down here for opposing the shogun!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341714",
+  "sig": "732424a6d0b039db7b66",
+  "en": "You all seem to be arguing, but one\nway or another, this is the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341760",
+  "sig": "3517165296cee21144ce",
+  "en": "Hm? The Loyalist Party sent\nyou after me? I'll kill you instead!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3417B0",
+  "sig": "fbc4d06141dcf7c4fa35",
+  "en": "You fools yammer on about driving out\nforeigners... I won't die at your hands!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341800",
+  "sig": "22f2303ffa6d05355489",
+  "en": "Heh heh. A foreigner...\nI'll enjoy cutting you down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341804",
+  "sig": "0a27c34dcbd11b2d2339",
+  "en": "Eek! Wh-who are you people?!\nP-please stay away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341808",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3418F0",
+  "sig": "49d216cb5c599900df4b",
+  "en": "Oh, hello. Go easy on me, won't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341904",
+  "sig": "396e46a95810cbd70531",
+  "en": "Show me what you can do. Here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341918",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34192C",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341940",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341950",
+  "sig": "01e61c996d1e6486aba5",
+  "en": "Gah, they spotted me...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341954",
+  "sig": "268d614a7fa9af2d4b08",
+  "en": "Idiot! They followed you?! ...No matter.\nYou've seen us, so you won't leave alive!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341958",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34195C",
+  "sig": "1cb7f6b8b97db47a51e6",
+  "en": "Damn it, I let them get away...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341960",
+  "sig": "c49d3bde248bbce25687",
+  "en": "That looks like the spy...\nI'll follow without being seen...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341964",
+  "sig": "5d389afe989cfd40530e",
+  "en": "The spy's on guard...\nI'll find a place to hide.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3419A0",
+  "sig": "ee83b9940fb844bcf5a1",
+  "en": "I'm counting on you.\nI can't die in a place like this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3419A4",
+  "sig": "48fba1645eda34ab977e",
+  "en": "Ow, ow, ow, ow, ow...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3419A8",
+  "sig": "edb4a24820991f3234ed",
+  "en": "Hmph, another catch... Prepare to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3419F0",
+  "sig": "ebb323ba16b1f2c34297",
+  "en": "You're with the Loyalist Party?! Gah...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3419F4",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341A40",
+  "sig": "8fe097cc135d0745eb74",
+  "en": "Hm? Who the hell are you?\nOh, well... Die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341A90",
+  "sig": "6b132d30db6bb637dedf",
+  "en": "You've seen through me,\nso I've got no choice... Die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341A94",
+  "sig": "f3337a9785d47aa11c15",
+  "en": "...? Damn, did the culprit blend\nin with the fleeing townsfolk...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341A98",
+  "sig": "56f0437a9bf4a93533f4",
+  "en": "...Anyone suspicious? No, I haven't\nseen anyone like that around here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341A9C",
+  "sig": "2dc0c2ce0ce5d138b8f1",
+  "en": "Wh-what is it? Do you want something?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341AA0",
+  "sig": "c4e93be9651568bd2d20",
+  "en": "Hm? We're busy. Go away.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341AA4",
+  "sig": "45c5c9ce6b3b1553e7ec",
+  "en": "Wh-what do you want?\nI haven't done anything wrong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341AA8",
+  "sig": "31f0364f441df7cc8aac",
+  "en": "Anyone suspicious? Come to think of it,\nI did see a peddler I didn't recognize...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341B08",
+  "sig": "928cc9404ed05f97dad4",
+  "en": "Well then, I'm counting on you\nto escort me to my destination.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341B0C",
+  "sig": "a74695d779b4769d20e7",
+  "en": "You look busy. Use this to keep your\nbelongings from slipping off your sash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341B80",
+  "sig": "bcc14af854925a6c7806",
+  "en": "I've been looking forward\nto fighting you. Let's go!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341B94",
+  "sig": "6082b69420152c019845",
+  "en": "Hmph... Here I come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BA8",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BBC",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BD0",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BE0",
+  "sig": "a73a9bcb4d0826e68afe",
+  "en": "Walk slowly toward me.\nWhatever you do, don't act suspicious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BE4",
+  "sig": "5da2b4a4683fad31512a",
+  "en": "Good. Cross the bridge and come\nstraight here. Don't turn around or run!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BE8",
+  "sig": "97f10a27e10e52d8b102",
+  "en": "What?! I've been set up?!\nDamn it, I'll kill you instead!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BEC",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BF0",
+  "sig": "d3a3c6bbcac8b36b56c0",
+  "en": "You look like you want something. Here,\nhave some rakugan. It's a Kyoto specialty.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BF4",
+  "sig": "ee7e146fc360d6caa9ba",
+  "en": "Wrong way! Get back here, quick! Cross\nthe bridge and come straight ahead, got it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341BF8",
+  "sig": "01a68eb972655e00673d",
+  "en": "Idiot! I told you to come\nstraight ahead! Hurry back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341C30",
+  "sig": "71b65d7fc192841766cb",
+  "en": "Hm? Is that... Kuwajiro the Manslayer\nof the Shinsengumi? Interesting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341C34",
+  "sig": "98482fef886d7fe3afdc",
+  "en": "Gensai the Manslayer's here, too?! I'll\nclaim the glory for myself! Here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341C38",
+  "sig": "407e88bcf417a41d098a",
+  "en": "Tch, you're good... but not good enough!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341C80",
+  "sig": "d1e6f4cbb03b016f603c",
+  "en": "Hmph. The domain sent you after me?\nI'll kill you instead!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341C84",
+  "sig": "4e2addbb3d7871855cb6",
+  "en": "Gah! Y-you're strong...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341CD0",
+  "sig": "6fe8ff42dd33526b8b51",
+  "en": "Struggling against enemies like these...?\nI'll show you how it's done!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341CD4",
+  "sig": "2283d7971ebd4dbe061a",
+  "en": "Oh, no! Th-this is bad.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D20",
+  "sig": "14a7279d2f94adc81507",
+  "en": "You sniffed me out, eh...?\nBut I can't die yet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D70",
+  "sig": "c73dc360d15a48d8c60b",
+  "en": "Listen. Never strike first. I'll guard\nthe entrance. I'm counting on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D74",
+  "sig": "2d6c205a1e434db91733",
+  "en": "Tch. This is getting out of hand...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D78",
+  "sig": "8edea8796b3e3a1f5e21",
+  "en": "No! Don't let any more\nof the staff get killed!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D7C",
+  "sig": "85e7105eac7363d631a1",
+  "en": "Hmm? I'm just enjoying\nmy drink here... Leave me alone!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D80",
+  "sig": "c91eded11633dcb987c1",
+  "en": "You boor...! I'll cut you down myself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D84",
+  "sig": "0d40550d9eab33b2338d",
+  "en": "Ngh... Come and fight me!\nHow dare you make a fool of me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341D88",
+  "sig": "3c4de524e60f0eaaa960",
+  "en": "Hmph! I'll let you off\nwith that for today!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341DC0",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E38",
+  "sig": "049b455eeea0d8418b0c",
+  "en": "I'll do my best to learn from you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E4C",
+  "sig": "aa32064bb9a0f683ced2",
+  "en": "Real training means fighting in earnest.\nDon't hold back! Give it your all!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E60",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E74",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E88",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E90",
+  "sig": "505ea6c56dc4b3537627",
+  "en": "Listen! Don't let\nthe enemy past this point!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E94",
+  "sig": "e9c3793b049853629eb8",
+  "en": "Damn, they got through...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E98",
+  "sig": "a27cff5b134dee31d5b8",
+  "en": "Oh no... Takasugi's going to be furious.\nWe can't let anyone else through!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341E9C",
+  "sig": "37a9409958de8f8763ce",
+  "en": "Hmph, peasants and townsfolk getting above\nyourselves... I'll crush the Kiheitai here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341EE0",
+  "sig": "8aaba3f4114c7a991c5e",
+  "en": "All I want is a worthy opponent...\nNow, let us fight fair and square!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341EE4",
+  "sig": "b77b68af1139d01b2891",
+  "en": "Heh, you're strong... I'm delighted!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341F30",
+  "sig": "7b5788828b1c556a77c9",
+  "en": "You got this far inside...? Well,\nyou won't get a step farther!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341F80",
+  "sig": "f4df01280efdd32eef95",
+  "en": "I hear bandits prowl these parts...\nLet's proceed with caution.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341F84",
+  "sig": "cbd376f94b2bb6948af7",
+  "en": "Gah! Oh no, they're going to get me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341F88",
+  "sig": "6f9e174c2feada1dd188",
+  "en": "Yamagata, commander of the Kiheitai?!\nA big catch! I'll take your head!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M341FD0",
+  "sig": "10bf0ad44bde5ae1529c",
+  "en": "What, even here...?! Like hell\nI'll lose to a band of rebels!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342070",
+  "sig": "d4a19549e575f5fbf383",
+  "en": "I-I'm counting on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342074",
+  "sig": "f5009150ce06296f0b1d",
+  "en": "S-so that's what it feels like\nto cut someone down... Gah.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342078",
+  "sig": "84ebaef1e69d4901d738",
+  "en": "Hah... Hah... Kill or be killed... So this is\nwhat a real sword fight feels like...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34207C",
+  "sig": "c896eda7d45f4c8cf409",
+  "en": "I-I'll do my best!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342098",
+  "sig": "991f074f3ccc22c3e3a0",
+  "en": "Hmm... Here I come, then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3420AC",
+  "sig": "3675a7e9bd48c254b770",
+  "en": "Heh, it's a bit of a pain,\nbut... I won't hold back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3420C0",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3420D4",
+  "sig": "349b5301785980c83f97",
+  "en": "Should a guy like me be teaching\nsecrets...? Oh, well. Try to beat me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3420E0",
+  "sig": "9f3ff188f1c8ed46f676",
+  "en": "Scum like you are ruining the country!\nHold still and let your blood rust my blade!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342130",
+  "sig": "3701ca8dda6211b1a2f9",
+  "en": "Wh-who's there?! A... a thief?!\nSomeone! Is anyone there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342134",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342180",
+  "sig": "d39369700bb37d04ab05",
+  "en": "You draw steel on the Shinsengumi? Laughable!\nYou'll learn your folly the hard way!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3421D0",
+  "sig": "2e188854e727000ec87c",
+  "en": "Pursuers... I'll cut them down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342220",
+  "sig": "50498b348f9175db8187",
+  "en": "Is it safe in an alley this dark...?\nI-I'm counting on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342224",
+  "sig": "a5b97eba29b1a6c2d84d",
+  "en": "...Die.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342228",
+  "sig": "6782336fce0c1ff56381",
+  "en": "Keep this quiet. Japan's bound to open its\nports. This is the weapon of the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342270",
+  "sig": "d400b18158064d1c1733",
+  "en": "Someone's been killed...?\nWe've got to stop this, quick!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342274",
+  "sig": "45cc27a95738258d021f",
+  "en": "Another casualty...!\nWe can't allow even one more!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342278",
+  "sig": "ea36f5e30f32fdb23d1d",
+  "en": "Who the hell are you?\n...Get in my way and I'll kill you first!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34227C",
+  "sig": "e28e2177d1b5b391f289",
+  "en": "Save as many townsfolk\nas you can! Please hurry!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342280",
+  "sig": "0b23958ffe27a276b2bd",
+  "en": "Another one... Damn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342284",
+  "sig": "732424a6d0b039db7b66",
+  "en": "You all seem to be arguing, but one\nway or another, this is the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3422C0",
+  "sig": "8eda617a32e5665b5fd7",
+  "en": "Ah... You look like quite a fighter.\nBut I can't back down now, either!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3422C4",
+  "sig": "69f2664e1a5ccc09052b",
+  "en": "Gah, you're as strong as I thought...\nAm I no match for you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342310",
+  "sig": "9f8a7c51bdf48dd58ec6",
+  "en": "I-I'm so glad you're here!\nLet's get out of this estate, quick!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342314",
+  "sig": "8be77eabedfdcc7afedd",
+  "en": "Q-quick, let's get out of here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342318",
+  "sig": "3a87d779399d0b88677f",
+  "en": "Gah, we can't escape with the enemy here!\nLet's take out the ones by the exit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342338",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342388",
+  "sig": "cc92e6071f015917a9fe",
+  "en": "I hope I haven't lost my touch...\nWell, let's give it a go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34239C",
+  "sig": "79f0f3c4bf0253887875",
+  "en": "Looks like you've come a long\nway yourself. Here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3423B0",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3423C4",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3423D8",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3423EC",
+  "sig": "141a34bdd74f62a4a1a3",
+  "en": "If you beat me, you'll learn the secrets.\nDon't hold back. Come at me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3423F0",
+  "sig": "1337bb9e30bb92161233",
+  "en": "You're tied to the Kaientai, aren't you?!\nYou'll pay for our humiliation with your life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3423F4",
+  "sig": "a138d986510fa416ac64",
+  "en": "Gah... Damn it! I won't lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342440",
+  "sig": "46daaec0b1f0b22258e6",
+  "en": "We of the Mimawarigumi keep Kyoto safe!\nStand still and take my blade, you scoundrel!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342444",
+  "sig": "1e69b1a7bd44df2c5ca6",
+  "en": "What...? I-I never dreamed\nyou'd be this strong...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342490",
+  "sig": "a408b6ff4dcf9f502281",
+  "en": "Good. I'm counting on you to see\nme through the journey.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342494",
+  "sig": "93a4c8c0f2719274d9e5",
+  "en": "Gah, I can't die in a place like this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342498",
+  "sig": "78692bd24b8f2e570f6f",
+  "en": "You're Okubo of Satsuma!\nI'll take your life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34249C",
+  "sig": "a74695d779b4769d20e7",
+  "en": "You look busy. Use this to keep your\nbelongings from slipping off your sash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3424E0",
+  "sig": "459354e45ff9aca6835f",
+  "en": "Chestoooo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342530",
+  "sig": "044399f96ee56277379e",
+  "en": "Tch, you saw through me...\nSorry, but you'll have to disappear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342534",
+  "sig": "8b992589bc4fc3e4fe44",
+  "en": "...What can I do for you? Someone\nsuspicious? Well... Nobody comes to mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342538",
+  "sig": "84ac7908d1b8e5c94729",
+  "en": "Someone suspicious? Beats me! Ask\nthe old man nearby. He knows everything!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34253C",
+  "sig": "98c938ce5e2067dd4302",
+  "en": "Hm, someone suspicious... Well,\ndon't let appearances fool you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342540",
+  "sig": "e3a4db4b7359e4c4c1b3",
+  "en": "Oh? The head clerk...\nWait a moment! But just now... Hmm.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342544",
+  "sig": "db109b90ba4f3d517b65",
+  "en": "If a merchant could carry a sword\nand fight well... That would come in handy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342548",
+  "sig": "f3337a9785d47aa11c15",
+  "en": "...? Damn, did the culprit blend\nin with the fleeing townsfolk...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342580",
+  "sig": "9e8732fb2dc33ac17e69",
+  "en": "Who the hell are you?! You must be out\nof your mind to challenge the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342584",
+  "sig": "09250d74194a596ed750",
+  "en": "I'm in trouble. How could I face\nher...? No, it's not over yet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342620",
+  "sig": "30581137e6f1a609a013",
+  "en": "I'd like to see just how good you are!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342634",
+  "sig": "2da8cf22ca74573891d9",
+  "en": "If you'll have me, I'll spar with you\nas much as you like. Now, en garde!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342648",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34265C",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342670",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342684",
+  "sig": "141a34bdd74f62a4a1a3",
+  "en": "If you beat me, you'll learn the secrets.\nDon't hold back. Come at me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342690",
+  "sig": "7265e69fc1fc175d7fd7",
+  "en": "All right! Stay sharp, everyone!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342694",
+  "sig": "5c9c31820332cdc34866",
+  "en": "Gah, they're strong...!\nSo Katsura was right after all...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342698",
+  "sig": "f5968a18a88fe49bf14b",
+  "en": "Hmph, the Mibu Roshigumi, eh...?\nLet's see what you're made of!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3426E0",
+  "sig": "fd8687d918e902386a46",
+  "en": "Dog of the shogunate!\nI'll bring down Heaven's wrath on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342730",
+  "sig": "8ffbefdd40b055db6b7b",
+  "en": "Hm, a Wolf of Mibu...\nVery well. I'll take you on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342734",
+  "sig": "f305ec4263d444a34aee",
+  "en": "Damn! Only a minute left!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342780",
+  "sig": "99b234be8bfc55e40798",
+  "en": "The Wolves of Mibu?! Damn, you sniffed\nme out... Then I'll cut you all down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342784",
+  "sig": "439219a19db12bbe6481",
+  "en": "Suspicious? Oh, the head clerk at the shop\nsaid he'd seen a strange man lately.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342788",
+  "sig": "14a93db7369844cd0501",
+  "en": "Suspicious? Yes, one man was dressed as\na peddler but didn't act like a merchant at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34278C",
+  "sig": "8afd1afbc126cdf7a5ef",
+  "en": "M-me, a lawless ronin?! No! Oh, maybe\nit's that person I saw just over there...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342790",
+  "sig": "732424a6d0b039db7b66",
+  "en": "You all seem to be arguing, but one\nway or another, this is the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3427D0",
+  "sig": "8d2f451b6eeee1dd44dd",
+  "en": "I'm counting on you to protect me...\nI can't die yet.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3427D4",
+  "sig": "018430e562d7ec376b86",
+  "en": "Hmph, you're going no farther!\nI'll take your life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3427D8",
+  "sig": "a74695d779b4769d20e7",
+  "en": "You look busy. Use this to keep your\nbelongings from slipping off your sash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342870",
+  "sig": "11a068654ec3d63adeac",
+  "en": "Hmm, well, go easy on me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342898",
+  "sig": "8449ace791bdd9eb041a",
+  "en": "Right, let's see what you can do!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3428C0",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3428E8",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342910",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342938",
+  "sig": "6c91d794b4ff4c3e8d7d",
+  "en": "If you want the secrets of Tama\nswordsmanship, show me your skill!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342940",
+  "sig": "4c5c20323e75793da6c9",
+  "en": "Th-the Wolves of Mibu! Oh no, let's run!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342944",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342948",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342990",
+  "sig": "864e07f1e57927266e1a",
+  "en": "There! The Shinsengumi! You shogunate\ndogs oppose our ideals! I'll cut you down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3429E0",
+  "sig": "58c03803a5cf4729ddee",
+  "en": "The famed Shinsengumi?\nLet's see what you can do!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A30",
+  "sig": "5ea988c7227811320b43",
+  "en": "Gah! You saw through me!\nIn that case...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A34",
+  "sig": "f3337a9785d47aa11c15",
+  "en": "...? Damn, did the culprit blend\nin with the fleeing townsfolk...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A38",
+  "sig": "1e712bcc877d159424a5",
+  "en": "...Someone suspicious?\nI can't think of anyone at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A3C",
+  "sig": "6d38db9c727ecf0be076",
+  "en": "Eh, someone suspicious? Come to think\nof it, I did see a stranger a moment ago...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A40",
+  "sig": "98d6df0a881184eba074",
+  "en": "Oh, someone suspicious... I'm not\nfrom around here, so I wouldn't know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A44",
+  "sig": "18f13557801655bc2cc4",
+  "en": "Hm? No, there's nothing suspicious\nabout me. I'm just standing here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A48",
+  "sig": "d9db865330d372cd62c7",
+  "en": "Hmm, did that shop always have\nsomeone like that...? Hmm... Hmm.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342A80",
+  "sig": "f48d37cf3f024c407af7",
+  "en": "Th-the Shinsengumi?! How did you find\nthis place?! Damn it, I can't die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342AD0",
+  "sig": "165e39178080c34426a3",
+  "en": "Listen, let's take as many\nof them alive as we can.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342AD4",
+  "sig": "7630bb904854f0175cc3",
+  "en": "Without Takeda here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342B20",
+  "sig": "361e0aac4ec9bae5e270",
+  "en": "I'm not much good at dojo swordplay...\nWell, let's give it a try.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342B48",
+  "sig": "de9fe8131b7db7c6882e",
+  "en": "All right, don't hold back! Come at me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342B70",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342B98",
+  "sig": "0029da6fa61a02eae165",
+  "en": "Beat me and you'll learn the secrets.\nMind you, there's not a chance of that!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342BC0",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342BE8",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C10",
+  "sig": "6c91d794b4ff4c3e8d7d",
+  "en": "If you want the secrets of Tama\nswordsmanship, show me your skill!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C20",
+  "sig": "a0cdb33928d6ae1a626a",
+  "en": "Damn it! Don't let anyone die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C24",
+  "sig": "23b1816c063a0f99e6f3",
+  "en": "No more casualties!\nWe can't afford another one!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C28",
+  "sig": "ea36f5e30f32fdb23d1d",
+  "en": "Who the hell are you?\n...Get in my way and I'll kill you first!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C2C",
+  "sig": "a76739cf3568a6f8ba08",
+  "en": "Listen, let's stop that bastard slashing\npeople before he hurts any more townsfolk!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C30",
+  "sig": "d4d430d821129f204f15",
+  "en": "Damn it, another casualty...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C34",
+  "sig": "6782336fce0c1ff56381",
+  "en": "Keep this quiet. Japan's bound to open its\nports. This is the weapon of the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342C70",
+  "sig": "9a23b8da832df620aa07",
+  "en": "What? The Wolves of Mibu came all\nthe way out here?! ...Fine. Let's get them!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342CC0",
+  "sig": "171be6929c2964ad3a6c",
+  "en": "Someone suspicious? Um, the peddler\nmight know more about that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342CC4",
+  "sig": "66c715232760eb43cb83",
+  "en": "Oh, there's a face I don't recognize.\nSomeone who knows the area better might know...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342CC8",
+  "sig": "c8e8cbd0f18b0a391776",
+  "en": "Hm, someone suspicious was just over there.\nWe're worried, too. Can't you do something?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342CCC",
+  "sig": "ed88f78975f6e9bdc41a",
+  "en": "Tch, you sniffed out this place, too...\nNo choice then. You die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D10",
+  "sig": "a6f7ce99d00541ee4be0",
+  "en": "I-I'm safe, right?! Don't let\nthe enemy anywhere near me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D14",
+  "sig": "e3705a34cfcf6d7176e6",
+  "en": "Heh heh heh. You're going\nno farther! Give up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D60",
+  "sig": "01e61c996d1e6486aba5",
+  "en": "Gah, they spotted me...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D64",
+  "sig": "268d614a7fa9af2d4b08",
+  "en": "Idiot! They followed you?! ...No matter.\nYou've seen us, so you won't leave alive!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D68",
+  "sig": "6782336fce0c1ff56381",
+  "en": "Keep this quiet. Japan's bound to open its\nports. This is the weapon of the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D6C",
+  "sig": "f354fbcb74a57a9ffca4",
+  "en": "Damn, did I let them escape...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D70",
+  "sig": "be6e6489cef8c944701b",
+  "en": "That civilian, then...\nI'll follow without being seen...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D74",
+  "sig": "5c112dc3a52561b65216",
+  "en": "They'll be on guard...\nI'd better find a place to hide.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342D78",
+  "sig": "f305ec4263d444a34aee",
+  "en": "Damn! Only a minute left!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342DB0",
+  "sig": "d4a19549e575f5fbf383",
+  "en": "I-I'm counting on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342DB4",
+  "sig": "f5009150ce06296f0b1d",
+  "en": "S-so that's what it feels like\nto cut someone down... Gah.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342DB8",
+  "sig": "84ebaef1e69d4901d738",
+  "en": "Hah... Hah... Kill or be killed... So this is\nwhat a real sword fight feels like...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342DBC",
+  "sig": "c896eda7d45f4c8cf409",
+  "en": "I-I'll do my best!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342DC0",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342E28",
+  "sig": "1d4287d5f57ee6a4e36c",
+  "en": "Heh heh, you have promise...\nHere I come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342E50",
+  "sig": "45ae717f4771c9859d06",
+  "en": "I don't have all day... Oh,\nvery well. I'll take you on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342E78",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342EA0",
+  "sig": "0029da6fa61a02eae165",
+  "en": "Beat me and you'll learn the secrets.\nMind you, there's not a chance of that!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342EC8",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342EF0",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F18",
+  "sig": "6c91d794b4ff4c3e8d7d",
+  "en": "If you want the secrets of Tama\nswordsmanship, show me your skill!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F20",
+  "sig": "0c6d0660c811d5d4274d",
+  "en": "Cross that bridge and walk slowly toward me.\nWhatever you do, don't act suspicious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F24",
+  "sig": "db9efe0b05973b58f0f9",
+  "en": "Good, you're being followed. Walk\nstraight ahead. Don't turn around or run!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F28",
+  "sig": "97f10a27e10e52d8b102",
+  "en": "What?! I've been set up?!\nDamn it, I'll kill you instead!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F2C",
+  "sig": "73ca1ef84ac1dc11b19f",
+  "en": "Gah, did they get away...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F30",
+  "sig": "5b67b45ab1184cf347a6",
+  "en": "It's nice to forget affairs of state\nand play around like this sometimes, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F34",
+  "sig": "3d1742bb8d7a470d1f07",
+  "en": "Wrong way! Hurry back!\nCross the bridge to the south, got it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F38",
+  "sig": "95cffe02cd1efe36633b",
+  "en": "Not that way!\nHurry back and walk due south!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F70",
+  "sig": "85eec3e9dece55d7f3af",
+  "en": "Let's be careful.\nWe mustn't kill anyone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F74",
+  "sig": "a781a24d1d014d145784",
+  "en": "The Shinsengumi...!\nLike hell I'll let you catch me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342F78",
+  "sig": "83bb465a233fb334d45d",
+  "en": "Without Yamazaki here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M342FC0",
+  "sig": "58082d5e11f6cbcff36b",
+  "en": "The Shinsengumi, you say...?\nI'll cut you down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343010",
+  "sig": "5ea988c7227811320b43",
+  "en": "Gah! You saw through me!\nIn that case...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343014",
+  "sig": "f3337a9785d47aa11c15",
+  "en": "...? Damn, did the culprit blend\nin with the fleeing townsfolk...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343018",
+  "sig": "41333322de78a463e371",
+  "en": "...Oh, someone suspicious? Well,\nthere might be, in times like these.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34301C",
+  "sig": "f497c7e667810ef89732",
+  "en": "...I look suspicious to you? How rude.\nI'm just waiting for someone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343020",
+  "sig": "ce123f9d44fd1f4d4944",
+  "en": "Brrr, it's cold... Huh? Someone suspicious?\nI'd be wary of places with few people.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343024",
+  "sig": "3a3cb45b093fc50d451a",
+  "en": "Oh, someone suspicious? Wouldn't you be\nsuspicious of someone hiding their face?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343028",
+  "sig": "676033e3bcbdbae3e8fc",
+  "en": "Hmm, that person I just saw...\nI've never seen them around here before.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343060",
+  "sig": "bf65ab1ed0a1c8be6dbb",
+  "en": "The Wolves of Mibu sniffed\nme out... I was careless!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3430B0",
+  "sig": "1e9dcc24b061ea3299cd",
+  "en": "Hmph, the Shinsengumi...\nA worthy opponent!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343100",
+  "sig": "99e1e5c675d500747092",
+  "en": "Listen, don't you dare strike first. I'll\nguard the entrance. I'm counting on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343104",
+  "sig": "ffd1b10d832ab09934c0",
+  "en": "Tch. I said settle down, damn it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343108",
+  "sig": "8edea8796b3e3a1f5e21",
+  "en": "No! Don't let any more\nof the staff get killed!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34310C",
+  "sig": "84f533245e066ddefb32",
+  "en": "Hmm? I'm just enjoying\nmy drink here... Leave me alone!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343110",
+  "sig": "2c7cea225023eb03a9d1",
+  "en": "Damn you! Don't you look down on me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343114",
+  "sig": "e1795d6df0c8f3ddfd5e",
+  "en": "What the hell do you\npeople know about me?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343118",
+  "sig": "1c2d8455f12c1b7678cf",
+  "en": "Tch! Maybe I'll call it a day...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343128",
+  "sig": "dfe19a9066ac58356667",
+  "en": "Let's take as many as we can alive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343178",
+  "sig": "5e400acd81510ddfd0d4",
+  "en": "This is rather exciting, isn't it?\nAll right, here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34318C",
+  "sig": "cc7e28d0b035021a7164",
+  "en": "You've improved quite a bit lately...\nI think I'll go all out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431A0",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431B4",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431C8",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431DC",
+  "sig": "6c91d794b4ff4c3e8d7d",
+  "en": "If you want the secrets of Tama\nswordsmanship, show me your skill!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431E0",
+  "sig": "b3669caa9f4d99457727",
+  "en": "Hmph. I don't need an escort...\nWell, see that you do your job.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431E4",
+  "sig": "29c4e7eaa67c70815b09",
+  "en": "Hm... This is bad...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3431E8",
+  "sig": "98ef89b1c6f5df9365b6",
+  "en": "You're Hijikata! Prepare to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343230",
+  "sig": "85eec3e9dece55d7f3af",
+  "en": "Let's be careful.\nWe mustn't kill anyone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343234",
+  "sig": "368448d686bc6cdfad07",
+  "en": "The Shinsengumi...\nI won't let you catch me here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343238",
+  "sig": "fbebdd88a2faeda5b04e",
+  "en": "You look like you've got a heavy load\non your shoulders. Here, try this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34323C",
+  "sig": "72a73cde571002986abd",
+  "en": "Without Yamazaki here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343280",
+  "sig": "d48ac283c64a5cfcdb34",
+  "en": "Ngh... They got one.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343284",
+  "sig": "522ba1b8e6b82c9dc669",
+  "en": "Hm... We can't let them get anyone else.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343288",
+  "sig": "34aac2b4de4ba3b543b0",
+  "en": "Who the hell are you? ...Get\nin my way and I'll cut you down first!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34328C",
+  "sig": "cdf7d901a70504498ed7",
+  "en": "Let's stop the slasher before\nany townsfolk get hurt.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343290",
+  "sig": "0d1bb179273d21457bc0",
+  "en": "Another one...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343294",
+  "sig": "d3a3c6bbcac8b36b56c0",
+  "en": "You look like you want something. Here,\nhave some rakugan. It's a Kyoto specialty.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3432D0",
+  "sig": "bb03002ceb3b327ce1e2",
+  "en": "You shogunate dogs dare interfere?\nFine! Your blood will rust my blade!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343320",
+  "sig": "aa2cd83e621959ad224f",
+  "en": "Very well... I'm counting on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343324",
+  "sig": "35229aa33a217d77ebdc",
+  "en": "You thought you could\nget past me? Naive fool!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343370",
+  "sig": "0c622dcba8b411c38ba6",
+  "en": "Th-thank goodness you're here!\nLet's get out the back way, quick!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343374",
+  "sig": "2846c95b20420ef3c0d4",
+  "en": "They'll have the front well guarded. Let's\nbreak through the back door and escape!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343378",
+  "sig": "f3f509eafa3a406ba3ea",
+  "en": "Gah! We can't escape with the enemy\nhere! Take out the ones by the exit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343398",
+  "sig": "732424a6d0b039db7b66",
+  "en": "You all seem to be arguing, but one\nway or another, this is the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3433E8",
+  "sig": "668e72db7b0a0f0ec191",
+  "en": "...Here I come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3433FC",
+  "sig": "e89bdd373b02165dcdbb",
+  "en": "It's been a long time since we met...\nNow let's see how much you've improved!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343410",
+  "sig": "ddbe75b6bd086040ff81",
+  "en": "Oh, hello. Um, would you happen to have\nany of those sweets called rakugan?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343414",
+  "sig": "ac1b5e3421c70d71048f",
+  "en": "Cough, cough... That hurts. I'm off duty\ntoday, so I'll leave it to you. Bye!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343460",
+  "sig": "297e144a4bdb0623424a",
+  "en": "Let's see if you're skilled enough to learn\nthe secrets of Itto swordsmanship!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343474",
+  "sig": "3d43dc1543799c8dbcf3",
+  "en": "If you want the secrets of Kobusho\nswordsmanship, prove you can beat me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343488",
+  "sig": "9abfa915d3c69580b87f",
+  "en": "Hmm. Shall I begin teaching you the secrets\nof the new Edo school of swordsmanship?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34349C",
+  "sig": "6c91d794b4ff4c3e8d7d",
+  "en": "If you want the secrets of Tama\nswordsmanship, show me your skill!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3434A0",
+  "sig": "ec82dca05b339b0445c7",
+  "en": "Listen! Don't let\nthe enemy past this point!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3434A4",
+  "sig": "e9c3793b049853629eb8",
+  "en": "Damn, they got through...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3434A8",
+  "sig": "d45f3f9e06524b14e73f",
+  "en": "This is bad... Don't let\nanyone else through!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3434AC",
+  "sig": "342d132263667a7cc31e",
+  "en": "So it's the Shinsengumi. No wonder you're\ntough. But there's no use fighting on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3434F0",
+  "sig": "dafb30149c4716bc2ee7",
+  "en": "Resistance is useless!\nBe good and die here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343540",
+  "sig": "642c3cfce2a2deff327a",
+  "en": "Ah, the Shinsengumi.\nNow that's going to be trouble...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343544",
+  "sig": "3fec117d76441e380530",
+  "en": "Hmm, I'm in trouble.\nYou're as strong as I thought.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343590",
+  "sig": "74e8de7f9349824f62dd",
+  "en": "Hmph. Something's out\nthere... Stay sharp.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343594",
+  "sig": "1a0a63eadb755d42d242",
+  "en": "Tch, I let my guard down...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343598",
+  "sig": "e0a8dd961c30b5bfad8c",
+  "en": "Hijikata! Prepare to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34359C",
+  "sig": "a74695d779b4769d20e7",
+  "en": "You look busy. Use this to keep your\nbelongings from slipping off your sash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3435E0",
+  "sig": "43a4ee089a1891c61bb0",
+  "en": "Oh? So you're Shinsengumi... Fine,\nI'll take your head and claim the credit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3435E4",
+  "sig": "26ec125f528671a2dc16",
+  "en": "Ngh, this is a tough one...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343630",
+  "sig": "303c3a6fa64fa6851105",
+  "en": "Another troublesome bunch...\nNo choice, let's fight!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343634",
+  "sig": "d87649567d42a130569a",
+  "en": "Gah, they're strong all right.\nShould we pull back...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3436D0",
+  "sig": "772664b0c87ae4c2066b",
+  "en": "I'm getting awfully hungry...\nLet's get this over with.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3436F8",
+  "sig": "b545aed20266400c166e",
+  "en": "Well, let's see what you've got...\nI won't hold back.",
+  "status": "reviewed"
+ }
+]

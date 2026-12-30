@@ -1,0 +1,86 @@
+{
+  "build": "0.1.55",
+  "records": 9624,
+  "types": {
+    "T": 1076,
+    "E": 2105,
+    "M": 1453,
+    "D": 4569,
+    "V": 421
+  },
+  "lines": 12581,
+  "groups": {
+    "dialogue": {
+      "records": 3369,
+      "lines": 4469,
+      "max_px": 407,
+      "budget_px": 480,
+      "widest": "D1330.012"
+    },
+    "equipment": {
+      "records": 70,
+      "lines": 437,
+      "max_px": 281,
+      "budget_px": 322,
+      "widest": "D1432.068"
+    },
+    "history": {
+      "records": 73,
+      "lines": 451,
+      "max_px": 386,
+      "budget_px": 461,
+      "widest": "D1433.027"
+    },
+    "biographies": {
+      "records": 356,
+      "lines": 1237,
+      "max_px": 427,
+      "budget_px": 503,
+      "widest": "D1434.793"
+    },
+    "help": {
+      "records": 45,
+      "lines": 330,
+      "max_px": 220,
+      "budget_px": 275,
+      "widest": "D1435.025"
+    },
+    "missions": {
+      "records": 313,
+      "lines": 1871,
+      "max_px": 156,
+      "budget_px": 190,
+      "widest": "D1436.426"
+    },
+    "recruitment": {
+      "records": 248,
+      "lines": 402,
+      "max_px": 257,
+      "budget_px": 352,
+      "widest": "D1437.196"
+    },
+    "narration": {
+      "records": 95,
+      "lines": 1159,
+      "max_px": 357,
+      "budget_px": 440,
+      "widest": "D1438.079"
+    },
+    "field": {
+      "records": 1260,
+      "lines": 1891,
+      "max_px": 353,
+      "budget_px": 432,
+      "widest": "M342CC4"
+    },
+    "training": {
+      "records": 193,
+      "lines": 334,
+      "max_px": 356,
+      "budget_px": 432,
+      "widest": "M343A70"
+    }
+  },
+  "rotated_titles": 146,
+  "max_strip_px": 137
+}

@@ -1,0 +1,728 @@
+[
+ {
+  "id": "E36A8A0",
+  "sig": "70cc06276bece2890158",
+  "en": "Intro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A8E0",
+  "sig": "ae69f7fee05eae3aa19a",
+  "en": "Ch. 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A920",
+  "sig": "1dd7afbf223a8e4151df",
+  "en": "Ch. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A960",
+  "sig": "7921bec74829aff296e3",
+  "en": "Ch. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A9A0",
+  "sig": "ca1db59cf05ba78dc4ff",
+  "en": "Ch. 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A9E0",
+  "sig": "9981b2b2b6ad0df1c1f5",
+  "en": "Ch. 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AA20",
+  "sig": "bc0fa09e6989f1c2a61b",
+  "en": "Ch. 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AC64",
+  "sig": "9c033727e3e1cd136e2a",
+  "en": "Kaei 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36ACA8",
+  "sig": "49bedc2214a96743d3b2",
+  "en": "The Black Ships Arrive",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AD10",
+  "sig": "ae47c1fb96bc7558ab64",
+  "en": "Ansei1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AD54",
+  "sig": "16c8ccde970d2cdc5aa2",
+  "en": "Treaty of Kanagawa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36ADBC",
+  "sig": "e99d010aea8c4d90e0ac",
+  "en": "Ansei5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AE00",
+  "sig": "576f3afd3e5aa286d36d",
+  "en": "The Harris Treaty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AE68",
+  "sig": "e99d010aea8c4d90e0ac",
+  "en": "Ansei5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AEAC",
+  "sig": "380a6c100edff14f2b6a",
+  "en": "The Ansei Purge Begins",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AF14",
+  "sig": "3ac5e6a70077afe11f6f",
+  "en": "Ansei7",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AF58",
+  "sig": "1ac93f039cf8ac3437b6",
+  "en": "Sakuradamon Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36AFC0",
+  "sig": "493b3170c21cb538fbf7",
+  "en": "Bun. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B004",
+  "sig": "24418939f46287c14170",
+  "en": "Yoshida Toyo Killed",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B06C",
+  "sig": "493b3170c21cb538fbf7",
+  "en": "Bun. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B0B0",
+  "sig": "e1483d18a98c1ee5c66e",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B118",
+  "sig": "493b3170c21cb538fbf7",
+  "en": "Bun. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B15C",
+  "sig": "f83e9bd0b5d01728969c",
+  "en": "The Namamugi Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B1C4",
+  "sig": "493b3170c21cb538fbf7",
+  "en": "Bun. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B208",
+  "sig": "6522d0a0252a980fc252",
+  "en": "Burning the Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B270",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B2B4",
+  "sig": "07798638d354c7552fe6",
+  "en": "The Roshigumi Form",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B31C",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B360",
+  "sig": "78db80c0ed7b1ee2645b",
+  "en": "Kiyokawa Hachiro Slain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B3C8",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B40C",
+  "sig": "475524d5523c255a334c",
+  "en": "The Kiheitai Form",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B474",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B4B8",
+  "sig": "c3c7b4cbb4581fc69320",
+  "en": "Anglo-Satsuma War",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B520",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B564",
+  "sig": "417fa6038e49d142225f",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B5CC",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B610",
+  "sig": "9139f89d45ff6df2a6f7",
+  "en": "The Coup of August 18",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B678",
+  "sig": "64826aaccf3cdd7f4cbc",
+  "en": "Bun. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B6BC",
+  "sig": "958d09a97ff2df742d5a",
+  "en": "Serizawa Kamo Slain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B724",
+  "sig": "d12618ccc02af8cb3094",
+  "en": "Genji1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B768",
+  "sig": "43f89a13d3821cbbb870",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B7D0",
+  "sig": "d12618ccc02af8cb3094",
+  "en": "Genji1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B814",
+  "sig": "0ed8f9da3281e8891784",
+  "en": "Sakuma Shozan Slain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B87C",
+  "sig": "d12618ccc02af8cb3094",
+  "en": "Genji1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B8C0",
+  "sig": "43044a2842873f64cf70",
+  "en": "Forbidden Gates Clash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B928",
+  "sig": "d12618ccc02af8cb3094",
+  "en": "Genji1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B96C",
+  "sig": "b821e3e8a5bdc8a0bc7d",
+  "en": "Shimonoseki War",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36B9D4",
+  "sig": "d12618ccc02af8cb3094",
+  "en": "Genji1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BA18",
+  "sig": "690920821ede85835aa9",
+  "en": "First Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BA80",
+  "sig": "d12618ccc02af8cb3094",
+  "en": "Genji1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BAC4",
+  "sig": "9aeb6bfdfebddb51a7ca",
+  "en": "Rising at Kozanji",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BB2C",
+  "sig": "9571015e85292eda8272",
+  "en": "Keio 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BB70",
+  "sig": "da1f6c9cdd1a3e697d6d",
+  "en": "Yamanami's Seppuku",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BBD8",
+  "sig": "9571015e85292eda8272",
+  "en": "Keio 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BC1C",
+  "sig": "795d151cb0a1842d563b",
+  "en": "Takechi Executed",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BC84",
+  "sig": "40e0c223a15ae1674e22",
+  "en": "Keio 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BCC8",
+  "sig": "fbe2ce37fcdde9c89a0f",
+  "en": "Satsuma-Choshu Pact",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BD30",
+  "sig": "40e0c223a15ae1674e22",
+  "en": "Keio 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BD74",
+  "sig": "d9ec241229dce886fb55",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BDDC",
+  "sig": "40e0c223a15ae1674e22",
+  "en": "Keio 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BE20",
+  "sig": "47f989bdb5590616f975",
+  "en": "Emperor Komei Dies",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BE88",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BECC",
+  "sig": "6472e52566a854488200",
+  "en": "Tomb Guard Break Away",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BF34",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BF78",
+  "sig": "bf2a399a90807fb85b3a",
+  "en": "Satsuma-Tosa Pact",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36BFE0",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C024",
+  "sig": "b4a81443fec44dc7cf87",
+  "en": "Power Returns to Court",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C08C",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C0D0",
+  "sig": "f9f706c2fa7c91607b65",
+  "en": "The Omiya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C138",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C17C",
+  "sig": "a4b050613ec1cbcc712d",
+  "en": "Aburanokoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C1E4",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C228",
+  "sig": "6dad36d9161263333fe6",
+  "en": "The Tenmaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C290",
+  "sig": "e188d0bb93f424ea27cb",
+  "en": "Keio 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C2D4",
+  "sig": "4698b2b6daa071d6ad8c",
+  "en": "Restoration Decree",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C33C",
+  "sig": "e848b20701ec81f75292",
+  "en": "Keio 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C380",
+  "sig": "8d4bffb1a7ce92d9ba6b",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C3E8",
+  "sig": "e848b20701ec81f75292",
+  "en": "Keio 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C42C",
+  "sig": "3af97eb12ee327de31ee",
+  "en": "Kondo Isami Surrenders",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C494",
+  "sig": "e848b20701ec81f75292",
+  "en": "Keio 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C4D8",
+  "sig": "6d5451034686b916cb67",
+  "en": "Edo Castle Surrenders",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C540",
+  "sig": "e848b20701ec81f75292",
+  "en": "Keio 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C584",
+  "sig": "32e2b83d303de38d62d4",
+  "en": "Battle of Bonari Pass",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C5EC",
+  "sig": "8b27a24679e2e2a1d7d9",
+  "en": "Meiji2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C630",
+  "sig": "3c6957967cf992a996dc",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C6A0",
+  "sig": "bc1d42a31d88476ee492",
+  "en": "Fuuun Bakumatsuden - Opening",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C6E0",
+  "sig": "33fe932efc4191041fd5",
+  "en": "Restoration - Prologue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C720",
+  "sig": "bd46e911056907fc675e",
+  "en": "Restoration - Chapter 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C760",
+  "sig": "0a87afe9c5a71dbc8c36",
+  "en": "Restoration - Chapter 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C7A0",
+  "sig": "954fa78bf041aa97fc83",
+  "en": "Restoration - Chapter 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C7E0",
+  "sig": "60fc6643231fc89854d9",
+  "en": "Restoration - Chapter 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C820",
+  "sig": "292edee5500bb318a3cf",
+  "en": "Restoration - Chapter 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C860",
+  "sig": "c02ba73b927baca4ea29",
+  "en": "Restoration - Chapter 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C8A0",
+  "sig": "c9a7ce0e0eee36b914cb",
+  "en": "Restoration - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C8E0",
+  "sig": "6be131ca54688af59260",
+  "en": "Shogunate - Prologue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C920",
+  "sig": "42228804410619819f04",
+  "en": "Shogunate - Chapter 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C960",
+  "sig": "2608b65239fc29107027",
+  "en": "Shogunate - Chapter 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C9A0",
+  "sig": "64cd2574c0a2beab7b53",
+  "en": "Shogunate - Chapter 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36C9E0",
+  "sig": "7ecaeb97358c7fefb441",
+  "en": "Shogunate - Chapter 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CA20",
+  "sig": "492c8cec4ee072a36a6d",
+  "en": "Shogunate - Chapter 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CA60",
+  "sig": "17592a81dac0803053c8",
+  "en": "Shogunate - Chapter 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CAA0",
+  "sig": "ff60d94e365ac2c3c1d9",
+  "en": "Shogunate - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CAE0",
+  "sig": "ada0ff052599cad87634",
+  "en": "Legends - Kondo Isami - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CB20",
+  "sig": "9fef1e0c00bc1414016d",
+  "en": "Legends - Hijikata Toshizo - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CB60",
+  "sig": "047fc9c4d24e9d3c9d8c",
+  "en": "Legends - Okita Soji - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CBA0",
+  "sig": "8017e282cacef2873b6d",
+  "en": "Legends - Serizawa Kamo - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CBE0",
+  "sig": "4f9483a6f6abe082bbe2",
+  "en": "Legends - Sasaki Tadasaburo - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CC20",
+  "sig": "368a38771b090edc343b",
+  "en": "Legends - Sakamoto Ryoma - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CC60",
+  "sig": "f7ca26c8398527d1640e",
+  "en": "Legends - Okada Izo - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CCA0",
+  "sig": "7ee0fc7b6f7e04b71ba1",
+  "en": "Legends - Katsura Kogoro - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CCE0",
+  "sig": "b8afbf0658b4a18c2ada",
+  "en": "Legends - Takasugi Shinsaku - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CD20",
+  "sig": "61bfef7749e0401a4527",
+  "en": "Legends - Saigo Takamori - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CD60",
+  "sig": "9c19d630fb8a371cda12",
+  "en": "Legends - Nakamura Hanjiro - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CDA0",
+  "sig": "ddf332e30ed61dd1740a",
+  "en": "Legends - Kawakami Gensai - Ending",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CDE0",
+  "sig": "43044a2842873f64cf70",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CE20",
+  "sig": "d9ec241229dce886fb55",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CE60",
+  "sig": "8d4bffb1a7ce92d9ba6b",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36CEA0",
+  "sig": "3c6957967cf992a996dc",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394970",
+  "sig": "a9d46a8d83995b7efb4d",
+  "en": "%d (%s) Month %d",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394990",
+  "sig": "0e7ef6a26a07e202c7cc",
+  "en": "%%c1Shogunate %s%%c0\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3949B0",
+  "sig": "491b01337f80a3efff68",
+  "en": "%%c1Restoration %s%%c0\n",
+  "status": "reviewed"
+ }
+]

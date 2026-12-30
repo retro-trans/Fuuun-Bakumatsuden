@@ -1,0 +1,272 @@
+[
+ {
+  "id": "E395130",
+  "sig": "e4a4a262006724a22e3b",
+  "en": "Choose a fighter for this match.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395160",
+  "sig": "ae9ae0487f963eff8cc1",
+  "en": "Choose Fight, Change fighters or Quit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395400",
+  "sig": "8f8d896ce9e0ec6791ca",
+  "en": "???? ????",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398470",
+  "sig": "8f8d896ce9e0ec6791ca",
+  "en": "???? ????",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398428",
+  "sig": "5372e7da8ba7c33a7b56",
+  "en": "Subjugation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398430",
+  "sig": "f3a814424cd310ce8468",
+  "en": "Annihilation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398438",
+  "sig": "1bf3e5d3841fe00798f8",
+  "en": "Breakthrough",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398440",
+  "sig": "f22b35988b084e4a1810",
+  "en": "Tough Rivals",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398448",
+  "sig": "fd2341716571d1df6c0b",
+  "en": "100 Kills",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984A0",
+  "sig": "d00ed112a00788d7ddac",
+  "en": "None",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.002",
+  "sig": "489d1754f2b75b0073f8",
+  "en": "Choosing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.017",
+  "sig": "489d1754f2b75b0073f8",
+  "en": "Choosing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.032",
+  "sig": "489d1754f2b75b0073f8",
+  "en": "Choosing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.014",
+  "sig": "34381be87e7e7610574e",
+  "en": "Choose Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.029",
+  "sig": "34381be87e7e7610574e",
+  "en": "Choose Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.044",
+  "sig": "34381be87e7e7610574e",
+  "en": "Choose Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.004",
+  "sig": "f3dcd0655913e797ca56",
+  "en": "W",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.019",
+  "sig": "f3dcd0655913e797ca56",
+  "en": "W",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.034",
+  "sig": "f3dcd0655913e797ca56",
+  "en": "W",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.053",
+  "sig": "f3dcd0655913e797ca56",
+  "en": "W",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.054",
+  "sig": "3bd5b661261d8aa72446",
+  "en": "HP|STR|AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.068",
+  "sig": "884a2131ddb77fbea1d3",
+  "en": "Shinsengumi|Choshu|Satsuma|Tosa|Higo|Others",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.077",
+  "sig": "10a337887553608ef555",
+  "en": "Shinsengumi|Choshu|Satsuma|Tosa|Higo|Others|Auto|Slot 1|Slot 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.083",
+  "sig": "ba13e4e92ed5effa9113",
+  "en": "Confirm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.001",
+  "sig": "489d1754f2b75b0073f8",
+  "en": "Choosing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.010",
+  "sig": "489d1754f2b75b0073f8",
+  "en": "Choosing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.025",
+  "sig": "489d1754f2b75b0073f8",
+  "en": "Choosing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.022",
+  "sig": "34381be87e7e7610574e",
+  "en": "Choose Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.037",
+  "sig": "34381be87e7e7610574e",
+  "en": "Choose Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.012",
+  "sig": "f3dcd0655913e797ca56",
+  "en": "W",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.027",
+  "sig": "f3dcd0655913e797ca56",
+  "en": "W",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.038",
+  "sig": "3bd5b661261d8aa72446",
+  "en": "HP|STR|AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.052",
+  "sig": "884a2131ddb77fbea1d3",
+  "en": "Shinsengumi|Choshu|Satsuma|Tosa|Higo|Others",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.061",
+  "sig": "10a337887553608ef555",
+  "en": "Shinsengumi|Choshu|Satsuma|Tosa|Higo|Others|Auto|Slot 1|Slot 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T987.067",
+  "sig": "ba13e4e92ed5effa9113",
+  "en": "Confirm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.005",
+  "sig": "5fa0a7b247478ad1ec2c",
+  "en": "P1 Red|P2 White|CPU White|P1|P2|CPU",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.020",
+  "sig": "5fa0a7b247478ad1ec2c",
+  "en": "P1 Red|P2 White|CPU White|P1|P2|CPU",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.035",
+  "sig": "5fa0a7b247478ad1ec2c",
+  "en": "P1 Red|P2 White|CPU White|P1|P2|CPU",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.050",
+  "sig": "f62ff9a8368f4b21c12c",
+  "en": "Change|Fight|Quit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.051",
+  "sig": "0280e56a43a881f4bd92",
+  "en": "Quit|Fight|Change",
+  "status": "reviewed"
+ },
+ {
+  "id": "T985.052",
+  "sig": "3f71b674bc9aae51cb8e",
+  "en": "Quit|Fight|Change",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.006",
+  "sig": "ab6bde7941dd0332eefa",
+  "en": "Ranks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.011",
+  "sig": "9ade2270fcaab781fb30",
+  "en": "1|2|3|4|5",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.036",
+  "sig": "1cd973f610fe97961547",
+  "en": "Retry|Missions|Fighters|Quit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.043",
+  "sig": "ba13e4e92ed5effa9113",
+  "en": "Confirm",
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "E393AB0",
+  "sig": "c8cbe428d3f2978ddb67",
+  "en": "Edit forms, styles, stances and skills.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393B00",
+  "sig": "85eba3fec663d8cdcb43",
+  "en": "Edit sword draw skills.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393B20",
+  "sig": "8df8e26e7afc1ddd180a",
+  "en": "Auto resets and assigns all skills.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393B70",
+  "sig": "3a3c3776736e40a8cc8b",
+  "en": "Review the skills you've learned.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393BA0",
+  "sig": "d85698937029c39e0302",
+  "en": "View the list of combos.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393BD0",
+  "sig": "1830a529fa289efeba10",
+  "en": "Choose a form to edit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393BF0",
+  "sig": "19ab083f7a5d4e7eccc4",
+  "en": "Change the skills set in this form.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393C20",
+  "sig": "0da653f2fd1d5a75d705",
+  "en": "Switch your equipped form.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393C50",
+  "sig": "d6c73ce16992e3de6dcf",
+  "en": "Choose a skill slot to change.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393C80",
+  "sig": "b71857f14269fbae43c2",
+  "en": "Pick a skill. Circle clears the slot.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393CF0",
+  "sig": "011d8d8730b47ac9e8a4",
+  "en": "Choose a style and stance for the form.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393D30",
+  "sig": "cafc97a81e0c268a7b68",
+  "en": "Balance attack and defense.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393D60",
+  "sig": "e225e1c82f68d187bf68",
+  "en": "Favor attacks and opening moves.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393D90",
+  "sig": "6ec075ce52cdf9032764",
+  "en": "Favor sword and spear parries.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393DC0",
+  "sig": "5866285a92bbe4b0f067",
+  "en": "View the list of skills you've learned.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393DF0",
+  "sig": "f893fbf2555aa8955522",
+  "en": "View learned skill details.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393E20",
+  "sig": "8e408260976d0c9dfcc4",
+  "en": "Try this skill. Press L1 to stop.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393E60",
+  "sig": "5787e985744cd1c7336e",
+  "en": "Use Demo to replay combos you've seen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.187",
+  "sig": "5afa0f0746c1e5e8db04",
+  "en": "Skills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.188",
+  "sig": "7f86f3b54c30511c45e6",
+  "en": "Draw Skills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.189",
+  "sig": "9eea8fc1d7b04495149e",
+  "en": "Forms",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.190",
+  "sig": "b6b5edf5c572f1cdc3fe",
+  "en": "Combos",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.191",
+  "sig": "9eea8fc1d7b04495149e",
+  "en": "Forms",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.192",
+  "sig": "9fb591d5c4d65d65ac3a",
+  "en": "Auto",
+  "status": "reviewed"
+ }
+]

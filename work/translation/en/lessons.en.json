@@ -1,0 +1,1160 @@
+[
+ {
+  "id": "M343830",
+  "sig": "2c75b8da2889fe3880bf",
+  "en": "Right, let's start with the very basics.\nGetting ready for a fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343834",
+  "sig": "1cc89ed60dc6e037f891",
+  "en": "See where your sword is now?\nIn its sheath. We call that \"sheathed.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343838",
+  "sig": "c3ca23cbce5a5e73ed5e",
+  "en": "Press %%c1R1%%c0 now to draw your sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34383C",
+  "sig": "3e8cbaba739e5c0bf004",
+  "en": "See? Now your sword's drawn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343840",
+  "sig": "61d840df82a76bb53479",
+  "en": "%%c1R2%%c0 switches forms. Pick whichever of the\ntwo gives you an edge against your foe.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343844",
+  "sig": "d851b31cdced4e8b867c",
+  "en": "You see your stance change when facing a foe.\nOtherwise you may see no difference.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343848",
+  "sig": "01cd6466e8348eca2f81",
+  "en": "But %%c1R2%%c0 does switch forms. Check the icon\nat the top left to see which one's in use.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34384C",
+  "sig": "64fda4d2c23e4a30150a",
+  "en": "Now, it's dangerous to go about\nwith your sword drawn all the time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343850",
+  "sig": "5b52ec310ead6a6b6e67",
+  "en": "Press %%c1R1%%c0 again to sheathe it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343854",
+  "sig": "0ff0400c0a66d0a3273e",
+  "en": "Draw steel out of the blue in town\nand folks'll take you for a menace, right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343858",
+  "sig": "aca3256089bdecc05a26",
+  "en": "Folks'll run. Even someone who wanted no\ntrouble might come at you with a sword. Careful!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34385C",
+  "sig": "b9e84c6ea9a4754f4e7b",
+  "en": "That's it. Sheathe, draw and switch forms,\nthree times each. Let's see it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343860",
+  "sig": "6140b322a9930ba14938",
+  "en": "Good work! You're all set for a fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343864",
+  "sig": "2abfd15629e5f47439ce",
+  "en": "Well, when a foe turns up,\nyou've got to fight, don't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343868",
+  "sig": "875a6e85008024ca10c0",
+  "en": "See how you're facing him?\nThat's what we call being locked on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34386C",
+  "sig": "c44bb5d993bc6322effe",
+  "en": "Mind you, they don't always come one at a time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343870",
+  "sig": "41c81a11482395b48070",
+  "en": "That's when you hit %%c1L2%%c0.\nEach press switches your target.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343874",
+  "sig": "52573ca96cee36850469",
+  "en": "Remember that trick. It lets you go for\nthe rat creeping up on a friend first.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343878",
+  "sig": "1c01e6cef92604774381",
+  "en": "Now, hold that %%c1L2%%c0 button\nfor at least half a second...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34387C",
+  "sig": "77eccbd34072a446eac3",
+  "en": "and you can break away. The lock\nstays off as long as you hold it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343880",
+  "sig": "62f6008ebc22bb0b6179",
+  "en": "There. You've broken away.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343884",
+  "sig": "205597bd7baf8dbda3d3",
+  "en": "You lock on automatically once\nyou're close enough to a foe, but...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343888",
+  "sig": "82012047327653dfbdc6",
+  "en": "You can't lock on till they show their\nhand if they pose as locals or won't fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34388C",
+  "sig": "83470c505a26074e2e42",
+  "en": "Works both ways. Slip up behind a man or\ninto his blind spot and he may miss you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343890",
+  "sig": "ea872966e6c45223e92e",
+  "en": "Keep that in mind if you want to dodge\na fight or catch someone off guard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343894",
+  "sig": "d44a812802c01e3af685",
+  "en": "That's it for lock-on. Switch targets\nand break away three times each.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343898",
+  "sig": "4ac98d2d109adb86c548",
+  "en": "Hey, that's good! Put it to use when\nthe real fighting starts, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34389C",
+  "sig": "cc49612e2a583425d027",
+  "en": "Ready to give that fellow a good whack?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438A0",
+  "sig": "7ddddc13fcb39e6dd850",
+  "en": "Attacking's easy. Just press %%c1Circle%%c0.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438A4",
+  "sig": "3147bb40c2883352cc83",
+  "en": "That uses your form's attack.\nSword still sheathed? You'll use a draw skill.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438A8",
+  "sig": "7c5ff751205c24f03430",
+  "en": "With some skills, keep pressing %%c1Circle%%c0\nfor a combo with a set number of hits.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438AC",
+  "sig": "9632d317fcfcc5ff35fa",
+  "en": "Switch to your other form.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438B0",
+  "sig": "9f561e4c6de044edbdc2",
+  "en": "I've put an unusual attack\nin that one for you to try.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438B4",
+  "sig": "e8decc7bae55ed54d251",
+  "en": "Press and release %%c1Circle%%c0 as usual\nand it's just like a regular attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438B8",
+  "sig": "76d9f3596db8614b53e2",
+  "en": "But here's the trick.\nYou can charge this one up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438BC",
+  "sig": "298fe674e931e84523a0",
+  "en": "First, hold %%c1Circle%%c0 down.\nFeel that power building?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438C0",
+  "sig": "2e76c27288bcd478cf9f",
+  "en": "See that flash? You're ready. Let go of %%c1Circle%%c0.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438C4",
+  "sig": "3630a0cab7a57737edb0",
+  "en": "That's 1.5 to 3 times as strong!\nThe longer you charge, the harder you hit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438C8",
+  "sig": "2a8eeafc9d404eb496d9",
+  "en": "And if it's a combo, you can\ngo right into the next attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438CC",
+  "sig": "2735c469b83147fcfac9",
+  "en": "Impressive, eh? If you can land it,\nthat is. It leaves you wide open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438D0",
+  "sig": "2ccc54c3addb5d90c46e",
+  "en": "Don't be a fool and get yourself cut\ndown while you're busy charging up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438D4",
+  "sig": "0810c3a3cdb5c2b350c2",
+  "en": "To hit a fallen foe, get right up close.\nPress %%c1Circle%%c0 for a follow-up attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438D8",
+  "sig": "a8bda2694f304d40bb1a",
+  "en": "Hmm. Looks an awful lot like\nyou're finishing him off.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438DC",
+  "sig": "b94380151159055d765e",
+  "en": "Your turn. Give me three attacks\nand three draw strikes, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438E0",
+  "sig": "e04609eafdedd52d1223",
+  "en": "Nice! There are plenty more attacks.\nTry them out in the game.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438E4",
+  "sig": "601dbbbf379cfb4e66b3",
+  "en": "When a man comes at you with a sword,\nyou'd better guard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438E8",
+  "sig": "72921bc26972f8665f29",
+  "en": "That's what %%c1Cross%%c0 is for.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438EC",
+  "sig": "9bd6e65881250d45bac0",
+  "en": "That'll hold off a fair few blows.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438F0",
+  "sig": "11838a030dfa479d2dc0",
+  "en": "Time it just as he strikes and you'll throw\nhim off balance, leaving him wide open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438F4",
+  "sig": "e20dc5bbb4ab4a1ba63d",
+  "en": "That's a parry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438F8",
+  "sig": "46f9cf930ec3e44b66f2",
+  "en": "Depending on your skills,\nonce you've parried and left him wide open...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3438FC",
+  "sig": "44434fda5b6c1d907eb3",
+  "en": "press %%c1Circle%%c0 to go straight into an attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343900",
+  "sig": "75eb84ca587bc06797ec",
+  "en": "That riposte packs quite a punch.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343904",
+  "sig": "68c54a5d0c498834daa8",
+  "en": "But you need to set a parry for each\nkind of strike in Edit Arts first.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343908",
+  "sig": "7341fddb1b4ab7283d3f",
+  "en": "And you can only parry swords\nand spears. Don't forget it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34390C",
+  "sig": "a200ca0a9d87da94f9de",
+  "en": "Right, let's see you try.\nThree parries and three ripostes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343910",
+  "sig": "daecbf62f532905248f7",
+  "en": "Now you're a match for anyone!\nUse it when it counts, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343914",
+  "sig": "42b8539c802167a854a0",
+  "en": "Swordsmanship's a fine thing, isn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343918",
+  "sig": "13b3aa401dfbd74d4c5d",
+  "en": "You can force an opening yourself, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34391C",
+  "sig": "c9961232c64362400ed0",
+  "en": "First, set an opening move\nin your form to match his stance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343920",
+  "sig": "0b943a14f07613fd246a",
+  "en": "Get close and press %%c1Square%%c0. Go on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343924",
+  "sig": "c12287dbf300c60df225",
+  "en": "There! You've broken his\nstance and left him wide open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343928",
+  "sig": "fb185ea8f537ada0b49b",
+  "en": "While he's wide open, hit %%c1Circle%%c0\nright away for an opening strike.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34392C",
+  "sig": "e961109ea00e60d59d5a",
+  "en": "Another powerful blow. It does\nmore damage than a normal attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343930",
+  "sig": "c6a8ea0a75b6a9147e22",
+  "en": "Give it a go. Three opening\nmoves and three opening strikes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343934",
+  "sig": "5567283d73171104791d",
+  "en": "Not bad! Mind how you use it, though.\nMiss and you're wide open yourself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343938",
+  "sig": "e8dfc1186839035f3d2d",
+  "en": "Your enemy's no fool. Sometimes he'll guard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34393C",
+  "sig": "49c29f9b9d6a21dbc2e2",
+  "en": "Want to deal with that?\nSet a guard break in your form.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343940",
+  "sig": "9df41a686f8a680c5187",
+  "en": "Then press %%c1Square%%c0 when he's guarding.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343944",
+  "sig": "08e4aa65d2d880f98b91",
+  "en": "See? You broke his guard and left him wide open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343948",
+  "sig": "b4415e191acb5ca77364",
+  "en": "Hit %%c1Circle%%c0 right away for a break strike.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34394C",
+  "sig": "30ec8b059bd41f4bb24f",
+  "en": "And yes, that does a fair bit of damage.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343950",
+  "sig": "255cd57f6a6f95cd2d9d",
+  "en": "Practice beats talk. Give me three\nguard breaks and three break strikes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343954",
+  "sig": "dda34dc1e03d5d1513e1",
+  "en": "Beautiful! He'll think twice about\nhiding behind his guard now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343958",
+  "sig": "a4a45f73d10f518ebfde",
+  "en": "Think of nothing but attacking and someone'll\npull the rug out from under you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34395C",
+  "sig": "7e472732be0a408f92c2",
+  "en": "A parry, opening move or guard break can\nknock you off balance and leave you open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343960",
+  "sig": "c2ede9c306398df9dfb3",
+  "en": "That doesn't just go for the enemy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343964",
+  "sig": "7a83fe257c01e1923cd7",
+  "en": "Take a hit while you're wide open\nand you're in for some serious damage.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343968",
+  "sig": "436589212fa0fff9a3f1",
+  "en": "Press %%c1Cross%%c0 just as the enemy strikes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34396C",
+  "sig": "6a46375bd5114621911d",
+  "en": "Get it right and you'll recover your guard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343970",
+  "sig": "0f8975f62af91843fc01",
+  "en": "See? Don't give up just\nbecause you're wide open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343974",
+  "sig": "8dd6b1f6ea610b930f34",
+  "en": "This one's a bit tricky, but give it a go.\nRecover your guard three times.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343978",
+  "sig": "7d9388ba19808e65fca0",
+  "en": "Now that's skill! Anyone who can\ndo that won't go down easily.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34397C",
+  "sig": "4ae896db79234a2a51e3",
+  "en": "Get knocked down in a fight and you'll\ntake a follow-up blow if you dawdle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343980",
+  "sig": "c0887d4b47a0916557e2",
+  "en": "Use the %%c1D-pad%%c0 or the %%c1left stick%%c0\nto get right back up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343984",
+  "sig": "dc4a838888ee04a314ab",
+  "en": "Mind you, there's a spell after\na fall when you can't get up at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343988",
+  "sig": "03e9ec169c2772dd0879",
+  "en": "How long depends on your AGI,\nbut tapping %%c1Cross%%c0 fast cuts the wait, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34398C",
+  "sig": "9a8afd34973693d98de4",
+  "en": "In short, it depends on how hard you try.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343990",
+  "sig": "679957cdebd56c7b8f35",
+  "en": "One more thing. Hit %%c1Circle%%c0 as\nyou get up for a rising attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343994",
+  "sig": "4d3b2d300400548ebc36",
+  "en": "The direction you press on the %%c1D-pad%%c0\nor %%c1left stick%%c0 sets the angle of the cut.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343998",
+  "sig": "3023d8c41d64ca5232f1",
+  "en": "Go on, then. Get up three times\nand do three rising attacks.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M34399C",
+  "sig": "56004259488854a0e3e5",
+  "en": "Good, good. That's it. Getting back\nup in a fight can mean life or death.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439A0",
+  "sig": "8a40954f24d3b986edb6",
+  "en": "Trouble is, even guarding won't\nkeep you safe all the time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439A4",
+  "sig": "6946fede0d5dbbb067e9",
+  "en": "When you block a blow or he blocks yours,\nthe timing can trigger a blade clash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439A8",
+  "sig": "7c847c4da9ceab36596e",
+  "en": "Now it's a test of strength.\nTap %%c1Cross%%c0 fast and push him back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439AC",
+  "sig": "7393ac5046dcb389c724",
+  "en": "See the clash gauge down below?\nThat tells you who's winning.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439B0",
+  "sig": "fc1add9d0df282ad8208",
+  "en": "The clash ends when time runs out or you\npush all the way to the end of the gauge.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439B4",
+  "sig": "35274c525b44a0629a2f",
+  "en": "The loser gets shoved away.\nPut some muscle into that button!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439B8",
+  "sig": "70739e58fd8485ff4473",
+  "en": "Let's see how you fare in a blade clash.\nKeep at it till you've won three.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439BC",
+  "sig": "5c2e27020dade2989eec",
+  "en": "Tired? Slow on the button? Raise your STR\nfor an edge... In the game, of course!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439C0",
+  "sig": "2434b5b1edf3a6cfe5f4",
+  "en": "Your enemy won't always carry a sword.\nSometimes he'll have a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439C4",
+  "sig": "8b74588ab3b098e98494",
+  "en": "But a spear's nothing to be scared of.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439C8",
+  "sig": "0a54ad5894e4fec1a781",
+  "en": "Hit %%c1Cross%%c0 just as the spear strikes!\nThat'll leave him wide open.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439CC",
+  "sig": "0d513fddbe2c5c9a75c5",
+  "en": "Provided you've set the right skill for\nthat spear attack in Edit Arts, mind you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439D0",
+  "sig": "ac63d0fe55f2020fbf9b",
+  "en": "Quick! Press %%c1Circle%%c0 while he's wide open!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439D4",
+  "sig": "3f74a8523a590707f233",
+  "en": "That gives you a spear riposte.\nIt hits harder than a normal attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439D8",
+  "sig": "668a0c8a03430d9fbb0e",
+  "en": "Much the same as with a sword so far, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439DC",
+  "sig": "69ee1dd85043dedd1fa7",
+  "en": "Here's the difference. No opening\nmoves or guard breaks against a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439E0",
+  "sig": "df6635d07c59457b70ce",
+  "en": "Well, give it a try. Three spear\nparries and three spear ripostes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439E4",
+  "sig": "c4f763a26ba94cd74a74",
+  "en": "Not bad. If you can parry a sword,\nthere's no need to fret about this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439E8",
+  "sig": "87f979f02a56cfb2259b",
+  "en": "You've got allies, remember?\nIf you want to stay alive, fight together.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439EC",
+  "sig": "da72ac08b2d8f372526c",
+  "en": "You and your allies can move in formation.\nYou've got four to choose from.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439F0",
+  "sig": "fa58cd11191953e5cd54",
+  "en": "Right now you're in Normal formation.\nThat's the one where you lead the charge.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439F4",
+  "sig": "74a9ebd52e33d2993e3c",
+  "en": "To change formations, press %%c1L1%%c0.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439F8",
+  "sig": "bab23357fb50574a2a28",
+  "en": "See the cursor moving over the\nformation icons under your name?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M3439FC",
+  "sig": "2625d86e9e9615df4c17",
+  "en": "You haven't actually changed\nformation yet, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A00",
+  "sig": "c0566ca6e07fdae5242e",
+  "en": "Once it's over the formation you want,\npress %%c1Triangle%%c0 to confirm.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A04",
+  "sig": "d20c5a1e656839181a84",
+  "en": "Now you're in Attack formation. Everyone\nsurrounds the foe you're locked on to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A08",
+  "sig": "a59cca542e5ab2899d44",
+  "en": "Next, Defense formation.\nYour allies will fight in a ring around you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A0C",
+  "sig": "2bb8060b582a39cb0594",
+  "en": "Last comes All Sides.\nYou fight more or less back to back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A10",
+  "sig": "cac4f36add33566b4f8a",
+  "en": "Handy when a whole crowd's got you surrounded.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A14",
+  "sig": "ba17c9454356a8ada43d",
+  "en": "Got the gist of it? You'll pick\nit up in the thick of a fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A18",
+  "sig": "bc18adc6666f9278fdbe",
+  "en": "If your formation falls apart in battle,\nhit %%c1Triangle%%c0 and they'll fall back in.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A1C",
+  "sig": "2410b071db78a393ade8",
+  "en": "You can disband a formation whenever\nyou like. Just hold %%c1L1%%c0 for a moment.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A20",
+  "sig": "b00ec734c82742b75900",
+  "en": "See your allies' formation icons turn\nfrom yellow to black? They've left formation.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A24",
+  "sig": "c7f050b6b78b454fe396",
+  "en": "Do that to go it alone. Your allies will\nfight any foes they meet on their own.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A28",
+  "sig": "b091b80ea4139a0c6490",
+  "en": "That also means they might get cut\ndown without you ever knowing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A2C",
+  "sig": "684c71916836d3cce369",
+  "en": "Keep an eye on their HP even\nwhen they're away from you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A30",
+  "sig": "e12b6f8a2a5f7e6211cc",
+  "en": "To get an ally back in formation,\njust walk up to them again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A34",
+  "sig": "da38bb2f0c98cdc5c5d7",
+  "en": "There! See that ally's formation\nicon go from black to yellow?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A38",
+  "sig": "53d31bfc4bc8ecffb472",
+  "en": "That means your ally will move with you again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A3C",
+  "sig": "c95e1bdb37dfb890c217",
+  "en": "...I've talked long enough. Time to move!\nSwitch formations and disband, three of each.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A40",
+  "sig": "0c5519edddf0d69f8073",
+  "en": "Easy once you try it, eh?\nNow give it a go in a real fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A44",
+  "sig": "4c77ca6f5cda39b1fb6c",
+  "en": "Think you're done for? Hold on.\nMight be a bit early to make your peace.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A48",
+  "sig": "dddebe034444ffe77064",
+  "en": "If you're down or in a blade clash\nand you've got allies in formation...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A4C",
+  "sig": "600e603a111b3db7403a",
+  "en": "you can call for an emergency rescue.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A50",
+  "sig": "dc5c95262907d775b1fc",
+  "en": "Easy as pie. Just hit %%c1Triangle%%c0.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A54",
+  "sig": "92b501f2c17076767d26",
+  "en": "Let's say... Oh, no! A blade clash!\nWe're losing ground!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A58",
+  "sig": "a2f66641f342c03e4566",
+  "en": "See? Good thing you've got friends, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A5C",
+  "sig": "9d1714c08d5bcac87336",
+  "en": "Mind you, your allies can't spend\nall their time looking after you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A60",
+  "sig": "cb9e4a5d7cbbc50fca24",
+  "en": "You can only call for a rescue if\nan ally's team gauge has enough in it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A64",
+  "sig": "0541dd18227b97659247",
+  "en": "See the gauge that's gone down\nin your ally's stats? That's the one.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A68",
+  "sig": "16fb09568eb721b10336",
+  "en": "A rescue uses up half that gauge.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A6C",
+  "sig": "6196070bf3498619b04b",
+  "en": "It fills back up at a rate set by your\nbond with them. No need to be stingy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A70",
+  "sig": "40ad7a31e51915bc2eca",
+  "en": "Whoops, down we go! Here comes a follow-up blow!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A74",
+  "sig": "2404af656555f61c4874",
+  "en": "A lifesaver, eh? Try an emergency\nrescue three times and see for yourself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A78",
+  "sig": "8210290553a297423ead",
+  "en": "See? We all get by in this world\nby helping each other out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A7C",
+  "sig": "ca136e035743802461df",
+  "en": "It's always good to have friends, isn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A80",
+  "sig": "015bb5e461a814f224d5",
+  "en": "When an ally's in formation\nand their team gauge is full...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A84",
+  "sig": "f177b7fa0701795515eb",
+  "en": "you can unleash a powerful team move.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A88",
+  "sig": "484e37de28aeb9cdb0f0",
+  "en": "But you need more than that. Your position,\nyour allies' and the enemy's all matter.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A8C",
+  "sig": "49c109c4fb491d69ff9e",
+  "en": "You can't pull off a team move unless\neveryone's in the right spot for it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A90",
+  "sig": "fd11001d35bc8ac30430",
+  "en": "Those spots depend on the formation,\nhow many take part and what weapons they carry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A94",
+  "sig": "984cebbab4b63477869e",
+  "en": "For the exact requirements, check the list\nof team moves under Combos in Edit Arts.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A98",
+  "sig": "4985ceabce2bc64c9f17",
+  "en": "The formation icon flashes to let\nyou know a team move is ready.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343A9C",
+  "sig": "fb3ac3b3b33c1934de53",
+  "en": "That's your cue! Hit %%c1Triangle%%c0!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AA0",
+  "sig": "f6e54b3cf32323062922",
+  "en": "Well? Quite a sight, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AA4",
+  "sig": "ed7cc2297b4e05e0398e",
+  "en": "But it empties the team gauge\nof every ally who joins in...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AA8",
+  "sig": "32523bc1cbfed8114cca",
+  "en": "so once you've used it, you'll have\nto wait for the gauge to fill up again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AAC",
+  "sig": "18186c66f25981fa9306",
+  "en": "Anyway, try it for yourself. Three team moves.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AB0",
+  "sig": "28b4254e52dde9542ea3",
+  "en": "Got it? Timing's tricky,\nbut do give it a try. Let's put on a show!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AB4",
+  "sig": "23e6cf7cf7e1cb8f8de2",
+  "en": "A sword isn't the only weapon you can use.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AB8",
+  "sig": "fe65bb4f3b7e2938a91a",
+  "en": "Set Form I to Spearmanship in Edit Arts\nand you can take a spear on missions.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343ABC",
+  "sig": "67a87296af77db38ed31",
+  "en": "Attack just as you would\nwith a sword. Here, like this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AC0",
+  "sig": "cf5f73c11392b7ecf3a1",
+  "en": "But you can't parry, use opening\nmoves or break guards with a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AC4",
+  "sig": "9111e0a2813ae02b961e",
+  "en": "One more thing. Spears have durability.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AC8",
+  "sig": "84976384bfcbb6865043",
+  "en": "Block a blow or get your own attack\nblocked and your spear loses durability.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343ACC",
+  "sig": "246a18f2c2e641e6f03c",
+  "en": "When that runs out, your spear breaks.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AD0",
+  "sig": "504d125c1fd9dd6b6352",
+  "en": "You can drop your spear, too. Just press %%c1R1%%c0.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AD4",
+  "sig": "046ca1da40e33cfe6399",
+  "en": "Drop it or break it and you lose the spear\nfor that mission. Form I's gone, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AD8",
+  "sig": "adc5e7df624b739ac6f0",
+  "en": "One last thing. Carrying a spear through town\nis like walking around with a drawn sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343ADC",
+  "sig": "d229df81028d4e129d33",
+  "en": "Townsfolk may flee and you might get into\nneedless fights with rogue ronin. Watch it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AE0",
+  "sig": "965454783d6365e64ff3",
+  "en": "Try attacking with the spear, then drop it.\nWe'll stop the moment you let it go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AE4",
+  "sig": "999647cd0ccc5bdd3b73",
+  "en": "Good. No spears at the start of the game.\nYou'll have to beat foes to learn the art.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AE8",
+  "sig": "7fa0849faac2b0332063",
+  "en": "There's more to your arsenal than swords\nand spears. You can use guns, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AEC",
+  "sig": "a28f7606cfabb987911f",
+  "en": "Set Form I to Bayonet Arts in Edit Arts\nto take a rifle or bayonet on missions.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AF0",
+  "sig": "a58077244e336dd1d06b",
+  "en": "Try pressing %%c1Circle%%c0. See? You can shoot!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AF4",
+  "sig": "a8d236191824470cdd54",
+  "en": "A shot packs a punch at long range,\nbut you've got to reload after every one.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AF8",
+  "sig": "d5a58e4513412a655131",
+  "en": "Press %%c1Square%%c0 to reload.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343AFC",
+  "sig": "5360e4f5c2dc705089b3",
+  "en": "Ammo's limited. Set Form I to Bayonet Arts\nto see how many rounds you have. That's it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B00",
+  "sig": "c629992d2647b14c071e",
+  "en": "Press %%c1R1%%c0 to drop your gun if you like.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B04",
+  "sig": "ba6bd5c87e4466a4d99f",
+  "en": "Drop it and you lose the gun for that\nmission. You can't use Form I at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B08",
+  "sig": "0e98b94fbbf021700da4",
+  "en": "A gun in town is like a spear. You might as\nwell walk around with your sword drawn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B0C",
+  "sig": "d229df81028d4e129d33",
+  "en": "Townsfolk may flee and you might get into\nneedless fights with rogue ronin. Watch it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B10",
+  "sig": "33a9370c77442a04849e",
+  "en": "Ready to shoot? We'll stop when you\ndrop the bayonet. Till then, have at it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B14",
+  "sig": "935ddfe5b742f77ec969",
+  "en": "That's it. Your AGI affects your aim\nwith rifles and bayonets, so train hard!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B18",
+  "sig": "d05c503d61cd47bce4a7",
+  "en": "Some missions throw you into a war.\nSee those fellows coming at you in droves?",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B1C",
+  "sig": "d2e870f0d94d61062c95",
+  "en": "They're foot soldiers rounded up for the war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B20",
+  "sig": "29f1e0b459e5e52c6eea",
+  "en": "They know no swordplay, so parries,\nopening moves and guard breaks won't work.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B24",
+  "sig": "21bce7ed4fa216a7dd9e",
+  "en": "I hate fighting amateurs.\nCommon sense doesn't work on them!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B28",
+  "sig": "56e3c40047ed2de91df3",
+  "en": "Just a rabble, though. One hit and they're\ndone for. Go on, sweep them aside!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B2C",
+  "sig": "9b2c83c20b641c2a0705",
+  "en": "Your turn now. Let's see\nyou knock down five or so.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M343B30",
+  "sig": "78c9b005c4c422895178",
+  "en": "Easy pickings, eh?",
+  "status": "reviewed"
+ }
+]

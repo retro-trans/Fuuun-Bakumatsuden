@@ -1,0 +1,920 @@
+[
+ {
+  "id": "D1322.000",
+  "sig": "ea004c407368be9c600c",
+  "en": "%p005Are you the one Takasugi sent?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.001",
+  "sig": "5eb03241c37e197511d7",
+  "en": "%p000Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.002",
+  "sig": "119ebcf9716172b5efc8",
+  "en": "%p005I'm Katsura Kogoro.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.003",
+  "sig": "5a8090a9b4416bdb1403",
+  "en": "%p005This is Kusaka Genzui, and this is Irie Kuichi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.004",
+  "sig": "fbef4e883be9221e633f",
+  "en": "%p005They studied under Master Shoin with Takasugi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.005",
+  "sig": "fc71212cb3af93b2b067",
+  "en": "%p000It's a pleasure to meet you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.006",
+  "sig": "c83a6e48d5d507b6cf4b",
+  "en": "%p000Things must be hard for Choshu here in Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.007",
+  "sig": "483a370d78cba4996ab4",
+  "en": "%p005Yes, ever since the August coup.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.008",
+  "sig": "25c57232fd929b7547f2",
+  "en": "%p005That's precisely why we've stayed in Kyoto.\nWe're working to turn things around.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.009",
+  "sig": "a412acf8a4f9e99516b3",
+  "en": "%p000That's why I'm here, too.\nTakasugi asked me to protect you, Katsura.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.010",
+  "sig": "8e05a9e50d5014d89742",
+  "en": "%p005So Takasugi's worried about me, is he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.011",
+  "sig": "4b295877489e11fd1d6d",
+  "en": "%p005By the way, I hear Ito Shunsuke\nand Inoue Monta have set sail for Britain?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.012",
+  "sig": "7818ec113e3ef115bc63",
+  "en": "%p000They have.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.013",
+  "sig": "861b60ae1c8b6785845c",
+  "en": "%p005Those two have nerve, I'll give them that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.014",
+  "sig": "777966e076b681fc8379",
+  "en": "%p005For men from Tosa or Choshu, though,\nKyoto may be riskier than Britain now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.015",
+  "sig": "62a5b042a129a344308b",
+  "en": "%p000I've heard about the Shinsengumi. They say\nthose killers cut you down, no questions asked.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.016",
+  "sig": "475a5f6b797fb136a081",
+  "en": "%p005We'll be lucky if we never meet them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.017",
+  "sig": "d2dd819da60b89de647f",
+  "en": "%p000But I hear you've mastered the whole Shindo\nMunen school of swordsmanship yourself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.018",
+  "sig": "795d200c1f0721519431",
+  "en": "%p005I'm afraid my sword isn't for killing.\nIf someone draws on me, I'll just run away.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.019",
+  "sig": "4caeb2f09f4b188c6525",
+  "en": "%p005And leave the rest to you, of course.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.020",
+  "sig": "89977486d24284880df5",
+  "en": "%p005We have a problem...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.021",
+  "sig": "80337e63a6f35d465f3f",
+  "en": "%p251Oh, my.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.022",
+  "sig": "1df487b7fbfde01ca8cc",
+  "en": "%p251Whenever he says he has a problem, it means\nhe wants someone to do something for him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.023",
+  "sig": "13aa68e1330ed587e514",
+  "en": "%p005That's not true.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.024",
+  "sig": "d33e78a68e6a093d320d",
+  "en": "%p005It seems the Shinsengumi have arrested\na man named Furutaka Shuntaro.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.025",
+  "sig": "8ab394f6962edad4181b",
+  "en": "%p005Furutaka is one of our patriots.\nHe poses as a merchant.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.026",
+  "sig": "06dc01345e0ada0965a1",
+  "en": "%p005There's a good chance he'll\ngive away Choshu's plans.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.027",
+  "sig": "e3794e713ca98afbee9d",
+  "en": "%p005Miyabe, Yoshida. The Shinsengumi\nprobably have their eye on this place.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.028",
+  "sig": "cf1ebc24573f9f8d2d94",
+  "en": "%p005They could raid us at any moment.\nWe'd best wait for a better time to act.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.029",
+  "sig": "f4eb667813521ed10c76",
+  "en": "%p027Katsura, if we burn Kyoto, we'll have to\nfight the Shinsengumi and Mimawarigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.030",
+  "sig": "ac850bb3a6ffcd4575b3",
+  "en": "%p027How can we honor the Emperor and expel\nthe foreigners if we're afraid of that?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.031",
+  "sig": "4d0d43f6bbfc8ee4bffe",
+  "en": "%p024Precisely. Aren't you being\na little too timid, Katsura?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.032",
+  "sig": "63de839384e5cdca6dd3",
+  "en": "%p005We have a problem...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.033",
+  "sig": "6b2b166a049e36b0e916",
+  "en": "%p010Open up! Official inspection!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.034",
+  "sig": "3e14e462bfb99ea55d39",
+  "en": "%p000Katsura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.035",
+  "sig": "127839bc14ac4f2a5e42",
+  "en": "%p005The Shinsengumi? Oh dear. Speak of the devil...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.036",
+  "sig": "4167e662794c38325120",
+  "en": "%p027Yoshida, get out of here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.037",
+  "sig": "85b8d746aa2fb97faceb",
+  "en": "%p024Miyabe?! What are you saying?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.038",
+  "sig": "4ee923b1776ebde9a31f",
+  "en": "%p027Young men like you have to live!\nWe still haven't driven out the foreigners!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.039",
+  "sig": "c5ff470617d7afe13131",
+  "en": "%p027Please, don't get yourself killed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.040",
+  "sig": "70f723805736e6458a85",
+  "en": "%p024Miyabe...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.041",
+  "sig": "9537ec3b371d9c668e96",
+  "en": "%p005No time to waste. They'll have the front\ncovered, so we'll take the back door.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.042",
+  "sig": "5f7a49fb8c0a617a3570",
+  "en": "%p000Katsura! Don't leave your bodyguard behind!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.043",
+  "sig": "a360271c88de9eec2cfe",
+  "en": "%p044Bad luck for you, running into me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.044",
+  "sig": "6bccb025687207b4f014",
+  "en": "%p044Todo Heisuke, captain of the Shinsengumi's\nEighth Unit! Here I come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.045",
+  "sig": "531657ccd9465e45aef3",
+  "en": "%p005I think we just might make it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.046",
+  "sig": "196461cbad50b91906b8",
+  "en": "%p000Yoshida?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.047",
+  "sig": "f3641a7a80e19644177e",
+  "en": "%p005You came back?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.048",
+  "sig": "7afef6b7243c1952c1e2",
+  "en": "%p024I just can't leave Miyabe behind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.049",
+  "sig": "bff0e670f68b4b1b229c",
+  "en": "%p024Aah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.050",
+  "sig": "c913ca5e62b236120dd4",
+  "en": "%p000Yoshida!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.051",
+  "sig": "e2112d3b5af81801c4fb",
+  "en": "%p002You two planning to run away?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.052",
+  "sig": "8c1d276691942a2465e3",
+  "en": "%p000You bastard...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.053",
+  "sig": "1fa4b377b391c535ff32",
+  "en": "%p002Is that sword just for show?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.054",
+  "sig": "770afdee86f28c97c750",
+  "en": "%p002So your sword isn't just for show...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.055",
+  "sig": "70297703261a3985c149",
+  "en": "%p002Ugh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.056",
+  "sig": "73d98ecf5048517153d5",
+  "en": "%p005Hey!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.057",
+  "sig": "8d30c38d108f3c0cda1e",
+  "en": "%p000Don't try to stop me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.058",
+  "sig": "7a690e1b5bf979837051",
+  "en": "%p005Is killing the Shinsengumi\nwhat you came here to do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.059",
+  "sig": "9dedd969b5acb7b8c5b4",
+  "en": "%p005Keep your head. Let's get out before\nthe rest of the Shinsengumi arrive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.060",
+  "sig": "11403fbe3508a2131753",
+  "en": "%p000...Y-Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.061",
+  "sig": "c1abcb0b3a9f42fed02e",
+  "en": "%p002Wait...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.062",
+  "sig": "0a94bd8685d3671b6cc1",
+  "en": "%p005Almost every patriot at the Ikedaya was killed.\nI was one of the few who got out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.063",
+  "sig": "5bd1fcab9d67a0c9c0d5",
+  "en": "%p005Choshu's power in Kyoto has only waned\nsince August. They're furious back home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.064",
+  "sig": "09d3bf5da73e685bbd56",
+  "en": "%p000Of course they are!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.065",
+  "sig": "057992929592738c97e4",
+  "en": "%p000Those of us who want to honor the Emperor\nand expel the foreigners can't keep quiet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.066",
+  "sig": "ae4e3bf37060b844662d",
+  "en": "%p009I couldn't agree more.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.067",
+  "sig": "e84c8027ccd1e8d76b9e",
+  "en": "%p005And you are?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.068",
+  "sig": "49d8c58aebf8cf64fe3a",
+  "en": "%p009My apologies. I'm Kawakami Gensai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.069",
+  "sig": "f3089535299c93fd98ad",
+  "en": "%p000You're Kawakami Gensai?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.070",
+  "sig": "a8d235b0945b9da683d6",
+  "en": "%p009When I heard what happened at the Ikedaya,\nI had to come to Kyoto at once.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.071",
+  "sig": "f89baaeec001a3bd6b77",
+  "en": "%p009I studied under Master Miyabe,\nwho lost his life at the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.072",
+  "sig": "88d8cdead7f3ab12c3df",
+  "en": "%p000Master Miyabe's pupil...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.073",
+  "sig": "e09dd802b0472c5d7e80",
+  "en": "%p009I can't forgive the Shinsengumi, or anyone in\nthe shogunate who defies the tide of history.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.074",
+  "sig": "4eb3b126ddfcbf6293aa",
+  "en": "%p009If you mean to cut down anyone tied to the\nshogunate, please let me lend you my sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.075",
+  "sig": "2c446e2cf0a55e3eddeb",
+  "en": "%p009Good day.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.076",
+  "sig": "ce1ebaca1aea1bd65391",
+  "en": "%p000So that's Gensai the Manslayer...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.077",
+  "sig": "8db364ca7be66766eec5",
+  "en": "%p005He sounds like a dangerous man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.078",
+  "sig": "e204a797fa36ffb4d2cd",
+  "en": "%p005I have a little problem.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.079",
+  "sig": "78f18aa46fb3d07a1b6d",
+  "en": "%p005Choshu recently took a man named\nBusshoji Yasuke into service...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.080",
+  "sig": "d781e64cc12433670815",
+  "en": "%p005We used to train at the same dojo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.081",
+  "sig": "ff28405f954cbf7db77c",
+  "en": "%p005He borrowed money to buy arms\nand armor, then squandered it all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.082",
+  "sig": "e789092da0f7b4406de5",
+  "en": "%p005The domain covered his debt,\nbut we can hardly let Yasuke get away with it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.083",
+  "sig": "b442acfa1099e4fe8a9c",
+  "en": "%p005It's a nasty job. Can I leave it to you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.084",
+  "sig": "620b17779b1e9436dbb3",
+  "en": "%p005Yasuke's quite a swordsman.\nDon't let your guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.085",
+  "sig": "d629dc2740b3921970d1",
+  "en": "%p000You're Busshoji Yasuke?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.086",
+  "sig": "6d1710b774caf8acae23",
+  "en": "%p060Did the domain put you up to this?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.087",
+  "sig": "c83a61f46194517641e3",
+  "en": "%p060They must think very little of me.\nCan a mere boy like you finish me off?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.088",
+  "sig": "cd493176e2bfa753d86a",
+  "en": "%p000Katsura, what's wrong?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.089",
+  "sig": "80b88098a621b8e77b1a",
+  "en": "%p005Choshu is marching on Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.090",
+  "sig": "bc452f43ba60e13bf361",
+  "en": "%p005The pretext is a plea to pardon our lord,\nhis son and seven nobles ousted in August.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.091",
+  "sig": "b339f1e2e95b7d8de321",
+  "en": "%p000Pretext?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.092",
+  "sig": "176a55f8506e71f3a608",
+  "en": "%p005I think they want the court back from those\nwho'd unite it with the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.093",
+  "sig": "b3bbf80a177abbb11b01",
+  "en": "%p005I argued against it, but...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.094",
+  "sig": "c75562c4bfe67c396614",
+  "en": "%p005The three elders are coming. Even Kijima\nMatabei is leading his troops in person.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.095",
+  "sig": "f6b30f52b5f5b28207b0",
+  "en": "%p005...I couldn't stop them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.096",
+  "sig": "71ceb1724f5f1e541b7a",
+  "en": "%p005What do you plan to do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.097",
+  "sig": "015b821c6515615664d7",
+  "en": "%p000I can't just sit here in hiding.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.098",
+  "sig": "651e7bf2fdefab6e9f06",
+  "en": "%p005Choshu has fewer than two thousand men.\nIf it comes to war, we have no chance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.099",
+  "sig": "79521266fde0c0648173",
+  "en": "%p000All the more reason I can't just stand by!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.100",
+  "sig": "7620da10dee8ee45367a",
+  "en": "%p005Kusaka and Irie have made camp at Yamazaki\nwith a band of ronin under their command.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.101",
+  "sig": "04197befdaed294be49d",
+  "en": "%p005Can I leave this to you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.102",
+  "sig": "bc52b31b5491bb37db62",
+  "en": "%p000I'll go!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.103",
+  "sig": "83aef7722edc17cf5cf2",
+  "en": "%p005Please don't get yourself killed...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.104",
+  "sig": "a81b91d001b687635912",
+  "en": "%p023A report just came in.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.105",
+  "sig": "a21d0ec520cf663abb9a",
+  "en": "%p023Kijima Matabei's unit was defeated\nby the men of Aizu and has withdrawn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.106",
+  "sig": "ec1ba8b1de517b020650",
+  "en": "%p020What of Kijima?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.107",
+  "sig": "11b95d1429fbd70f609f",
+  "en": "%p023They say he fell in battle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.108",
+  "sig": "bdf6994fd583584b82a3",
+  "en": "%p020As I feared, we're hopelessly outnumbered...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.109",
+  "sig": "dcd880b7283c98604d8b",
+  "en": "%p020Are we to fall to the enemy, too?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.110",
+  "sig": "6eddad1259174e69614c",
+  "en": "%p000The enemy's here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.111",
+  "sig": "64881e6ab717c68ce155",
+  "en": "%p008Still fighting? You're only\nthrowing your lives away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.112",
+  "sig": "9b291a66683bb5b934dc",
+  "en": "%p000Nakamura Hanjiro of Satsuma...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.113",
+  "sig": "af5e25a77d6dd85a83c7",
+  "en": "%p000I'll hold them off! Kusaka,\nIrie, get inside the mansion!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.114",
+  "sig": "d124c795695e91186b1c",
+  "en": "%p000Is there no end to them...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.115",
+  "sig": "53b22d1508019e755794",
+  "en": "%p000Irie!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.116",
+  "sig": "185eb8107cf6e5e57d07",
+  "en": "%p023Kusaka has committed seppuku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.117",
+  "sig": "5381c90ea05443fa0a7e",
+  "en": "%p023I want you to pull the men back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.118",
+  "sig": "f9463c678beb25ddd9b3",
+  "en": "%p023The battle's decided.\nDon't let any more blood be shed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.119",
+  "sig": "170f3abbed6d289ad43a",
+  "en": "%p023It's the end of the road for me, too...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.120",
+  "sig": "53b22d1508019e755794",
+  "en": "%p000Irie!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.121",
+  "sig": "8d54b14a801c5bcceb98",
+  "en": "%p023I'm counting... on you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.122",
+  "sig": "9b2d8371e4b81842d042",
+  "en": "%p000...I understand, Irie...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.123",
+  "sig": "98348cfbebb0e229ee93",
+  "en": "%p000Katsura...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.124",
+  "sig": "2cf593d8ceaebbcf52ce",
+  "en": "%p000You're safe!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.125",
+  "sig": "2535927262df55140b5b",
+  "en": "%p005What about Kusaka and the others...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.126",
+  "sig": "24bf1aa5a03dd1628f8a",
+  "en": "%p005I see...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.127",
+  "sig": "2e91bb731c68085af89f",
+  "en": "%p005Will you go back to Choshu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.128",
+  "sig": "e64eb0b75c801326a86c",
+  "en": "%p005The shogunate will likely strike at Choshu now.\nI want you to help the men back home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.129",
+  "sig": "962c63fed880c6c4457c",
+  "en": "%p005Choshu marched on the palace. We're enemies\nof the court now, as are all who hid us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.130",
+  "sig": "16f020544b65ff735ba0",
+  "en": "%p000What will you do, Katsura?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.131",
+  "sig": "b46304d0db399ae76dee",
+  "en": "%p005I'll manage on my own.\nI'm good at running away, remember?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.132",
+  "sig": "73fb5b7ca14d9fe2b9ac",
+  "en": "%p005We'll meet again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.133",
+  "sig": "5652c31b703f6c11a8a2",
+  "en": "%p000...I'll go back to Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.134",
+  "sig": "cf011fcb9529345944c8",
+  "en": "%p251A plan...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.135",
+  "sig": "0765f522bc18fb2709a8",
+  "en": "%p005They'll set fire to Kyoto on a windy day\nand abduct the Emperor in the confusion.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.136",
+  "sig": "b03a61841f10e13ffcd3",
+  "en": "%p251Would they really do something so dreadful?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.137",
+  "sig": "dffb22156cb339239ebb",
+  "en": "%p005I think it's far too drastic.\nI've opposed it all along.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.138",
+  "sig": "13443e09f3b00829185a",
+  "en": "%p005Besides, drawing attention to ourselves\nnow would be asking to get cut down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.139",
+  "sig": "e7ca02f3789dbfba7c16",
+  "en": "%p005I have to talk them out of it...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.140",
+  "sig": "8ddec0939c1a73ff39a7",
+  "en": "%p005If we die, it'll all have been for nothing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.141",
+  "sig": "f1365b1bd80aaad3806a",
+  "en": "%p005They're meeting at the Ikedaya.\nCome with me when I go, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.142",
+  "sig": "0335ef11f851977b43c6",
+  "en": "%p005Oops. I suppose I do want someone\nto do something for me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.143",
+  "sig": "51477f2fcd57b1468b55",
+  "en": "%p251You see?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.144",
+  "sig": "8f19e3a73e8c905e785b",
+  "en": "%p005I suppose I can't leave this one to you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.145",
+  "sig": "6b21b4a11942744d4b25",
+  "en": "%p251Welcome. You must be the one\nKatsura was telling me about.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.146",
+  "sig": "36d2e5a7d448e80289b9",
+  "en": "%p005I told her you were a promising young man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.147",
+  "sig": "796cee9c9140d681dea3",
+  "en": "%p251My name is Ikumatsu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.148",
+  "sig": "fd960aa8066a3b8fa45f",
+  "en": "%p005She's very dear to me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.149",
+  "sig": "8b9a645ac22ab298ecbd",
+  "en": "%p251Don't you find it hard to trust a man\nwho says things like that so easily?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.150",
+  "sig": "0337123b872aab217f17",
+  "en": "%p005How cruel!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.151",
+  "sig": "8b14ff9cf40d76b6a30e",
+  "en": "%p251I'll help in any way I can.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1322.152",
+  "sig": "e9b4eb200a7a03431a2d",
+  "en": "%p251I look forward to seeing more of you.",
+  "status": "reviewed"
+ }
+]

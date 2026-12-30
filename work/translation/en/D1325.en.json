@@ -1,0 +1,1172 @@
+[
+ {
+  "id": "D1325.000",
+  "sig": "3e8988e72be5786cc451",
+  "en": "%p003Over here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.001",
+  "sig": "df30753e057964ab0aaf",
+  "en": "%p000Sakamoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.002",
+  "sig": "42d7c1c141bf0dfeb5b8",
+  "en": "%p003I'm glad you came.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.003",
+  "sig": "9c4396da4ae2ed695e30",
+  "en": "%p000I came to help you change the world your way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.004",
+  "sig": "5fa57c6d1d3f79f3c0c1",
+  "en": "%p000Your company's called\nthe Kameyama Shachu, right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.005",
+  "sig": "9fe98c7faebf5fc07ba9",
+  "en": "%p003It's called the Kaientai now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.006",
+  "sig": "6b0a92edeee6b875ff8a",
+  "en": "%p000The Kaientai...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.007",
+  "sig": "ecefceead68823e4ec26",
+  "en": "%p003It's a fine name, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.008",
+  "sig": "2511e8dc168ef850e6a9",
+  "en": "%p003Oh, that's right. You need to hear this, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.009",
+  "sig": "20dd6ecab7ddc18e2a8c",
+  "en": "%p000Hear what?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.010",
+  "sig": "ec51834b59b7a39571a3",
+  "en": "%p003My \"way\" of changing the world.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.011",
+  "sig": "82b63789647360718ec9",
+  "en": "%p003First, the shogunate\nreturns power to the court!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.012",
+  "sig": "97df33c0f6b1d38f8ebe",
+  "en": "%p003If they give it up willingly, we'll avoid war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.013",
+  "sig": "109e6c6df7d1bb150033",
+  "en": "%p000Can you really do that?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.014",
+  "sig": "d14ef2f61bc46feb4aca",
+  "en": "%p003I've already spoken to Goto Shojiro of Tosa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.015",
+  "sig": "70befb04da6f3009da91",
+  "en": "%p003Then we form a new government\nand bring in talented people!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.016",
+  "sig": "2e74f9bbabe619793c69",
+  "en": "%p003We'll make this country a match\nfor any in the world.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.017",
+  "sig": "8624e293c1f0e057d013",
+  "en": "%p000I'm amazed you thought of all that, Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.018",
+  "sig": "9d0c163858a79e2580e5",
+  "en": "%p003Say, once the new government's in place,\nhow about we go see the world?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.019",
+  "sig": "bc10e505372dfa157b61",
+  "en": "%p000The world?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.020",
+  "sig": "2470526248f1142a0a6f",
+  "en": "%p003We'll leave Japan and see\nthe wide world for ourselves!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.021",
+  "sig": "f38f57f12e6eb9274e33",
+  "en": "%p000...I'd love to!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.022",
+  "sig": "7c6d927559d34907f84d",
+  "en": "%p003That's settled, then!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.023",
+  "sig": "73c71ccbcef81456a754",
+  "en": "%p003I've got a favor to ask.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.024",
+  "sig": "a37d54d00750c029bb33",
+  "en": "%p003I want you to guard Saigo of Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.025",
+  "sig": "aac6638d2e6c98f6c0a9",
+  "en": "%p003You see, Satsuma and Tosa\nare about to sign a pact.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.026",
+  "sig": "3192d4a5a252a89b6e44",
+  "en": "%p003You know the plan to get the shogunate\nto return power to the court.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.027",
+  "sig": "fd921fd15dfcec935373",
+  "en": "%p003But we have to be ready in case they refuse.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.028",
+  "sig": "4fb6ab8f84db1fe76efa",
+  "en": "%p003So I'm counting on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.029",
+  "sig": "10e55d1802a918f43efe",
+  "en": "%p007I never thought I'd have you as my bodyguard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.030",
+  "sig": "fb17d44ee15141730eb1",
+  "en": "%p000Neither did I.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.031",
+  "sig": "b9344d244317773c9ec6",
+  "en": "%p000It's like Sakamoto said.\nThis world feels like a dream.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.032",
+  "sig": "e35374fcfec2c1c66fc1",
+  "en": "%p007I have no need of a bodyguard, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.033",
+  "sig": "d769685c189c1b1760ae",
+  "en": "%p017Saigo, Kyoto's still a dangerous place.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.034",
+  "sig": "82f323072898bbc193d7",
+  "en": "%p200Hey, you! Are you Saigo of Satsuma?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.035",
+  "sig": "35e3e4301b71c80503fa",
+  "en": "%p000Saigo! Okubo! Watch out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.036",
+  "sig": "de797bfb49ccaef6d1c1",
+  "en": "%p007I've no time for this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.037",
+  "sig": "9b962877d9e8504e3266",
+  "en": "%p017Saigo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.038",
+  "sig": "3d694898b4ea4063e24a",
+  "en": "%p114Saigo and Okubo of Satsuma?! What a catch!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.039",
+  "sig": "9b16c27095aae4836bd3",
+  "en": "%p003Saigo! Okubo! Are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.040",
+  "sig": "7b9d0950e60894de7105",
+  "en": "%p007We're fine.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.041",
+  "sig": "e1405179304e1e69efa8",
+  "en": "%p017This young man fought hard for us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.042",
+  "sig": "0afc2de9a039ca201c89",
+  "en": "%p000The rest is up to you and the others, Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.043",
+  "sig": "6425f0d56be9f92bcd96",
+  "en": "%p003Right!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.044",
+  "sig": "7692da99f97d8376848b",
+  "en": "%p003The shogunate's returned\npower to the court at last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.045",
+  "sig": "589821390c177842c18c",
+  "en": "%p000Really?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.046",
+  "sig": "25a7a5541e0444bc77dd",
+  "en": "%p003They say Lord Yoshinobu announced\nit himself at Nijo Castle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.047",
+  "sig": "fe764e0cb27cacd90fc1",
+  "en": "%p000You did it, Sakamoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.048",
+  "sig": "01c693c82f442191f995",
+  "en": "%p003Now let's hope we can form a new government\nwithout overthrowing the shogunate by force.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.049",
+  "sig": "cae6f4bb9d2d090c2e0e",
+  "en": "%p000Then we can go abroad.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.050",
+  "sig": "9793a5446ab310a26fba",
+  "en": "%p003Yes. We'll see the wide world with our own eyes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.051",
+  "sig": "97e70c048088fcd8c454",
+  "en": "%p000Let's go together!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.052",
+  "sig": "747c9cf257a79ff78c4a",
+  "en": "%p003If we leave them a mess to sort out,\nthe others might resent us for going.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.053",
+  "sig": "cbb389b54865c50ac56a",
+  "en": "%p000Learning about the world\nwill help our country, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.054",
+  "sig": "90359c564f28791af623",
+  "en": "%p003You're absolutely right!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.055",
+  "sig": "eda57fa757d766b297fb",
+  "en": "%p000Oryo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.056",
+  "sig": "ece4e880809fe282865b",
+  "en": "%p252Oh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.057",
+  "sig": "1f1a6deed37f17ad8dbb",
+  "en": "%p000I'm looking for Sakamoto.\nHe's not at the Teradaya now, is he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.058",
+  "sig": "ca4ac492d99a03da1654",
+  "en": "%p252It's still dangerous out there,\nso he's staying at the Omiya now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.059",
+  "sig": "96402ebee7a57985b40b",
+  "en": "%p000Hm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.060",
+  "sig": "22ff73bf9db11039cdf1",
+  "en": "%p015Can I help you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.061",
+  "sig": "ee0213185cba50e164da",
+  "en": "%p000Oh, I'm sorry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.062",
+  "sig": "fd3ea6571412bd942ebf",
+  "en": "%p000You're...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.063",
+  "sig": "ac7a019d2e98957daa34",
+  "en": "%p015Sasaki Tadasaburo of the Mimawarigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.064",
+  "sig": "b8dc9fd2c412b484d0f8",
+  "en": "%p000The Mimawarigumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.065",
+  "sig": "38119afe4ffd3650cf2e",
+  "en": "%p015No need to be on guard.\nI don't cut people down on sight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.066",
+  "sig": "90bc346660e418a555e3",
+  "en": "%p015Please don't confuse us with the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.067",
+  "sig": "452637d395abe9762522",
+  "en": "%p015Good day.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.068",
+  "sig": "bb66194ab7647e137839",
+  "en": "%p252...I don't know why,\nbut I have a bad feeling about this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.069",
+  "sig": "d4745eb58d9fed120200",
+  "en": "%p026Excuse me! I'm Mutsu Yonosuke of the Kaientai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.070",
+  "sig": "22bfb33a0ca782d0cf90",
+  "en": "%p000Mutsu? What's happened?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.071",
+  "sig": "4ab413b1290766b60d70",
+  "en": "%p026...Sakamoto and Nakaoka...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.072",
+  "sig": "142e1653dfc8a7dd5cc8",
+  "en": "%p026Someone attacked them at the Omiya.\nThey've been killed...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.073",
+  "sig": "67b7d98461a46e7e2523",
+  "en": "%p000That can't be true... Can it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.074",
+  "sig": "bcda4aac979b91dede12",
+  "en": "%p000Who did it?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.075",
+  "sig": "ba8ba88f44eea8279971",
+  "en": "%p026We think Miura Kyutaro of Kishu\nput the Shinsengumi up to it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.076",
+  "sig": "3a9585f802c552b0bcd9",
+  "en": "%p026Perhaps it's a grudge over the collision\nbetween a Kishu ship and our Iroha Maru.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.077",
+  "sig": "0d0688a5d3dc459258ea",
+  "en": "%p000The Shinsengumi...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.078",
+  "sig": "432d6244e4833de6c67a",
+  "en": "%p026Let's avenge them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.079",
+  "sig": "fcfd31c7feb1928079c9",
+  "en": "%p026You'll help us, won't you?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.080",
+  "sig": "f955efdabeaa919686d7",
+  "en": "%p026Sakamoto... He should never have died...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.081",
+  "sig": "aea2f2fad4cddbd42eae",
+  "en": "%p000No, he shouldn't.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.082",
+  "sig": "80ba3189f1e7fa726328",
+  "en": "%p000I wanted to see the world with him...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.083",
+  "sig": "555c5a047b1ebec8f923",
+  "en": "%p000I'll help you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.084",
+  "sig": "374354e4af874dd1cbfc",
+  "en": "%p026Miura Kyutaro is in the Tenmaya over there.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.085",
+  "sig": "31f507080c104ca932e0",
+  "en": "%p026But the Shinsengumi will be guarding him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.086",
+  "sig": "7b57769254e6f0bc6619",
+  "en": "%p000I don't care who I'm up against.\nIf they killed Sakamoto...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.087",
+  "sig": "458c3ddfc95b380fce61",
+  "en": "%p026You're right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.088",
+  "sig": "323dc843d4dd7133f313",
+  "en": "%p032I'll go on ahead!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.089",
+  "sig": "cb9918b2d951d2685483",
+  "en": "%p000After him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.090",
+  "sig": "56765e49e115f9e5ea79",
+  "en": "%p026Right!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.091",
+  "sig": "02bc8428243e2fa53ceb",
+  "en": "%p032Raaagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.092",
+  "sig": "e0fac4f8313a0ec0c5cc",
+  "en": "%p002To think you'd come to me...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.093",
+  "sig": "d0f5eff1c45f84802693",
+  "en": "%p043...I'll cut you down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.094",
+  "sig": "03c2cb2a9c1d41f11a2d",
+  "en": "%p000This is for Sakamoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.095",
+  "sig": "60a96d39a6ae1f491690",
+  "en": "%p098If this is about Sakamoto Ryoma,\nit wasn't me! You've got it wrong!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.096",
+  "sig": "ebb900ac703241656429",
+  "en": "%p026Don't play dumb! You ordered\nthe Shinsengumi to assassinate him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.097",
+  "sig": "71b25df59931fb39e4f2",
+  "en": "%p098I know nothing about it! I swear!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.098",
+  "sig": "5c6cc70ea5fec53db746",
+  "en": "%p002Miura's right.\nThe Shinsengumi knew nothing about it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.099",
+  "sig": "2942cd8fd849a58fa5b0",
+  "en": "%p002What's the meaning of this?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.100",
+  "sig": "f031577a044bf3bc1553",
+  "en": "%p000If you didn't kill Sakamoto,\nI have no quarrel with you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.101",
+  "sig": "59b0d88f20e8a7149617",
+  "en": "%p026What are you saying?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.102",
+  "sig": "6173dec659b8a65a28f7",
+  "en": "%p000I don't think they're lying.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.103",
+  "sig": "b3a8aca1e023ac2cc8b8",
+  "en": "%p026But... They got Nakai, too...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.104",
+  "sig": "4b499941847a3a9e9ae0",
+  "en": "%p000If we fight, someone else might die.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.105",
+  "sig": "847a0835720904b0a68c",
+  "en": "%p000I won't spill any more blood for nothing!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.106",
+  "sig": "ce66ba57868ed9c17d76",
+  "en": "%p000Sakamoto wouldn't have wanted that!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.107",
+  "sig": "22e257a33db46bebd780",
+  "en": "%p000Would he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.108",
+  "sig": "c2c44c93d20062445450",
+  "en": "%p026...No.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.109",
+  "sig": "eaf75c97befb6f887ff7",
+  "en": "%p000...I'm sorry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.110",
+  "sig": "2614f2140b30463413b2",
+  "en": "%p002So you have a code of your own...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.111",
+  "sig": "3be6623b86aaa104de7f",
+  "en": "%p000Excuse me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.112",
+  "sig": "a265795d0561ecf68e7e",
+  "en": "%p005Sorry to make you come all this way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.113",
+  "sig": "bad6c474ceeeb123bb5d",
+  "en": "%p007I heard about Sakamoto. My condolences.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.114",
+  "sig": "9dbf53ae6d9b98d35011",
+  "en": "%p000I was told you wanted to speak to me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.115",
+  "sig": "cd7fd0dc62fae233dc7d",
+  "en": "%p007The Emperor has issued a decree\nrestoring imperial rule.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.116",
+  "sig": "2c48dbec5b412311b4d3",
+  "en": "%p000What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.117",
+  "sig": "9ec974629fc78d18e0c9",
+  "en": "%p005The shogunate will lose all power.\nWe'll form a new government.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.118",
+  "sig": "32f2579a45247a31a567",
+  "en": "%p000Even with so many people still\nsupporting the shogunate?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.119",
+  "sig": "4bd42a3ff028b3236605",
+  "en": "%p007We in Satsuma believe we must wipe out\nthe shogunate's supporters by force.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.120",
+  "sig": "0e251134335cfaa83a38",
+  "en": "%p000You're going to war again?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.121",
+  "sig": "6b6ac0ffd80148e890f7",
+  "en": "%p005We have an imperial order\nto overthrow the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.122",
+  "sig": "ad74c5565c107dbd5bd8",
+  "en": "%p007There's no turning back now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.123",
+  "sig": "dfe27b0992e30ff25a2e",
+  "en": "%p007We'd like your help as well.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.124",
+  "sig": "75172514b8299024bb2c",
+  "en": "%p000You're asking me to go to war again?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.125",
+  "sig": "04fe4d759b01141ac1dc",
+  "en": "%p007...It's for the sake of a new age.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.126",
+  "sig": "5e4849dd6299350086c3",
+  "en": "%p005I'm sorry...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.127",
+  "sig": "74b56801118da280583e",
+  "en": "%p000...I understand.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.128",
+  "sig": "771197e4ac8369abb5f5",
+  "en": "%p000I'll help you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.129",
+  "sig": "57b10eeeb02dc40b4982",
+  "en": "%p007Our Satsuma troops face the old\nshogunate's army near Toba.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.130",
+  "sig": "2fa80246edb613ef42a9",
+  "en": "%p007Once battle begins at Toba,\nI expect it'll start here in Fushimi, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.131",
+  "sig": "d359186b96f4df426752",
+  "en": "%p000Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.132",
+  "sig": "44b8fbfaf2a5700ed5a9",
+  "en": "%p007I hear the Shinsengumi are here in Fushimi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.133",
+  "sig": "d134895f6017bf5df08e",
+  "en": "%p000...It seems my fate's tied to the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.134",
+  "sig": "67e50fca7a29a602ab98",
+  "en": "%p000I'm going in.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.135",
+  "sig": "13959b00bc0e4343bd89",
+  "en": "%p042Ugh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.136",
+  "sig": "82df967a130d642c59ff",
+  "en": "%p042So I'll die a member of the Shinsengumi...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.137",
+  "sig": "0698b2afad0a5874829d",
+  "en": "%p002Inoue!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.138",
+  "sig": "8fe51123231c731ef593",
+  "en": "%p002Today I'll cut you down once and for all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.139",
+  "sig": "654b61340f775c50537e",
+  "en": "%p000You still want to fight?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.140",
+  "sig": "c2b01d2154d6a8af268d",
+  "en": "%p000The shogunate is doomed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.141",
+  "sig": "7d934ac14e07e04f6371",
+  "en": "%p002I know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.142",
+  "sig": "2d6a0126d538da347763",
+  "en": "%p000Then why fight?! Why are you\nin such a hurry to die?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.143",
+  "sig": "408af0baa00b823da7a2",
+  "en": "%p002For my comrades. The ones who\nbelieve in me and fight at my side.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.144",
+  "sig": "24b8b6a4e2dc8df2fd95",
+  "en": "%p002I'm a member of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.145",
+  "sig": "fb601402a7881b825839",
+  "en": "%p000The Shinsengumi will be gone, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.146",
+  "sig": "f2bed1bc16e0d692f156",
+  "en": "%p002No, it won't.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.147",
+  "sig": "f7686a1f6b69cb23bdf5",
+  "en": "%p002As long as one of us lives,\nthe Shinsengumi lives on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.148",
+  "sig": "0dbacd2eb1e5c0b09ddc",
+  "en": "%p002I won't betray my beliefs.\nThat's the way of the samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.149",
+  "sig": "2768cd1d9cbb9f402d67",
+  "en": "%p000Even the samurai will be gone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.150",
+  "sig": "b7884be13f299e8b3b0e",
+  "en": "%p002No. That's impossible!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.151",
+  "sig": "b1dd75aa65637c4e40d5",
+  "en": "%p002As long as I keep fighting\nfor what I believe in, I'm a samurai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.152",
+  "sig": "4dac2b4017ad74c464cb",
+  "en": "%p002The same goes for you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.153",
+  "sig": "8d3432566822c2bc24f7",
+  "en": "%p000I'm a samurai, too, am I?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.154",
+  "sig": "0333fc29401032905c40",
+  "en": "%p002You have something you believe in. So do I.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.155",
+  "sig": "20b8564da54b7c771236",
+  "en": "%p002That's what we're fighting for.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.156",
+  "sig": "58f260fc50e19de674c1",
+  "en": "%p002Come on. Let's settle this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.157",
+  "sig": "a811efedb7dc3c833a12",
+  "en": "%p000Is that the only way...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.158",
+  "sig": "b3905b0850b5496b7eb4",
+  "en": "%p002So... I've lost...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.159",
+  "sig": "59fc14c06ee52f37c6a6",
+  "en": "%p000Surrender.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.160",
+  "sig": "51a6f8c3059b919d9207",
+  "en": "%p002Till I die, I'm a samurai.\nTill I die, I'm Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.161",
+  "sig": "5fbe23bb8e6dafd51703",
+  "en": "%p002I doubt we'll meet again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.162",
+  "sig": "0652b71283b1fa997f99",
+  "en": "%p000A samurai till the day you die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.163",
+  "sig": "d979e140eef76ccb5ae2",
+  "en": "%p000For what you believe in...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.164",
+  "sig": "bc312022409bf74f866c",
+  "en": "%p015To think I'd meet you here at the end...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.165",
+  "sig": "3f5a1fe7c133c5e3d4dc",
+  "en": "%p015I'd like you to face me in combat.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.166",
+  "sig": "e2c67c8e3227849e8cd8",
+  "en": "%p000Sasaki, wasn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.167",
+  "sig": "0499ce3b871da2e0e0a7",
+  "en": "%p000We both know how this battle will end.\nThere's no need to fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.168",
+  "sig": "c1fcdd8f399f77453f81",
+  "en": "%p000I don't want to shed blood for nothing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.169",
+  "sig": "d5a2c04cbda5f0bd3ea6",
+  "en": "%p015Not even the blood of Sakamoto Ryoma's killer?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.170",
+  "sig": "69519252a2452ded5fed",
+  "en": "%p000What do you mean? Don't tell me...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.171",
+  "sig": "40d42b6e1eb8aad6047b",
+  "en": "%p015I'm the one who killed Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.172",
+  "sig": "fa40e20b151e3bc27dcc",
+  "en": "%p000...Why?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.173",
+  "sig": "a8930a28e2e161f8e1a7",
+  "en": "%p015The shogunate ordered it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.174",
+  "sig": "1768ccac18c1d92359f9",
+  "en": "%p015As a member of the Mimawarigumi,\nit was my duty to kill Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.175",
+  "sig": "1f4042223409922e2263",
+  "en": "%p000But things had changed!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.176",
+  "sig": "49c4c98460326398a342",
+  "en": "%p015My duty hadn't.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.177",
+  "sig": "8b62a9bf261459a60fb4",
+  "en": "%p015I carry out my orders.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.178",
+  "sig": "b0d8c130264c4187984f",
+  "en": "%p000Is that what it means to be a samurai?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.179",
+  "sig": "81b098db9f40519cf71f",
+  "en": "%p015Precisely.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.180",
+  "sig": "cea4782a5caeaf189c04",
+  "en": "%p000You and that other man...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.181",
+  "sig": "3df80f3dd57cab0ccd85",
+  "en": "%p000That world is coming to an end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.182",
+  "sig": "24602814ef8758fc3072",
+  "en": "%p015...Thank you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.183",
+  "sig": "183f2ad1ef5633a266c8",
+  "en": "%p000Thank me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.184",
+  "sig": "f706f844d07e265fde37",
+  "en": "%p015You've given me a place\nto die on the battlefield.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.185",
+  "sig": "36fcc289f89f2dbac3ad",
+  "en": "%p000A place to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.186",
+  "sig": "b94b13df817591e0d320",
+  "en": "%p015Yes. I wanted to die a samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.187",
+  "sig": "9d2700820bfed7e302d3",
+  "en": "%p000You didn't have to be in such a hurry to die...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.188",
+  "sig": "bb0b90296ad5cfe23bff",
+  "en": "%p000A new world is coming.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.189",
+  "sig": "a5fc135a47ce069af71f",
+  "en": "%p015I doubt there'll be a place\nin it for samurai like us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.190",
+  "sig": "4817ff4d235468103fe7",
+  "en": "%p015I know when to take my leave...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.191",
+  "sig": "678751e0b5b384de33d1",
+  "en": "%p000Is it over now?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.192",
+  "sig": "75fac7b43c9efa0ec1cf",
+  "en": "%p000No, the shogunate still has troops left.\nWill the fighting go on...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.193",
+  "sig": "b20954868df7c9fe9a47",
+  "en": "%p000I've had enough!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1325.194",
+  "sig": "3be830ad5d694d629e46",
+  "en": "%p000I won't let any more blood be shed!",
+  "status": "reviewed"
+ }
+]

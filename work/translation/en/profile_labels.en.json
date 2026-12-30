@@ -1,0 +1,2012 @@
+[
+ {
+  "id": "E36784A",
+  "sig": "3eebdd5874707c044c84",
+  "en": "Akane Taketo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367860",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36786F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3678B6",
+  "sig": "42f9b662aea66db0a21b",
+  "en": "Asari Yoshiaki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3678CC",
+  "sig": "819a966185b74bd03044",
+  "en": "Nakanishi Dojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3678DB",
+  "sig": "5bf6a5501510997b0451",
+  "en": "Ono Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367922",
+  "sig": "f7c0dbe4bf7a63db8d0d",
+  "en": "Abe Juro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367938",
+  "sig": "a89e615b273106793219",
+  "en": "Tomb Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367947",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36798E",
+  "sig": "41f35f0a393f7fcfd3b5",
+  "en": "Arima Shinshichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3679A4",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3679B3",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3679FA",
+  "sig": "bcefe581fb803d375ae8",
+  "en": "Arimura Jizaemon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367A10",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367A1F",
+  "sig": "490a24d1552bd5391b20",
+  "en": "Jigen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367A66",
+  "sig": "a57b332eea851601ccca",
+  "en": "Awaya Tatewaki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367A7C",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367A8B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367AD2",
+  "sig": "6c7948ae490e737d3d6a",
+  "en": "Ii Naosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367AE8",
+  "sig": "165134132fc3e410e7ad",
+  "en": "Hikone",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367B3E",
+  "sig": "99be65dd822da75ab861",
+  "en": "Ikumatsu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367B54",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367BAA",
+  "sig": "ef7de825d990b7fee374",
+  "en": "Ike Kurata",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367BC0",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367BCF",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367C16",
+  "sig": "d703a97a0eb6efdda26c",
+  "en": "Ishizuka Iwao",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367C2C",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367C3B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367C82",
+  "sig": "20762d6a5759c348c9b7",
+  "en": "Ichihashi Kamakichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367C98",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367CA7",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367CEE",
+  "sig": "67fb018f2c9b195e7d71",
+  "en": "Ichimura Tetsunosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367D04",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367D13",
+  "sig": "aa8c353abb08762c86cb",
+  "en": "Tennen Rishin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367D5A",
+  "sig": "78961a140519896a3dd3",
+  "en": "Ito Kashitaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367D70",
+  "sig": "a89e615b273106793219",
+  "en": "Tomb Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367D7F",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367DC6",
+  "sig": "6a01e743b1375cb63fd1",
+  "en": "Ito Shunsuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367DDC",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367DEB",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367E32",
+  "sig": "05755e5af6cc2c5f9e92",
+  "en": "Inoue Genzaburo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367E48",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367E57",
+  "sig": "aa8c353abb08762c86cb",
+  "en": "Tennen Rishin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367E9E",
+  "sig": "593d57825d5ce6502252",
+  "en": "Inoue Saichiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367EB4",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367EC3",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367F0A",
+  "sig": "ca7aacaba50eda621bca",
+  "en": "Inoue Monta",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367F20",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367F2F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367F76",
+  "sig": "5fd8faac6263b00ae84d",
+  "en": "Imai Nobuo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367F8C",
+  "sig": "ebc7911c392e0f83bcaa",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367F9B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367FE2",
+  "sig": "5473e2e33ef148805b89",
+  "en": "Irie Kuichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E367FF8",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368007",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36804E",
+  "sig": "ceed50c89e17b154e74a",
+  "en": "Ueda Umanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368064",
+  "sig": "7e06901dcea2aacb20c8",
+  "en": "Shigakukan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368073",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3680BA",
+  "sig": "495a17d5f32b8f136ac8",
+  "en": "Oishi Kuwajiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3680D0",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3680DF",
+  "sig": "5bf6a5501510997b0451",
+  "en": "Ono Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368126",
+  "sig": "cb357082ada25a3c0fc6",
+  "en": "Okubo Toshimichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36813C",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36814B",
+  "sig": "490a24d1552bd5391b20",
+  "en": "Jigen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368192",
+  "sig": "31a92d3c2ef7398f05ed",
+  "en": "Osawa Genjiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3681A8",
+  "sig": "ebc7911c392e0f83bcaa",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3681B7",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3681FE",
+  "sig": "7f08cf4a07ba7c802c53",
+  "en": "Oyama Yasuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368214",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368223",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36826A",
+  "sig": "33fb0d90c89b21e80fad",
+  "en": "Ori Teikichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368280",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36828F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3682D6",
+  "sig": "1f330faf815541b4d096",
+  "en": "Okada Izo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3682EC",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3682FB",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368342",
+  "sig": "7a2ecc35f64d81cbab65",
+  "en": "Ogata Shuntaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368358",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368367",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3683AE",
+  "sig": "1f13892abe6a655cc625",
+  "en": "Okita Soji",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3683C4",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3683D3",
+  "sig": "aa8c353abb08762c86cb",
+  "en": "Tennen Rishin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36841A",
+  "sig": "869529731265ab58868e",
+  "en": "Oryo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368430",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368486",
+  "sig": "fffe46caf41eb19d3a43",
+  "en": "Katsu Kaishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36849C",
+  "sig": "0a63b0f1f89edca7dd31",
+  "en": "Shogunate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3684AB",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3684F2",
+  "sig": "c955e88c89a69f68f0cd",
+  "en": "Katsura Kogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368508",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368517",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36855E",
+  "sig": "22e77b15404113c4a3ba",
+  "en": "Katsura Hayanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368574",
+  "sig": "ebc7911c392e0f83bcaa",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368583",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3685CA",
+  "sig": "55fb37f08f29a3021b5d",
+  "en": "Kawakami Gensai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3685E0",
+  "sig": "fc8dcfcdddf2f83412b3",
+  "en": "Higo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3685EF",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368636",
+  "sig": "e6218cf3cb491bbbb51e",
+  "en": "Kijima Matabei",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36864C",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36865B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3686A2",
+  "sig": "964d82057fae2bd70c88",
+  "en": "Kiyokawa Hachiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3686B8",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3686C7",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36870E",
+  "sig": "dadf5e0dea7d8922eac6",
+  "en": "Kusaka Genzui",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368724",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368733",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36877A",
+  "sig": "25e0542540ca60b23930",
+  "en": "Kunishi Shinano",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368790",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36879F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3687E6",
+  "sig": "6ef984058eba5aad8e78",
+  "en": "Kunitomo Tadanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3687FC",
+  "sig": "b6222f3a4412c4a35c37",
+  "en": "Mito",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36880B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368852",
+  "sig": "9761cbe16e78e2c926bf",
+  "en": "Kumakawa Kumajiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368868",
+  "sig": "914ab6324a5e56738bfe",
+  "en": "Onogawa Stable",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368877",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3688BE",
+  "sig": "c2c67107c4522c6106e8",
+  "en": "Kurata Ikunoshin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3688D4",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3688E3",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36892A",
+  "sig": "9fd0c8fd5ca7305e9e55",
+  "en": "Kodama Wakasa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368940",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36894F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368996",
+  "sig": "486a3bb91405ea9507ff",
+  "en": "Komai Masagoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3689AC",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3689BB",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368A02",
+  "sig": "a6486f1d1e26870e11c6",
+  "en": "Komatsu Tatewaki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368A18",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368A27",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368A6E",
+  "sig": "50002a254b7c8715a4a5",
+  "en": "Kondo Isami",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368A84",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368A93",
+  "sig": "aa8c353abb08762c86cb",
+  "en": "Tennen Rishin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368ADA",
+  "sig": "2e11ef058f9744616f6f",
+  "en": "Saigo Takamori",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368AF0",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368AFF",
+  "sig": "490a24d1552bd5391b20",
+  "en": "Jigen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368B46",
+  "sig": "33a1ddb009eaa15393e1",
+  "en": "Saijo Kojiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368B5C",
+  "sig": "29cb4d11ff43a9bc9c1e",
+  "en": "Settsu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368B6B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368BB2",
+  "sig": "a5feac585647d18ed109",
+  "en": "Saito Kenmotsu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368BC8",
+  "sig": "b6222f3a4412c4a35c37",
+  "en": "Mito",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368BD7",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368C1E",
+  "sig": "1e930b6297dfc14fb382",
+  "en": "Saito Shintaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368C34",
+  "sig": "bea7c58322bf8d050d46",
+  "en": "Renpeikan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368C43",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368C8A",
+  "sig": "aee8c9c0abab9561ca25",
+  "en": "Saito Hajime",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368CA0",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368CAF",
+  "sig": "5bf6a5501510997b0451",
+  "en": "Ono Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368CF6",
+  "sig": "1f4f9cc97f818f689893",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368D0C",
+  "sig": "692ea45ac402ab872d45",
+  "en": "Kaientai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368D1B",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368D62",
+  "sig": "79121a4e0ea7bd75311b",
+  "en": "Sakuma Shozan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368D78",
+  "sig": "77f0cc899d4b24168c44",
+  "en": "Matsushiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368D87",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368DCE",
+  "sig": "104ca7f4269f8a7fecfa",
+  "en": "Sasaki Tadasaburo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368DE4",
+  "sig": "ebc7911c392e0f83bcaa",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368DF3",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368E3A",
+  "sig": "d300d89f2707d00a1dcd",
+  "en": "Sawamura Sonojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368E50",
+  "sig": "692ea45ac402ab872d45",
+  "en": "Kaientai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368E5F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368EA6",
+  "sig": "9e2dcb0c3415c2f44e6f",
+  "en": "Shinagawa Yajiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368EBC",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368ECB",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368F12",
+  "sig": "0cf5e62e640c0828a1d9",
+  "en": "Shinohara Tainoshin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368F28",
+  "sig": "a89e615b273106793219",
+  "en": "Tomb Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368F37",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368F7E",
+  "sig": "4aeac50fc96a46bd03e1",
+  "en": "Shibusawa Eiichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368F94",
+  "sig": "0a63b0f1f89edca7dd31",
+  "en": "Shogunate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E368FEA",
+  "sig": "17d4e65fbce1d1bb6e55",
+  "en": "Shimada Kai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369000",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36900F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369056",
+  "sig": "b645dd28b0e0147f0e70",
+  "en": "Shimamura Shizuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36906C",
+  "sig": "d449b8992188720399ba",
+  "en": "Kokura",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36907B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3690C2",
+  "sig": "9549caca9437e3048a38",
+  "en": "Suzuki Shiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3690D8",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3690E7",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36912E",
+  "sig": "3e192310519b8a5e40e6",
+  "en": "Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369144",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369153",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36919A",
+  "sig": "91c3924ea5f549918b62",
+  "en": "Soma Kazue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3691B0",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3691BF",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369206",
+  "sig": "2fd15ea6e7aa7d8c944a",
+  "en": "Takasugi Shinsaku",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36921C",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36922B",
+  "sig": "04753f53c37e96944ad4",
+  "en": "Yagyu Shinkage",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369272",
+  "sig": "ba74938454553bc56e15",
+  "en": "Takeda Kanryusai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369288",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369297",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3692DE",
+  "sig": "b19c1b08ef0d6b2960b7",
+  "en": "Takechi Hanpeita",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3692F4",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36934A",
+  "sig": "6b1fb79284c0028e4da1",
+  "en": "Tanaka Shinbei",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369360",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36936F",
+  "sig": "490a24d1552bd5391b20",
+  "en": "Jigen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3693B6",
+  "sig": "4fa5fe4cd54472642e69",
+  "en": "Tani Sanjuro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3693CC",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3693DB",
+  "sig": "cc7cf897f32b86728c45",
+  "en": "Hozoin Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369422",
+  "sig": "4b51543786ab6ddd98a6",
+  "en": "Chiba Sanako",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369438",
+  "sig": "e9578a4eb3de6df62a2c",
+  "en": "Ko-Chiba Dojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369447",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36948E",
+  "sig": "a49b77f9708f04ac4310",
+  "en": "Chiba Jutaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3694A4",
+  "sig": "e9578a4eb3de6df62a2c",
+  "en": "Ko-Chiba Dojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3694B3",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3694FA",
+  "sig": "05d4dd28f1634fdec980",
+  "en": "Tsukada Kohei",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369510",
+  "sig": "ddc566d9bba392b6caf4",
+  "en": "Genbukan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36951F",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369566",
+  "sig": "647d8f49cd42190ff20d",
+  "en": "Terashima Chuzaburo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36957C",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36958B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3695D2",
+  "sig": "97b9f79aa2317db5da55",
+  "en": "Tokichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3695E8",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36963E",
+  "sig": "493accaec352c59a3e0e",
+  "en": "Todo Heisuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369654",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369663",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3696AA",
+  "sig": "e67f94e34665f4b4cc9a",
+  "en": "Tonouchi Yoshio",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3696C0",
+  "sig": "878a9529bf24a69e386a",
+  "en": "Mibu Roshigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3696CF",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369716",
+  "sig": "92b0b9d40e03cd016fc2",
+  "en": "Nakai Shogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36972C",
+  "sig": "692ea45ac402ab872d45",
+  "en": "Kaientai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36973B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369782",
+  "sig": "434b64cc7e3c9aa8d1da",
+  "en": "Nakaoka Shintaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369798",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3697A7",
+  "sig": "5bf6a5501510997b0451",
+  "en": "Ono Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3697EE",
+  "sig": "3c232cc8dcd6da82bf85",
+  "en": "Nagakura Shinpachi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369804",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369813",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36985A",
+  "sig": "b3da50cfe22844da316b",
+  "en": "Nakamura Hanjiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369870",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36987F",
+  "sig": "490a24d1552bd5391b20",
+  "en": "Jigen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3698C6",
+  "sig": "ac7afaec157c4da32991",
+  "en": "Nasu Shingo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3698DC",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3698EB",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369932",
+  "sig": "e5825b4de4a84b8999f3",
+  "en": "Nasu Morima",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369948",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369957",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36999E",
+  "sig": "f80aff81817d313f7b92",
+  "en": "Niimi Nishiki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3699B4",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3699C3",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369A0A",
+  "sig": "b69558395be565d86944",
+  "en": "Nomura Yasushi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369A20",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369A2F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369A76",
+  "sig": "e1123c555b4d9e787b1a",
+  "en": "Hayashi Shintaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369A8C",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369A9B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369AE2",
+  "sig": "2bf71ac50d5c4457b067",
+  "en": "Hayami Matashiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369AF8",
+  "sig": "ebc7911c392e0f83bcaa",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369B07",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369B4E",
+  "sig": "f304941f2437c8d2f20b",
+  "en": "Harada Sanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369B64",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369B73",
+  "sig": "cc7cf897f32b86728c45",
+  "en": "Hozoin Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369BBA",
+  "sig": "dd897cad63285f1294c4",
+  "en": "Hijikata Toshizo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369BD0",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369BDF",
+  "sig": "aa8c353abb08762c86cb",
+  "en": "Tennen Rishin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369C26",
+  "sig": "b58a9af92a272b854d8d",
+  "en": "Hirayama Goro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369C3C",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369C4B",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369C92",
+  "sig": "5dd690c2cc3bde7efcf2",
+  "en": "Hirooka Nenojiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369CA8",
+  "sig": "b6222f3a4412c4a35c37",
+  "en": "Mito",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369CB7",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369CFE",
+  "sig": "1984018756afe0ee2383",
+  "en": "Fukuda Kyohei",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369D14",
+  "sig": "abb73549c143344dface",
+  "en": "Kiheitai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369D23",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369D6A",
+  "sig": "a2718f0c8b1ed35d2495",
+  "en": "Fukuhara Echigo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369D80",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369D8F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369DD6",
+  "sig": "effbb7635d9ee0ba4921",
+  "en": "Busshoji Yasuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369DEC",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369DFB",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369E42",
+  "sig": "ba37f3aa42dbdd8b25ba",
+  "en": "Furutaka Shuntaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369E58",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369EAE",
+  "sig": "fbcf131d4931650b5cbd",
+  "en": "Hoshino Kikunosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369EC4",
+  "sig": "bea7c58322bf8d050d46",
+  "en": "Renpeikan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369ED3",
+  "sig": "f7de9b65af49e9b36055",
+  "en": "Shindo Munen",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369F1A",
+  "sig": "17171f00cd3744eb5c9b",
+  "en": "Honma Seiichiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369F30",
+  "sig": "770576c004c3c24e704b",
+  "en": "Echigo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369F3F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369F86",
+  "sig": "fc94cf1a4bc235da5b77",
+  "en": "Maebara Hikotaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369F9C",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369FAB",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E369FF2",
+  "sig": "52ad7764a404f27ee9fb",
+  "en": "Maki Izumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A008",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A017",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A05E",
+  "sig": "8823de4155231f2e945b",
+  "en": "Miura Kyutaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A074",
+  "sig": "11d527eb5d485a3ecaed",
+  "en": "Kishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A083",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A0CA",
+  "sig": "abc5f53b86e8a49fae08",
+  "en": "Michijima Gorobe",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A0E0",
+  "sig": "d935daec8caa213dc34e",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A136",
+  "sig": "e460e2e587bf70dd6a75",
+  "en": "Miyabe Teizo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A14C",
+  "sig": "fc8dcfcdddf2f83412b3",
+  "en": "Higo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A15B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A1A2",
+  "sig": "e158fc8928070a845224",
+  "en": "Miyoshi Shinzo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A1B8",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A1C7",
+  "sig": "cc7cf897f32b86728c45",
+  "en": "Hozoin Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A20E",
+  "sig": "63814e8d6a30dabb12e2",
+  "en": "Mutsu Yonosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A224",
+  "sig": "692ea45ac402ab872d45",
+  "en": "Kaientai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A233",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A27A",
+  "sig": "e3e64e5ebb613035421e",
+  "en": "Mori Senjiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A290",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A29F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A2E6",
+  "sig": "e82b02777aa9ce337efe",
+  "en": "Mochizuki Kameyata",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A2FC",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A30B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A352",
+  "sig": "4181dff066f5f05eac9a",
+  "en": "Yasuoka Kasuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A368",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A377",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A3BE",
+  "sig": "292e50015d782f717edd",
+  "en": "Yamagata Kyosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A3D4",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A3E3",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A42A",
+  "sig": "504c966bd9c0133c4597",
+  "en": "Yamazaki Susumu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A440",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A44F",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A496",
+  "sig": "1edf13d4562749a5e24f",
+  "en": "Yamanami Keisuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A4AC",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A4BB",
+  "sig": "13d33d0940a801ed7fa2",
+  "en": "Hokushin Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A502",
+  "sig": "b463bc431e96faf8f8dc",
+  "en": "Yamano Yasohachi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A518",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A527",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A56E",
+  "sig": "c3aa04dfba8ea0953475",
+  "en": "Yoshida Toyo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A584",
+  "sig": "186ef3b9add6ad4c6961",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A593",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A5DA",
+  "sig": "e7847aa4e44c2a4c17c4",
+  "en": "Yoshida Toshimaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A5F0",
+  "sig": "a840efaaf1f368376cc9",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A5FF",
+  "sig": "cc7cf897f32b86728c45",
+  "en": "Hozoin Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A646",
+  "sig": "9dec77dc7e5589148230",
+  "en": "Watanabe Kinzaburo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A65C",
+  "sig": "0a63b0f1f89edca7dd31",
+  "en": "Shogunate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A66B",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A6B2",
+  "sig": "27e7a042531e6453a4e1",
+  "en": "Watanabe Yoshitaro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A6C8",
+  "sig": "ebc7911c392e0f83bcaa",
+  "en": "Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A6D7",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A734",
+  "sig": "abb73549c143344dface",
+  "en": "Kiheitai",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A743",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A7A0",
+  "sig": "0b6bbbcdcfe11df001d5",
+  "en": "Shinsengumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A7AF",
+  "sig": "0862087fb12e3810a008",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A7F6",
+  "sig": "aad38d923ba697a35384",
+  "en": "Tsuyukusa",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36A80C",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "Unknown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3974DC",
+  "sig": "878a9529bf24a69e386a",
+  "en": "Mibu Corps",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3974EC",
+  "sig": "e9578a4eb3de6df62a2c",
+  "en": "Ko-Chiba",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3975E0",
+  "sig": "819a966185b74bd03044",
+  "en": "Nakanishi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3975F0",
+  "sig": "914ab6324a5e56738bfe",
+  "en": "Onogawa",
+  "status": "reviewed"
+ }
+]

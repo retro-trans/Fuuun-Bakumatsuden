@@ -1,0 +1,1867 @@
+{
+ "policy": "Family name first. Use ASCII without macrons. Translate titles by function and use ranks or names for forms of address where the speaker's relationship calls for them.",
+ "references": [
+  "SLPM_658.13 file offset 0x231050, 58-byte name and reading rows indexed by speaker ID",
+  "https://shinsen.client.jp/bakumatu/dif.html",
+  "https://kakaku.com/game/report/0501/bakumatsu/",
+  "https://knowledge.lib.yamaguchi-u.ac.jp/files/868/989.pdf#page=3"
+ ],
+ "names": [
+  {
+   "jp": "山田権左衛門",
+   "en": "Yamada Gonzaemon",
+   "role": "Retainer of the briefing speaker's domain and escort target. Reading provisional.",
+   "source": "T1081.017, development mission briefing"
+  },
+  {
+   "jp": "市川団十郎",
+   "en": "Ichikawa Danjuro",
+   "role": "Kabuki stage name, generation unspecified in message 180",
+   "source": "https://www.metmuseum.org/art/collection/search/37353"
+  },
+  {
+   "jp": "月岡芳年",
+   "en": "Tsukioka Yoshitoshi",
+   "role": "Artist mentioned in message 190",
+   "source": "https://www.metmuseum.org/art/collection/search/815476"
+  },
+  {
+   "jp": "テリー･ スミス",
+   "en": "Terry Smith",
+   "id": 63,
+   "role": "Companion who answers in broken Japanese",
+   "source": "SLPM_658.13 speaker 63 and message 563"
+  },
+  {
+   "jp": "浅利義明",
+   "en": "Asari Yoshiaki",
+   "source": "D1434.008 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "有村冶左衛門",
+   "en": "Arimura Jizaemon",
+   "source": "D1434.032 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "粟屋帯刀",
+   "en": "Awaya Tatewaki",
+   "source": "D1434.040 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "池内蔵太",
+   "en": "Ike Kurata",
+   "source": "D1434.064 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "市橋鎌吉",
+   "en": "Ichihashi Kamakichi",
+   "source": "D1434.080 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "今井信郎",
+   "en": "Imai Nobuo",
+   "source": "D1434.136 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "上田馬之助",
+   "en": "Ueda Umanosuke",
+   "source": "D1434.152 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "大山弥助",
+   "en": "Oyama Yasuke",
+   "source": "D1434.184 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "大利鼎吉",
+   "en": "Ori Teikichi",
+   "source": "D1434.192 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "尾形俊太郎",
+   "en": "Ogata Shuntaro",
+   "source": "D1434.208 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "熊川熊次郎",
+   "en": "Kumakawa Kumajiro",
+   "source": "D1434.304 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "駒井政五郎",
+   "en": "Komai Masagoro",
+   "source": "D1434.328 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "斉藤新太郎",
+   "en": "Saito Shintaro",
+   "source": "D1434.376 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "沢村惣之丞",
+   "en": "Sawamura Sonojo",
+   "source": "D1434.416 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "渋沢栄一",
+   "en": "Shibusawa Eiichi",
+   "source": "D1434.440 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "相馬主計",
+   "en": "Soma Kazue",
+   "source": "D1434.480 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "塚田孔平",
+   "en": "Tsukada Kohei",
+   "source": "D1434.544 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "寺島忠三郎",
+   "en": "Terashima Chuzaburo",
+   "source": "D1434.552 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "藤吉",
+   "en": "Tokichi",
+   "source": "D1434.560 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "那須盛馬",
+   "en": "Nasu Morima",
+   "source": "D1434.624 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "林信太郎",
+   "en": "Hayashi Shintaro",
+   "source": "D1434.648 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "広岡千子治朗",
+   "en": "Hirooka Nenojiro",
+   "source": "D1434.688 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "星野菊之助",
+   "en": "Hoshino Kikunosuke",
+   "source": "D1434.728 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "前原彦太郎",
+   "en": "Maebara Hikotaro",
+   "source": "D1434.744 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "毛利宣次郎",
+   "en": "Mori Senjiro",
+   "source": "D1434.800 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "山野八十八",
+   "en": "Yamano Yasohachi",
+   "source": "D1434.848 and SLPM_658.13 reading"
+  },
+  {
+   "jp": "マシュー・カルブレイス・ペリー",
+   "en": "Matthew Calbraith Perry",
+   "role": "US East India Squadron commander",
+   "source": "D1433.000"
+  },
+  {
+   "jp": "フィルモア",
+   "en": "Fillmore",
+   "role": "US president",
+   "source": "D1433.000"
+  },
+  {
+   "jp": "タウンゼント・ハリス",
+   "en": "Townsend Harris",
+   "role": "US consul general in Shimoda",
+   "source": "D1433.006"
+  },
+  {
+   "jp": "堀田正睦",
+   "en": "Hotta Masayoshi",
+   "role": "Chief Councilor",
+   "source": "D1433.006"
+  },
+  {
+   "jp": "孝明天皇",
+   "en": "Emperor Komei",
+   "source": "D1433.006 and .078"
+  },
+  {
+   "jp": "徳川斉昭",
+   "en": "Tokugawa Nariaki",
+   "role": "Mito lord",
+   "source": "D1433.010"
+  },
+  {
+   "jp": "橋本左内",
+   "en": "Hashimoto Sanai",
+   "role": "Activist executed in the Ansei Purge",
+   "source": "D1433.010"
+  },
+  {
+   "jp": "稲田重蔵",
+   "en": "Inada Juzo",
+   "role": "Mito ronin",
+   "source": "https://kotobank.jp/word/稲田重蔵-1055469"
+  },
+  {
+   "jp": "有村次左衛門",
+   "en": "Arimura Jizaemon",
+   "role": "Satsuma samurai at Sakuradamon",
+   "source": "https://kotobank.jp/word/有村次左衛門-28093"
+  },
+  {
+   "jp": "道島五郎兵衛",
+   "en": "Michijima Gorobe",
+   "role": "Satsuma emissary at Teradaya",
+   "source": "https://kotobank.jp/word/道島五郎兵衛-1112643"
+  },
+  {
+   "jp": "ニール",
+   "en": "Neale",
+   "role": "Acting British minister",
+   "source": "D1433.021"
+  },
+  {
+   "jp": "徳川家茂",
+   "en": "Tokugawa Iemochi",
+   "role": "Shogun",
+   "source": "D1433.027 and .076"
+  },
+  {
+   "jp": "金子与三郎",
+   "en": "Kaneko Yosaburo",
+   "role": "Acquaintance of Kiyokawa Hachiro",
+   "source": "https://search.homma-museum.or.jp/search/a-a000159-2010/"
+  },
+  {
+   "jp": "宮城彦助",
+   "en": "Miyagi Hikosuke",
+   "role": "Takasugi's aide",
+   "source": "D1433.040"
+  },
+  {
+   "id": 86,
+   "jp": "蔵田幾之進",
+   "en": "Kurata Ikunoshin",
+   "role": "Senpotai member",
+   "source": "ELF speaker 86 and D1433.040"
+  },
+  {
+   "jp": "三条実美",
+   "en": "Sanjo Sanetomi",
+   "role": "Court noble",
+   "source": "D1433.042"
+  },
+  {
+   "jp": "中川宮",
+   "en": "Prince Nakagawa",
+   "source": "D1433.042"
+  },
+  {
+   "jp": "お梅",
+   "en": "Oume",
+   "role": "Serizawa's mistress",
+   "source": "D1433.046"
+  },
+  {
+   "jp": "湯浅喜右衛門",
+   "en": "Yuasa Kiuemon",
+   "role": "Alias of Furutaka Shuntaro, owner of the Masuya",
+   "source": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/si005.html"
+  },
+  {
+   "jp": "オールコック",
+   "en": "Alcock",
+   "role": "British minister",
+   "source": "D1433.057"
+  },
+  {
+   "jp": "明里",
+   "en": "Akesato",
+   "role": "Courtesan in Shimabara",
+   "source": "D1433.066"
+  },
+  {
+   "jp": "岩倉具視",
+   "en": "Iwakura Tomomi",
+   "role": "Court noble",
+   "source": "D1433.078 and .099"
+  },
+  {
+   "jp": "毛内監物",
+   "en": "Monai Kenmotsu",
+   "role": "Imperial Tomb Guard member",
+   "source": "https://kasatetu.exblog.jp/21208707/"
+  },
+  {
+   "jp": "服部武雄",
+   "en": "Hattori Takeo",
+   "role": "Imperial Tomb Guard member",
+   "source": "https://eiketsudb.com/card/hattori-takeo/"
+  },
+  {
+   "jp": "加納道之助",
+   "en": "Kano Michinosuke",
+   "role": "Former Imperial Tomb Guard member",
+   "source": "https://www.access21-co.jp/sinsaku/15bakufu-shinnsenngumi.html"
+  },
+  {
+   "jp": "大鳥圭介",
+   "en": "Otori Keisuke",
+   "role": "Denshutai commander",
+   "source": "D1433.111"
+  },
+  {
+   "id": 1,
+   "jp": "宮本宗助",
+   "en": "Miyamoto Sosuke"
+  },
+  {
+   "id": 2,
+   "jp": "秋月小次郎",
+   "en": "Akizuki Kojiro"
+  },
+  {
+   "id": 3,
+   "jp": "坂本龍馬",
+   "en": "Sakamoto Ryoma",
+   "nickname": "Aza",
+   "voice": "Friendly and teasing, troubled by assassination. D1320.038 to .051",
+   "source": "https://ryoma-kinenkan.jp/place/2018/02/post-23.html"
+  },
+  {
+   "id": 4,
+   "jp": "岡田以蔵",
+   "en": "Okada Izo",
+   "voice": "Contemptuous of the new recruit, proud of his sword. D1320.016 to .027 and .105 to .111"
+  },
+  {
+   "id": 5,
+   "jp": "桂小五郎",
+   "en": "Katsura Kogoro",
+   "voice": "Understated, dry humor. His recurring problem usually means a favor. D1322.020 to .032 and .142"
+  },
+  {
+   "id": 6,
+   "jp": "高杉晋作",
+   "en": "Takasugi Shinsaku",
+   "voice": "Brash and direct, reflective in private. D1323.024 to .038 and D1324.193 to .197"
+  },
+  {
+   "id": 7,
+   "jp": "西郷隆盛",
+   "en": "Saigo Takamori",
+   "voice": "Courteous and pointedly brief with Ryoma. D1320.059 to .062"
+  },
+  {
+   "id": 8,
+   "jp": "中村半次郎",
+   "en": "Nakamura Hanjiro"
+  },
+  {
+   "id": 9,
+   "jp": "河上彦斎",
+   "en": "Kawakami Gensai"
+  },
+  {
+   "id": 10,
+   "jp": "近藤勇",
+   "en": "Kondo Isami"
+  },
+  {
+   "id": 11,
+   "jp": "土方歳三",
+   "en": "Hijikata Toshizo",
+   "nickname": "Baragaki",
+   "source": "D1438.066, .072. In Tama dialect, a ruffian. Later feared as the Demon Vice Commander."
+  },
+  {
+   "id": 12,
+   "jp": "沖田総司",
+   "en": "Okita Soji"
+  },
+  {
+   "id": 13,
+   "jp": "芹沢鴨",
+   "en": "Serizawa Kamo"
+  },
+  {
+   "id": 14,
+   "jp": "木村継次",
+   "en": "Kimura Tsuguji",
+   "source": "D1438.086–087. Changes to Serizawa Kamo at D1438.088, as in D1317.015–017."
+  },
+  {
+   "id": 15,
+   "jp": "佐々木只三郎",
+   "en": "Sasaki Tadasaburo"
+  },
+  {
+   "id": 57,
+   "jp": "勝海舟",
+   "en": "Katsu Kaishu",
+   "role": "Instructor in the mission tutorial",
+   "voice": "Plainspoken and wry, with blunt warnings",
+   "source": "D1334.000 through D1334.018 and https://www.ndl.go.jp/portrait/e/datas/51/index.html"
+  },
+  {
+   "id": 65,
+   "jp": "斎藤監物",
+   "en": "Saito Kenmotsu",
+   "role": "Mito participant in the Sakuradamon attack",
+   "voice": "Clipped orders, protective of the young recruit in D1319",
+   "source": "https://shizu.e-naka.jp/saito-kenmotsu.html"
+  },
+  {
+   "id": 250,
+   "jp": "武市半平太",
+   "en": "Takechi Hanpeita",
+   "nickname": "Agi",
+   "role": "Head of the Tosa Loyalist Party",
+   "voice": "Formal and exacting, especially when reprimanding the recruit in D1320.095 to .101",
+   "source": "https://ryoma-kinenkan.jp/place/2018/02/post-23.html"
+  },
+  {
+   "id": 16,
+   "jp": "伊藤俊輔",
+   "en": "Ito Shunsuke",
+   "voice": "Enthusiastic admirer of Takasugi. D1321.082 and D1323.115",
+   "source": "ELF speaker 16"
+  },
+  {
+   "id": 17,
+   "jp": "大久保利通",
+   "en": "Okubo Toshimichi",
+   "source": "ELF speaker 17"
+  },
+  {
+   "id": 19,
+   "jp": "中岡慎太郎",
+   "en": "Nakaoka Shintaro",
+   "source": "ELF speaker 19"
+  },
+  {
+   "id": 20,
+   "jp": "久坂玄瑞",
+   "en": "Kusaka Genzui",
+   "source": "ELF speaker 20"
+  },
+  {
+   "id": 21,
+   "jp": "来島又兵衛",
+   "en": "Kijima Matabei",
+   "role": "Yugekitai captain",
+   "source": "ELF speaker 21, D1309.028"
+  },
+  {
+   "id": 22,
+   "jp": "山県狂介",
+   "en": "Yamagata Kyosuke",
+   "voice": "Cautious Kiheitai commander, D1323.039 to .053",
+   "source": "ELF speaker 22"
+  },
+  {
+   "id": 23,
+   "jp": "入江九一",
+   "en": "Irie Kuichi",
+   "source": "ELF speaker 23"
+  },
+  {
+   "id": 24,
+   "jp": "吉田稔麿",
+   "en": "Yoshida Toshimaro",
+   "source": "ELF speaker 24"
+  },
+  {
+   "id": 25,
+   "jp": "井上聞多",
+   "en": "Inoue Monta",
+   "source": "ELF speaker 25"
+  },
+  {
+   "id": 26,
+   "jp": "陸奥陽之助",
+   "en": "Mutsu Yonosuke",
+   "source": "ELF speaker 26"
+  },
+  {
+   "id": 27,
+   "jp": "宮部鼎蔵",
+   "en": "Miyabe Teizo",
+   "source": "ELF speaker 27"
+  },
+  {
+   "id": 28,
+   "jp": "赤根武人",
+   "en": "Akane Taketo",
+   "source": "ELF speaker 28"
+  },
+  {
+   "id": 32,
+   "jp": "中井庄五郎",
+   "en": "Nakai Shogoro",
+   "source": "ELF speaker 32"
+  },
+  {
+   "id": 34,
+   "jp": "野村靖",
+   "en": "Nomura Yasushi",
+   "role": "Irie's younger brother",
+   "source": "ELF speaker 34, D1323.098"
+  },
+  {
+   "id": 35,
+   "jp": "福田侠平",
+   "en": "Fukuda Kyohei",
+   "source": "ELF speaker 35"
+  },
+  {
+   "id": 39,
+   "jp": "三吉慎蔵",
+   "en": "Miyoshi Shinzo",
+   "source": "ELF speaker 39, D1315.058"
+  },
+  {
+   "id": 41,
+   "jp": "伊東甲子太郎",
+   "en": "Ito Kashitaro",
+   "source": "ELF speaker 41"
+  },
+  {
+   "id": 42,
+   "jp": "井上源三郎",
+   "en": "Inoue Genzaburo",
+   "source": "ELF speaker 42"
+  },
+  {
+   "id": 43,
+   "jp": "斎藤一",
+   "en": "Saito Hajime",
+   "source": "ELF speaker 43"
+  },
+  {
+   "id": 44,
+   "jp": "藤堂平助",
+   "en": "Todo Heisuke",
+   "source": "ELF speaker 44"
+  },
+  {
+   "id": 45,
+   "jp": "永倉新八",
+   "en": "Nagakura Shinpachi",
+   "source": "ELF speaker 45, D1333.305"
+  },
+  {
+   "id": 46,
+   "jp": "原田左之助",
+   "en": "Harada Sanosuke",
+   "role": "Shinsengumi spearman",
+   "source": "ELF speaker 46, D1333.321"
+  },
+  {
+   "id": 47,
+   "jp": "山南敬助",
+   "en": "Yamanami Keisuke",
+   "voice": "Gentle and determined, D1329.161 to .174",
+   "source": "ELF speaker 47, D1333.272"
+  },
+  {
+   "id": 48,
+   "jp": "武田観柳斎",
+   "en": "Takeda Kanryusai",
+   "role": "Sixth Unit captain",
+   "source": "ELF speaker 48, D1328.021"
+  },
+  {
+   "id": 49,
+   "jp": "谷三十郎",
+   "en": "Tani Sanjuro",
+   "source": "ELF speaker 49, D1329.091"
+  },
+  {
+   "id": 50,
+   "jp": "新見錦",
+   "en": "Niimi Nishiki",
+   "source": "ELF speaker 50"
+  },
+  {
+   "id": 51,
+   "jp": "平山五郎",
+   "en": "Hirayama Goro",
+   "source": "ELF speaker 51"
+  },
+  {
+   "id": 52,
+   "jp": "山崎烝",
+   "en": "Yamazaki Susumu",
+   "source": "ELF speaker 52, D1327.107"
+  },
+  {
+   "id": 53,
+   "jp": "市村鉄之助",
+   "en": "Ichimura Tetsunosuke",
+   "role": "Hijikata's page",
+   "voice": "Earnest, uses sir",
+   "source": "ELF speaker 53, D1332.062"
+  },
+  {
+   "id": 55,
+   "jp": "島田魁",
+   "en": "Shimada Kai",
+   "source": "ELF speaker 55, D1333.370"
+  },
+  {
+   "id": 58,
+   "jp": "清河八郎",
+   "en": "Kiyokawa Hachiro",
+   "source": "ELF speaker 58"
+  },
+  {
+   "id": 59,
+   "jp": "千葉佐那子",
+   "en": "Chiba Sanako",
+   "voice": "Polite even when issuing a challenge",
+   "source": "ELF speaker 59, D1315.005"
+  },
+  {
+   "id": 62,
+   "jp": "千葉重太郎",
+   "en": "Chiba Jutaro",
+   "role": "Sanako's older brother",
+   "source": "ELF speaker 62, D1315.013"
+  },
+  {
+   "id": 64,
+   "jp": "国司信濃",
+   "en": "Kunishi Shinano",
+   "source": "ELF speaker 64, D1309.023"
+  },
+  {
+   "id": 69,
+   "jp": "桂早之助",
+   "en": "Katsura Hayanosuke",
+   "source": "ELF speaker 69, D1316.049"
+  },
+  {
+   "id": 70,
+   "jp": "速見又四郎",
+   "en": "Hayami Matashiro",
+   "voice": "Mocking even at a death scene",
+   "source": "ELF speaker 70, D1316.019"
+  },
+  {
+   "id": 71,
+   "jp": "渡辺吉太郎",
+   "en": "Watanabe Yoshitaro",
+   "source": "ELF speaker 71"
+  },
+  {
+   "id": 74,
+   "jp": "真木和泉",
+   "en": "Maki Izumi",
+   "source": "ELF speaker 74, D1310.041"
+  },
+  {
+   "id": 81,
+   "jp": "石塚岩雄",
+   "en": "Ishizuka Iwao",
+   "source": "ELF speaker 81, D1313.003"
+  },
+  {
+   "id": 85,
+   "jp": "国友忠之介",
+   "en": "Kunitomo Tadanosuke",
+   "source": "ELF speaker 85, D1317.012"
+  },
+  {
+   "id": 90,
+   "jp": "佐久間象山",
+   "en": "Sakuma Shozan",
+   "source": "ELF speaker 90, D1309.006"
+  },
+  {
+   "id": 91,
+   "jp": "島村志津摩",
+   "en": "Shimamura Shizuma",
+   "source": "ELF speaker 91, D1318.089"
+  },
+  {
+   "id": 60,
+   "jp": "仏生寺弥助",
+   "en": "Busshoji Yasuke",
+   "source": "ELF speaker 60"
+  },
+  {
+   "id": 66,
+   "jp": "篠原泰之進",
+   "en": "Shinohara Tainoshin",
+   "source": "ELF speaker 66, D1329.108"
+  },
+  {
+   "id": 67,
+   "jp": "阿部十郎",
+   "en": "Abe Juro",
+   "source": "ELF speaker 67, D1331.146"
+  },
+  {
+   "id": 82,
+   "jp": "井上佐一郎",
+   "en": "Inoue Saichiro",
+   "source": "ELF speaker 82"
+  },
+  {
+   "id": 88,
+   "jp": "小松帯刀",
+   "en": "Komatsu Tatewaki",
+   "source": "ELF speaker 88"
+  },
+  {
+   "id": 93,
+   "jp": "殿内義雄",
+   "en": "Tonouchi Yoshio",
+   "source": "ELF speaker 93, D1327.017"
+  },
+  {
+   "id": 96,
+   "jp": "桝屋喜右衛門",
+   "en": "Masuya Kiuemon",
+   "role": "Alias of Furutaka Shuntaro",
+   "source": "ELF speaker 96, D1328.029 to .030"
+  },
+  {
+   "jp": "古高俊太郎",
+   "en": "Furutaka Shuntaro",
+   "source": "D1328.030"
+  },
+  {
+   "id": 97,
+   "jp": "本間精一郎",
+   "en": "Honma Seiichiro",
+   "source": "ELF speaker 97"
+  },
+  {
+   "id": 98,
+   "jp": "三浦休太郎",
+   "en": "Miura Kyutaro",
+   "source": "ELF speaker 98"
+  },
+  {
+   "id": 251,
+   "jp": "幾松",
+   "en": "Ikumatsu",
+   "voice": "Gently teases Katsura. D1322.149",
+   "source": "D1322.147"
+  },
+  {
+   "id": 252,
+   "jp": "お龍",
+   "en": "Oryo",
+   "role": "Ryoma's wife",
+   "source": "D1324.199"
+  },
+  {
+   "jp": "椋梨藤太",
+   "en": "Mukunashi Tota",
+   "source": "https://kotobank.jp/word/椋梨藤太-1114318"
+  },
+  {
+   "jp": "三遊亭円朝",
+   "en": "Sanyutei Encho",
+   "source": "https://jfdb.jp/en/title/1873"
+  },
+  {
+   "id": 18,
+   "jp": "田中新兵衛",
+   "en": "Tanaka Shinbei",
+   "voice": "Boisterous, encourages the recruit. D1320.019 to .027",
+   "source": "ELF speaker 18"
+  },
+  {
+   "id": 33,
+   "jp": "那須信吾",
+   "en": "Nasu Shingo",
+   "source": "ELF speaker 33"
+  },
+  {
+   "id": 38,
+   "jp": "安岡嘉助",
+   "en": "Yasuoka Kasuke",
+   "source": "ELF speaker 38"
+  },
+  {
+   "id": 79,
+   "jp": "有馬新七",
+   "en": "Arima Shinshichi",
+   "source": "ELF speaker 79"
+  },
+  {
+   "id": 100,
+   "jp": "吉田東洋",
+   "en": "Yoshida Toyo",
+   "role": "Senior councilor in Tosa",
+   "source": "ELF speaker 100 and D1320.029"
+  },
+  {
+   "id": 253,
+   "jp": "露草",
+   "en": "Tsuyukusa",
+   "voice": "Welcoming, deferential. D1320.113 to .119",
+   "source": "D1320.114"
+  },
+  {
+   "id": 31,
+   "jp": "品川弥二郎",
+   "en": "Shinagawa Yajiro",
+   "source": "ELF speaker 31"
+  },
+  {
+   "id": 37,
+   "jp": "望月亀弥太",
+   "en": "Mochizuki Kameyata",
+   "source": "ELF speaker 37"
+  },
+  {
+   "id": 54,
+   "jp": "大石鍬次郎",
+   "en": "Oishi Kuwajiro",
+   "source": "ELF speaker 54"
+  },
+  {
+   "id": 83,
+   "jp": "大沢源次郎",
+   "en": "Osawa Genjiro",
+   "source": "ELF speaker 83"
+  },
+  {
+   "id": 87,
+   "jp": "児玉若狭",
+   "en": "Kodama Wakasa",
+   "source": "ELF speaker 87"
+  },
+  {
+   "id": 89,
+   "jp": "西条幸次郎",
+   "en": "Saijo Kojiro",
+   "source": "ELF speaker 89"
+  },
+  {
+   "id": 92,
+   "jp": "鈴木四郎",
+   "en": "Suzuki Shiro",
+   "source": "ELF speaker 92"
+  },
+  {
+   "id": 101,
+   "jp": "渡辺金三郎",
+   "en": "Watanabe Kinzaburo",
+   "source": "ELF speaker 101 and D1436.466"
+  },
+  {
+   "id": 136,
+   "jp": "東屋秋定",
+   "en": "Higashiya Akisada",
+   "source": "ELF speaker 136"
+  },
+  {
+   "id": 95,
+   "jp": "福原越後",
+   "en": "Fukuhara Echigo",
+   "role": "Commander advancing from Fushimi",
+   "source": "ELF speaker 95 and D1438.051"
+  },
+  {
+   "jp": "千葉周作",
+   "en": "Chiba Shusaku",
+   "role": "Hokushin Itto master",
+   "source": "D1438.000"
+  },
+  {
+   "jp": "後藤象二郎",
+   "en": "Goto Shojiro",
+   "role": "Tosa councilor",
+   "source": "D1438.008–009"
+  },
+  {
+   "jp": "吉田松陰",
+   "en": "Yoshida Shoin",
+   "role": "Teacher at the Shoka Sonjuku",
+   "source": "D1438.016, .022"
+  },
+  {
+   "jp": "西丸帯刀",
+   "en": "Saimaru Tatewaki",
+   "role": "Mito signatory to the Heishin Maru pact",
+   "source": "https://id.ndl.go.jp/auth/ndlna/00624595"
+  },
+  {
+   "jp": "山内容堂",
+   "en": "Yamauchi Yodo",
+   "role": "Lord of Tosa",
+   "source": "D1438.017"
+  },
+  {
+   "jp": "島津斉彬",
+   "en": "Shimazu Nariakira",
+   "role": "Lord of Satsuma",
+   "source": "D1438.032"
+  },
+  {
+   "jp": "島津久光",
+   "en": "Shimazu Hisamitsu",
+   "role": "Father of the succeeding lord of Satsuma",
+   "source": "D1438.032, .040–041"
+  },
+  {
+   "jp": "徳川慶勝",
+   "en": "Tokugawa Yoshikatsu",
+   "role": "Commander of the first Choshu campaign",
+   "source": "D1438.034"
+  },
+  {
+   "jp": "徳川慶喜",
+   "en": "Tokugawa Yoshinobu",
+   "role": "Fifteenth shogun",
+   "source": "D1438.038, .084, .100"
+  },
+  {
+   "jp": "松平容保",
+   "en": "Matsudaira Katamori",
+   "role": "Lord of Aizu and Kyoto's Military Commissioner",
+   "source": "D1438.058"
+  },
+  {
+   "jp": "益田右衛門介",
+   "en": "Masuda Uemonnosuke",
+   "role": "Choshu commander",
+   "source": "https://library.pref.yamaguchi.lg.jp/sites/default/files/passfinder/masuda_uemonnosuke2.pdf"
+  },
+  {
+   "jp": "近藤周助",
+   "en": "Kondo Shusuke",
+   "role": "Third master of Tennen Rishin",
+   "source": "D1438.056"
+  },
+  {
+   "jp": "榎本武揚",
+   "en": "Enomoto Takeaki",
+   "role": "Former shogunate commander",
+   "source": "D1438.076"
+  },
+  {
+   "jp": "小笠原長行",
+   "en": "Ogasawara Nagamichi",
+   "role": "Senior councilor",
+   "source": "https://saga-museum.jp/sagajou/about/glossary-person.html"
+  },
+  {
+   "jp": "小森貞助",
+   "en": "Komori Sadasuke",
+   "role": "Gensai's father",
+   "source": "https://en.wikipedia.org/wiki/Kawakami_Gensai"
+  },
+  {
+   "jp": "藤田東湖",
+   "en": "Fujita Toko",
+   "source": "D1320.050"
+  },
+  {
+   "jp": "久光公",
+   "en": "Lord Hisamitsu",
+   "source": "D1320.054"
+  },
+  {
+   "jp": "井伊直弼",
+   "en": "Ii Naosuke",
+   "role": "Great Elder targeted at Sakuradamon",
+   "source": "https://www.lib.pref.ibaraki.jp/guide/shiryou/digital_lib/valuable_m/001051355335/Bibliography.html"
+  },
+  {
+   "id": 75,
+   "jp": "奥野賢一郎",
+   "en": "Okuno Kenichiro",
+   "source": "SLPM_658.13 name and reading 75"
+  },
+  {
+   "id": 102,
+   "jp": "守屋松左衛門",
+   "en": "Moriya Matsuzaemon",
+   "source": "SLPM_658.13 name and reading 102"
+  },
+  {
+   "id": 103,
+   "jp": "能勢金六",
+   "en": "Nose Kaneroku",
+   "source": "SLPM_658.13 name and reading 103"
+  },
+  {
+   "id": 106,
+   "jp": "石橋九鉄",
+   "en": "Ishibashi Kutetsu",
+   "source": "SLPM_658.13 name and reading 106"
+  },
+  {
+   "id": 107,
+   "jp": "堀剣十郎",
+   "en": "Hori Kenjuro",
+   "source": "SLPM_658.13 name and reading 107"
+  },
+  {
+   "id": 108,
+   "jp": "大原矢左次",
+   "en": "Ohara Yasaji",
+   "source": "SLPM_658.13 name and reading 108"
+  },
+  {
+   "id": 114,
+   "jp": "田中広次",
+   "en": "Tanaka Hirotsugu",
+   "source": "SLPM_658.13 name and reading 114"
+  },
+  {
+   "id": 115,
+   "jp": "二村有吉",
+   "en": "Nimura Yukichi",
+   "source": "SLPM_658.13 name and reading 115"
+  },
+  {
+   "id": 116,
+   "jp": "時田矢五次",
+   "en": "Tokita Yagoji",
+   "source": "SLPM_658.13 name and reading 116"
+  },
+  {
+   "id": 118,
+   "jp": "赤穂皆十郎",
+   "en": "Akaho Minajuro",
+   "source": "SLPM_658.13 name and reading 118"
+  },
+  {
+   "id": 119,
+   "jp": "松国良心",
+   "en": "Matsukuni Ryoshin",
+   "source": "SLPM_658.13 name and reading 119"
+  },
+  {
+   "id": 120,
+   "jp": "藤浦鉄之進",
+   "en": "Fujiura Tetsugoro",
+   "source": "SLPM_658.13 name and reading 120"
+  },
+  {
+   "id": 121,
+   "jp": "下坂進東斎",
+   "en": "Shimosaka Shintosai",
+   "source": "SLPM_658.13 name and reading 121"
+  },
+  {
+   "id": 122,
+   "jp": "加持良庵",
+   "en": "Kaji Ryoan",
+   "source": "SLPM_658.13 name and reading 122"
+  },
+  {
+   "id": 123,
+   "jp": "鳥居石斎",
+   "en": "Torii Sekisai",
+   "source": "SLPM_658.13 name and reading 123"
+  },
+  {
+   "id": 124,
+   "jp": "淵間角治",
+   "en": "Fuchima Kakuji",
+   "source": "SLPM_658.13 name and reading 124"
+  },
+  {
+   "id": 125,
+   "jp": "小久保和寅",
+   "en": "Kokubo Kazutora",
+   "source": "SLPM_658.13 name and reading 125"
+  },
+  {
+   "id": 126,
+   "jp": "堀川九郎",
+   "en": "Horikawa Kuro",
+   "source": "SLPM_658.13 name and reading 126"
+  },
+  {
+   "id": 127,
+   "jp": "穂古勘三郎",
+   "en": "Hoko Kanzaburo",
+   "source": "SLPM_658.13 name and reading 127"
+  },
+  {
+   "id": 128,
+   "jp": "鈴木幕助",
+   "en": "Suzuki Makusuke",
+   "source": "SLPM_658.13 name and reading 128"
+  },
+  {
+   "id": 129,
+   "jp": "遊津直吉",
+   "en": "Yutsu Naokichi",
+   "source": "SLPM_658.13 name and reading 129"
+  },
+  {
+   "id": 130,
+   "jp": "浜垣博之助",
+   "en": "Hamagaki Hironosuke",
+   "source": "SLPM_658.13 name and reading 130"
+  },
+  {
+   "id": 131,
+   "jp": "荒平筑児",
+   "en": "Arahira Tsukuji",
+   "source": "SLPM_658.13 name and reading 131"
+  },
+  {
+   "id": 132,
+   "jp": "山下安城",
+   "en": "Yamashita Anjo",
+   "source": "SLPM_658.13 name and reading 132"
+  },
+  {
+   "id": 133,
+   "jp": "今野又三郎",
+   "en": "Konno Matasaburo",
+   "source": "SLPM_658.13 name and reading 133"
+  },
+  {
+   "id": 134,
+   "jp": "剣持雪之丞",
+   "en": "Kenmotsu Yukinojo",
+   "source": "SLPM_658.13 name and reading 134"
+  },
+  {
+   "id": 135,
+   "jp": "川野道行",
+   "en": "Kawano Michiyuki",
+   "source": "SLPM_658.13 name and reading 135"
+  },
+  {
+   "id": 137,
+   "jp": "高橋与小次",
+   "en": "Takahashi Yokoji",
+   "source": "SLPM_658.13 name and reading 137"
+  },
+  {
+   "id": 138,
+   "jp": "田名部広一",
+   "en": "Tanabe Hiroichi",
+   "source": "SLPM_658.13 name and reading 138"
+  },
+  {
+   "id": 139,
+   "jp": "南木孫一",
+   "en": "Minamigi Magoichi",
+   "source": "SLPM_658.13 name and reading 139"
+  },
+  {
+   "id": 140,
+   "jp": "富近金造",
+   "en": "Tomichika Kinzo",
+   "source": "SLPM_658.13 name and reading 140"
+  },
+  {
+   "id": 141,
+   "jp": "駒森孫郎",
+   "en": "Komamori Magoro",
+   "source": "SLPM_658.13 name and reading 141"
+  },
+  {
+   "id": 142,
+   "jp": "山袖寛吉",
+   "en": "Yamasode Kankichi",
+   "source": "SLPM_658.13 name and reading 142"
+  },
+  {
+   "id": 143,
+   "jp": "波定卯蔵",
+   "en": "Namisada Uzo",
+   "source": "SLPM_658.13 name and reading 143"
+  },
+  {
+   "id": 144,
+   "jp": "高木政太郎",
+   "en": "Takagi Masataro",
+   "source": "SLPM_658.13 name and reading 144"
+  },
+  {
+   "id": 145,
+   "jp": "小橋井真武",
+   "en": "Kobashii Matake",
+   "source": "SLPM_658.13 name and reading 145"
+  },
+  {
+   "id": 146,
+   "jp": "矢那月左吉",
+   "en": "Yanazuki Sakichi",
+   "source": "SLPM_658.13 name and reading 146"
+  },
+  {
+   "id": 147,
+   "jp": "友結弥七",
+   "en": "Tomoyui Yashichi",
+   "source": "SLPM_658.13 name and reading 147"
+  },
+  {
+   "id": 148,
+   "jp": "小山鉄心",
+   "en": "Koyama Tesshin",
+   "source": "SLPM_658.13 name and reading 148"
+  },
+  {
+   "id": 149,
+   "jp": "新村太之助",
+   "en": "Shinmura Tanosuke",
+   "source": "SLPM_658.13 name and reading 149"
+  },
+  {
+   "id": 150,
+   "jp": "芦沢雲六",
+   "en": "Ashizawa Unroku",
+   "source": "SLPM_658.13 name and reading 150"
+  },
+  {
+   "id": 151,
+   "jp": "前田源山",
+   "en": "Maeda Genzan",
+   "source": "SLPM_658.13 name and reading 151"
+  },
+  {
+   "id": 152,
+   "jp": "宮崎秀弥太",
+   "en": "Miyazaki Hideyata",
+   "source": "SLPM_658.13 name and reading 152"
+  },
+  {
+   "id": 153,
+   "jp": "山宮柴三郎",
+   "en": "Yamamiya Shibasaburo",
+   "source": "SLPM_658.13 name and reading 153"
+  },
+  {
+   "id": 154,
+   "jp": "曽我池佐之吉",
+   "en": "Sogaike Sanokichi",
+   "source": "SLPM_658.13 name and reading 154"
+  },
+  {
+   "id": 155,
+   "jp": "中塚為次郎",
+   "en": "Nakatsuka Tamejiro",
+   "source": "SLPM_658.13 name and reading 155"
+  },
+  {
+   "id": 156,
+   "jp": "久米部六郎",
+   "en": "Kumebe Rokuro",
+   "source": "SLPM_658.13 name and reading 156"
+  },
+  {
+   "id": 157,
+   "jp": "葛飾亀之進",
+   "en": "Katsushika Kamenoshin",
+   "source": "SLPM_658.13 name and reading 157"
+  },
+  {
+   "id": 158,
+   "jp": "白井敦次",
+   "en": "Shirai Atsuji",
+   "source": "SLPM_658.13 name and reading 158"
+  },
+  {
+   "id": 159,
+   "jp": "大島悠一郎",
+   "en": "Oshima Yuichiro",
+   "source": "SLPM_658.13 name and reading 159"
+  },
+  {
+   "id": 160,
+   "jp": "河合拓蔵",
+   "en": "Kawai Takuzo",
+   "source": "SLPM_658.13 name and reading 160"
+  },
+  {
+   "id": 161,
+   "jp": "津田織助",
+   "en": "Tsuda Orisuke",
+   "source": "SLPM_658.13 name and reading 161"
+  },
+  {
+   "id": 162,
+   "jp": "越北董心",
+   "en": "Koshikita Toshin",
+   "source": "SLPM_658.13 name and reading 162"
+  },
+  {
+   "id": 163,
+   "jp": "林崎真吉",
+   "en": "Hayashizaki Makichi",
+   "source": "SLPM_658.13 name and reading 163"
+  },
+  {
+   "id": 164,
+   "jp": "山中忠次郎",
+   "en": "Yamanaka Chujiro",
+   "source": "SLPM_658.13 name and reading 164"
+  },
+  {
+   "id": 165,
+   "jp": "水戸海北",
+   "en": "Mito Umikita",
+   "source": "SLPM_658.13 name and reading 165"
+  },
+  {
+   "id": 166,
+   "jp": "永岡良奈",
+   "en": "Nagaoka Yoshina",
+   "source": "SLPM_658.13 name and reading 166"
+  },
+  {
+   "id": 167,
+   "jp": "波多野茶之助",
+   "en": "Hadano Chanosuke",
+   "source": "SLPM_658.13 name and reading 167"
+  },
+  {
+   "id": 168,
+   "jp": "藤谷亀蔵",
+   "en": "Fujitani Kamezo",
+   "source": "SLPM_658.13 name and reading 168"
+  },
+  {
+   "id": 169,
+   "jp": "関口一馬",
+   "en": "Sekiguchi Kazuma",
+   "source": "SLPM_658.13 name and reading 169"
+  },
+  {
+   "id": 170,
+   "jp": "井村文十郎",
+   "en": "Imura Bunjuro",
+   "source": "SLPM_658.13 name and reading 170"
+  },
+  {
+   "id": 171,
+   "jp": "錦織梅寅",
+   "en": "Nishikiori Umetora",
+   "source": "SLPM_658.13 name and reading 171"
+  },
+  {
+   "id": 172,
+   "jp": "山内理一郎",
+   "en": "Yamauchi Riichiro",
+   "source": "SLPM_658.13 name and reading 172"
+  },
+  {
+   "id": 173,
+   "jp": "松野彦麿",
+   "en": "Matsuno Hikomaro",
+   "source": "SLPM_658.13 name and reading 173"
+  },
+  {
+   "id": 174,
+   "jp": "佐藤進之助",
+   "en": "Sato Shinnosuke",
+   "source": "SLPM_658.13 name and reading 174"
+  },
+  {
+   "id": 175,
+   "jp": "こんどうくん",
+   "en": "Kondo-kun",
+   "source": "SLPM_658.13 name and reading 175"
+  },
+  {
+   "id": 176,
+   "jp": "さいごうどん",
+   "en": "Saigo-don",
+   "source": "SLPM_658.13 name and reading 176"
+  }
+ ],
+ "terms": {
+  "東海道": "Tokaido",
+  "祇園祭り": "Gion Festival",
+  "魁先生": "First into the Fray",
+  "長沼流兵法": "the Naganuma school's tactics",
+  "団子屋": "dumpling shop",
+  "同行願う": "Invite",
+  "同行可能": "Available",
+  "名声値不足": "Low Fame",
+  "残名声値": "Fame left",
+  "選択可能": "Open",
+  "風雲幕末伝": "Fuuun Bakumatsuden",
+  "幕末伝": "Story",
+  "偉人録": "Legends",
+  "倒幕編": "Restoration",
+  "佐幕編": "Shogunate",
+  "新撰組": "Shinsengumi",
+  "京都": "Kyoto",
+  "桜田門外の変": "The Sakuradamon Incident",
+  "水戸藩": "Mito domain",
+  "江戸": "Edo",
+  "土佐藩": "Tosa domain",
+  "土佐勤王党": "Tosa Loyalist Party",
+  "薩摩": "Satsuma",
+  "長州": "Choshu",
+  "寺田屋": "Teradaya",
+  "近江屋": "Omiya",
+  "池田屋": "Ikedaya",
+  "天満屋": "Tenmaya",
+  "教法寺": "Kyohoji Temple",
+  "撰鋒隊": "Senpotai",
+  "奇兵隊": "Kiheitai",
+  "亀山社中": "Kameyama Shachu",
+  "海援隊": "Kaientai",
+  "浪士組": "Roshigumi",
+  "壬生浪士組": "Mibu Roshigumi",
+  "御陵衛士": "Imperial Tomb Guard",
+  "母成峠": "Bonari Pass",
+  "呑水峠": "Nomizu Pass",
+  "安政の大獄": "Ansei Purge",
+  "日米和親条約": "Treaty of Kanagawa",
+  "日米修好通商条約": "Harris Treaty",
+  "雁切川原": "Gankiri riverbank",
+  "高台寺党": "Kodaiji Party",
+  "船中八策": "Eight Proposals",
+  "甲陽鎮撫隊": "Koyo Chinbutai",
+  "伝習隊": "Denshutai",
+  "一本木関門": "Ippongi checkpoint",
+  "総長": "Chief Officer",
+  "二股口": "Futamataguchi",
+  "天王山": "Mount Tenno",
+  "蛤御門": "Hamaguri Gate",
+  "禁門の変": "Forbidden Gates Incident",
+  "赤村": "Aka Village",
+  "桝屋": "Masuya",
+  "播磨屋": "Harimaya",
+  "吉田屋": "Yoshidaya",
+  "大和屋": "Yamatoya",
+  "塾頭": "head pupil",
+  "任務概要": "Briefing",
+  "任務遂行": "Deploy",
+  "人物選択": "Character",
+  "戦闘準備": "Prepare",
+  "単独挑戦": "Solo Trial",
+  "協力挑戦": "Co-op Trial",
+  "同行者確認": "Team",
+  "標的情報": "Target",
+  "四国屋": "Shikokuya",
+  "和泉守兼定": "Izumi no Kami Kanesada",
+  "藤原清光": "Fujiwara Kiyomitsu",
+  "赤心沖光": "Sekishin Okimitsu",
+  "池田鬼神丸国重": "Ikeda Kijinmaru Kunishige",
+  "手柄山氏繁": "Tegarayama Ujishige",
+  "江府住興友": "Kofu-ju Okitomo",
+  "上総介兼重": "Kazusa no Suke Kaneshige",
+  "奥州白河住兼常": "Oshu Shirakawa-ju Kanetsune",
+  "虎徹": "Kotetsu",
+  "菊一文字": "Kiku-ichimonji",
+  "肥前忠吉": "Hizen Tadayoshi",
+  "奥和泉守忠重": "Oku Izumi no Kami Tadashige",
+  "万国公法": "Elements of International Law",
+  "孟子": "Mencius",
+  "シャスポー銃": "Chassepot",
+  "らくがん": "rakugan",
+  "見廻組": "Mimawarigumi",
+  "試衛館": "Shieikan",
+  "小千葉道場": "Ko-Chiba dojo",
+  "遊撃隊": "Yugekitai",
+  "御楯隊": "Ontatetai",
+  "田の浦": "Tanoura",
+  "大久保海岸": "Okubo coast",
+  "壬生狼": "Wolves of Mibu",
+  "逃げの小五郎": "Kogoro the Runaway",
+  "才谷": "Saitani",
+  "天然理心流": "Tennen Rishin",
+  "北辰一刀流": "Hokushin Itto",
+  "神道無念流": "Shindo Munen",
+  "柳生新陰流": "Yagyu Shinkage",
+  "示現流": "Jigen",
+  "松下村塾": "Shoka Sonjuku",
+  "正岸寺": "Shoganji Temple",
+  "功山寺": "Kozanji Temple",
+  "石田散薬": "Ishida Powder",
+  "御所": "imperial palace",
+  "油小路の変": "The Aburanokoji Incident",
+  "八月十八日の政変": "coup of August 18",
+  "小御所会議": "Kogosho Council",
+  "京都守護職": "Kyoto's Military Commissioner",
+  "俗論党": "conservatives",
+  "正義派": "reformers",
+  "大木津": "Okotsu",
+  "三田尻": "Mitajiri",
+  "癸亥丸": "Kigai Maru",
+  "丙辰丸": "Heishin Maru",
+  "庚申丸": "Koshin Maru",
+  "いろは丸": "Iroha Maru",
+  "牡丹燈篭": "The Peony Lantern",
+  "人斬り": "Manslayer",
+  "尊皇攘夷": "honor the Emperor and expel the foreigners",
+  "任務": "mission",
+  "手合わせ": "sparring",
+  "重要任務": "key mission",
+  "特命任務": "special assignment",
+  "注目": "lock on",
+  "注目変更": "switch targets",
+  "離脱": "break away",
+  "形": "form",
+  "形壱": "Form I",
+  "形弐": "Form II",
+  "形変更": "switch forms",
+  "抜刀": "draw",
+  "納刀": "sheathe",
+  "抜刀術": "Draw Skills",
+  "抜刀斬り": "draw strike",
+  "溜め攻撃": "charged attack",
+  "追い打ち攻撃": "follow-up attack",
+  "受け": "parry",
+  "受け攻撃": "riposte",
+  "仕掛": "opening move",
+  "仕掛攻撃": "opening strike",
+  "崩し": "guard break",
+  "崩し攻撃": "break strike",
+  "死に体": "wide open",
+  "死に体防御": "recover your guard",
+  "起き上がり攻撃": "rising attack",
+  "槍受け": "spear parry",
+  "槍受け攻撃": "spear riposte",
+  "陣形": "formation",
+  "通常陣形": "Normal formation",
+  "攻撃陣形": "Attack formation",
+  "防御陣形": "Defense formation",
+  "八方陣形": "All Sides formation",
+  "緊急回避": "emergency rescue",
+  "連携技": "team move",
+  "連携ゲージ": "team gauge",
+  "槍術": "Spearmanship",
+  "銃剣術": "Bayonet Arts",
+  "雑兵": "foot soldiers",
+  "鍔迫り合い": "blade clash",
+  "体力": "health",
+  "体力 (stat)": "HP",
+  "腕力": "STR",
+  "俊敏": "AGI",
+  "名声": "Fame",
+  "格": "rank (Rk)",
+  "友好": "Bond",
+  "剣術編集": "Edit Arts",
+  "資料閲覧": "Archives",
+  "人物名鑑": "Profiles",
+  "歴史年表": "Timeline",
+  "動画鑑賞": "Movies",
+  "藩邸": "Estate",
+  "所持品装備": "Equipment",
+  "仲間情報": "Allies",
+  "クリアデータ": "clear data",
+  "対戦": "Versus",
+  "挑戦": "Challenge",
+  "環境設定": "Options",
+  "備前長船祐定": "Bizen Osafune Sukesada",
+  "長曽祢虎徹": "Nagasone Kotetsu",
+  "菊一文字則宗": "Kiku-ichimonji Norimune",
+  "陸奥守吉行": "Mutsu no Kami Yoshiyuki",
+  "山城信国": "Yamashiro Nobukuni",
+  "綾小路定利": "Ayanokoji Sadatoshi",
+  "長船清光": "Osafune Kiyomitsu",
+  "越後守包貞": "Echigo no Kami Kanesada",
+  "万国興地方図": "World Map",
+  "日本外史": "Nihon Gaishi",
+  "ヅーフ・ハルマ": "Doeff-Halma",
+  "海防八策": "Eight Proposals for Coastal Defense",
+  "歩兵操典": "Infantry Manual",
+  "海国兵談": "Kaikoku Heidan",
+  "三兵タクチーキ": "Sanpei Takuchiki",
+  "解腕痴言": "Kaiwan Chigen",
+  "多摩剣術　秘伝": "Tama Secrets",
+  "江戸新派剣術　秘伝": "New Edo Secrets",
+  "講武所剣術　秘伝": "Kobusho Secrets",
+  "一刀流剣術　秘伝": "Itto Secrets",
+  "薩摩剣術　秘伝": "Satsuma Secrets",
+  "長州剣術　秘伝": "Choshu Secrets",
+  "槍術　秘伝": "Spear Secrets",
+  "松陰の書簡": "Shoin's Letter",
+  "豊玉発句集": "Hogyoku Haiku",
+  "こぎれのきんちゃく": "Patchwork Pouch",
+  "木綿のきんちゃく": "Cotton Pouch",
+  "印籠": "Inro",
+  "金梨地の印籠": "Gold Inro",
+  "根付": "Netsuke",
+  "竜の根付": "Dragon Netsuke",
+  "鎖帷子": "Chain Mail",
+  "尽忠報国の鉄扇": "Loyalist Iron Fan",
+  "スミス＆ウエッソン": "Smith & Wesson",
+  "道中三味線": "Travel Shamisen",
+  "柿": "Persimmon",
+  "パン": "Bread",
+  "薩摩いも": "Sweet Potato",
+  "錦絵": "Color Print",
+  "ひょうたん": "Gourd",
+  "きせる": "Kiseru",
+  "懐中時計": "Pocket Watch",
+  "そろばん": "Abacus",
+  "花札": "Hanafuda",
+  "サイコロ": "Dice",
+  "日時計": "Sundial",
+  "方位計": "Compass",
+  "風車": "Pinwheel",
+  "たけとんぼ": "Bamboo Copter",
+  "骨": "Bone",
+  "わら人形": "Straw Doll",
+  "生成の面": "Namanari Mask",
+  "和装": "Samurai Garb",
+  "洋装": "Western Uniform",
+  "帝の勾玉": "Imperial Magatama"
+ },
+ "inventory_labels": {
+  "和泉守兼定": "Izumi Kanesada",
+  "池田鬼神丸国重": "Kijinmaru",
+  "手柄山氏繁": "Tegarayama",
+  "上総介兼重": "Kazusa Kaneshige",
+  "奥州白河住兼常": "Oshu Kanetsune",
+  "備前長船祐定": "Osafune Sukesada",
+  "菊一文字則宗": "Kiku-ichimonji",
+  "陸奥守吉行": "Mutsu Yoshiyuki",
+  "綾小路定利": "Sadatoshi",
+  "奥和泉守忠重": "Oku Tadashige",
+  "越後守包貞": "Echigo Kanesada",
+  "万国公法": "International Law",
+  "海防八策": "Coastal Defense",
+  "らくがん": "Rakugan"
+ },
+ "speaker_roles": {
+  "浪人": "Ronin",
+  "藩士": "Retainer",
+  "隊士": "Corpsman",
+  "力士": "Sumo Wrestler",
+  "兵士": "Soldier",
+  "幕吏": "Shogunate Official",
+  "要人": "Dignitary",
+  "門下生": "Pupil",
+  "町人": "Townsman",
+  "商人": "Merchant",
+  "老人": "Elder",
+  "町娘": "Town Girl",
+  "遊女": "Courtesan",
+  "門番": "Gatekeeper",
+  "飛脚": "Courier",
+  "博徒": "Gambler",
+  "行商人": "Peddler",
+  "農民": "Farmer",
+  "山伏": "Mountain Ascetic",
+  "托鉢僧": "Mendicant Monk",
+  "坊主": "Monk",
+  "物乞い": "Beggar",
+  "番頭": "Head Clerk",
+  "池田屋主人": "Ikedaya Innkeeper",
+  "大和屋主人": "Yamatoya Owner",
+  "浪人Ａ": "Ronin A",
+  "浪人Ｂ": "Ronin B",
+  "撰鋒隊隊士": "Senpotai Member",
+  "奇兵隊隊士": "Kiheitai Member",
+  "薩摩兵士": "Satsuma Soldier",
+  "長州藩士": "Choshu Retainer",
+  "長州浪人": "Choshu Ronin",
+  "長州兵士": "Choshu Soldier",
+  "御陵衛士": "Tomb Guard",
+  "官軍兵士": "Imperial Soldier",
+  "旧幕府軍兵士": "Ex-Shogunate Soldier",
+  "新撰組隊士": "Shinsengumi Member",
+  "娘": "Girl",
+  "村人": "Villager"
+ },
+ "mission_styles_E37C258_E37C368": {
+  "天然理心流": "Tennen Rishin",
+  "北辰一刀流": "Hokushin Itto",
+  "小野派一刀流": "Ono Itto",
+  "神道無念流": "Shindo Munen",
+  "示現流": "Jigen",
+  "柳生新陰流": "Yagyu Shinkage",
+  "他流": "Other",
+  "宝蔵院流槍術": "Hozoin Spear",
+  "銃剣術": "Bayonet",
+  "多摩剣術": "Tama",
+  "江戸新派剣術": "New Edo",
+  "一刀流剣術": "Itto",
+  "講武所剣術": "Kobusho",
+  "薩摩剣術": "Satsuma",
+  "長州剣術": "Choshu",
+  "他派剣術": "Other",
+  "槍術": "Spear",
+  "抜刀術": "Draw",
+  "上段": "High",
+  "正眼": "Center",
+  "下段": "Low",
+  "八相": "Hasso"
+ },
+ "team_move_banners": {
+  "香車抄": "Lance",
+  "挟撃殺": "Pincer",
+  "九門突戟": "Nine Gates",
+  "草攻剣": "Grass",
+  "双竜剣": "Dragons",
+  "山攻撃破剣": "Mountain",
+  "八方撃破剣": "Surround",
+  "白刃双剣": "Twin Blades",
+  "怒涛乱剣": "Surge",
+  "八卦凶刃": "Omens",
+  "捕縛成功": "Capture Successful",
+  "捕縛失敗": "Capture Failed"
+ },
+ "edit_arts": {
+  "形": "Form",
+  "受け": "Parry",
+  "槍受け": "Spear Parry",
+  "仕掛": "Opening",
+  "崩し": "Guard Break",
+  "防御": "Guard",
+  "未確認": "Unseen",
+  "未取得": "Locked",
+  "滑刃剣": "Glide Blade",
+  "先突": "First Thrust",
+  "抜打": "Quick Draw",
+  "闇烏": "Night Crow",
+  "平均型": "Balanced",
+  "攻め重視": "Offense",
+  "守り重視": "Defense",
+  "適陣形": "Formation",
+  "必要人数": "Group Size",
+  "特殊条件": "Condition",
+  "1階": "1F",
+  "2階": "2F"
+ },
+ "regions_T1149": {
+  "京都": "Kyoto",
+  "品川": "Shinagawa",
+  "箱館": "Hakodate",
+  "江戸": "Edo",
+  "長州": "Choshu",
+  "武蔵": "Musashi",
+  "近江": "Omi",
+  "大坂": "Osaka",
+  "会津": "Aizu",
+  "土佐": "Tosa",
+  "水戸": "Mito"
+ },
+ "results_T970_T973": {
+  "任務成功": "Mission Clear",
+  "任務完了": "Mission Complete",
+  "任務失敗": "Mission Failed",
+  "任務中断": "Mission Aborted",
+  "総討伐数": "Total KOs",
+  "討伐数": "KOs",
+  "名声値": "Fame",
+  "友好度": "Bond",
+  "納刀": "Sheathed"
+ },
+ "challenge_and_versus": {
+  "対戦": "Versus",
+  "挑戦": "Challenge",
+  "討伐": "Subjugation",
+  "殲滅": "Annihilation",
+  "突破": "Breakthrough",
+  "強敵": "Tough Rivals",
+  "百人斬り": "100 Kills",
+  "番付": "Ranks",
+  "戦闘開始": "Fight",
+  "剣士変更": "Change (Versus) / Fighters (Challenge)",
+  "任務変更": "Missions",
+  "再挑戦": "Retry",
+  "同行": "Allies",
+  "なし": "None",
+  "読み込み中": "Loading"
+ },
+ "campaign_movies": {
+  "黒船来航": "The Arrival of the Black Ships",
+  "大老": "Great Elder",
+  "日米修好通商条約": "Treaty of Amity and Commerce with the United States",
+  "尊攘": "Sonjo",
+  "京都守護職": "Kyoto's Military Commissioner",
+  "軍艦奉行並": "deputy navy commissioner",
+  "正義派": "party of justice",
+  "俗論党": "men of base views",
+  "船中八策": "Eight Proposals for Japan",
+  "御陵衛士": "Imperial Tomb Guard",
+  "流山": "Nagareyama",
+  "蛤御門": "Hamaguri Gate",
+  "誠": "Sincerity"
+ },
+ "battle_movies": {
+  "禁門の変": "Forbidden Gates Incident",
+  "八月十八日の政変": "coup of August 18",
+  "第二次長州征伐": "Second Choshu Expedition",
+  "芸州": "Geishu",
+  "石州": "Sekishu",
+  "田野浦": "Tanoura",
+  "報国隊": "Hokokutai",
+  "南園隊": "Nan'entai",
+  "精鋭隊": "Seieitai",
+  "清末藩": "Kiyosue",
+  "庄内藩": "Shonai",
+  "納所": "Noso",
+  "下鳥羽": "Shimo-Toba",
+  "嵯峨": "Saga",
+  "弁天台場": "Benten Fort",
+  "松前半島": "Matsumae Peninsula",
+  "函館山": "Mount Hakodate",
+  "春日": "Kasuga",
+  "飛龍": "Hiryu",
+  "陽春": "Yoshun",
+  "回天": "Kaiten",
+  "蟠龍": "Banryu",
+  "千代田形": "Chiyodagata"
+ },
+ "alternate_ui": {
+  "自": "Auto (character grid)",
+  "他": "Others (character grid)",
+  "装": "E (equipped)",
+  "撤退": "Retreat",
+  "任務完了": "DONE (four animated letters)",
+  "特命": "Special"
+ },
+ "event_art": {
+  "撃破せよ": "Defeat!",
+  "撃退せよ": "Repel!",
+  "捕縛せよ": "Capture!",
+  "勝利せよ": "Win!",
+  "粛清せよ": "Purge!",
+  "天誅を下せ": "Divine Justice!",
+  "討伐せよ": "Slay!",
+  "特命任務発生": "Special Mission Alert!",
+  "藤浦 鉄之進": "Fujiura Tetsugoro (game reading at E332B00)",
+  "岡 三十郎": "Oka Sanjuro (provisional)",
+  "高滝 千代之助": "Takataki Chiyonosuke (provisional)",
+  "青笹 勝吉": "Aozasa Katsukichi (provisional)",
+  "和装": "Robes (40 px reward label for Samurai Garb)",
+  "洋装": "Suit (40 px reward label for Western Uniform)"
+ },
+ "archive_extras": {
+  "近藤重傷用": "Kondo Wounded",
+  "人斬り": "Slayer (compact equipment alias)",
+  "どん": "don (Satsuma nickname)",
+  "第二次長州征伐": "Second Choshu Campaign (UI)",
+  "連携技ビューア": "Team Move Viewer",
+  "注目": "Lock-on",
+  "七卿落ち": "Seven Nobles Flee to Choshu",
+  "倒幕編": "Restor. (short slot label)",
+  "佐幕編": "Shogun. (short slot label)"
+ },
+ "battle_icons_T971_002_015": {
+  "多": "Tam",
+  "江": "Edo",
+  "一": "Itto",
+  "講": "Kob",
+  "薩": "Sat",
+  "他": "Oth",
+  "槍": "Spr",
+  "長": "Cho",
+  "銃": "Bay",
+  "壱": "I",
+  "弐": "II"
+ }
+}

@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "D1330.000",
+  "sig": "1560bb407233c52f6d89",
+  "en": "%p010When the shogunate last sent\nan army to punish Choshu,",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.001",
+  "sig": "b42a7b5075466b19b75a",
+  "en": "%p010Choshu surrendered unconditionally,\nso there was no war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.002",
+  "sig": "f022ffd06dad6404d832",
+  "en": "%p010Now a second expedition against\nChoshu has been ordered.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.003",
+  "sig": "6f4b3f10163c9c15d453",
+  "en": "%p010Lord Katamori has ordered us to escort the\nenvoys bound for Geishu to question Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.004",
+  "sig": "2cae179c56b0f177bca3",
+  "en": "%p010Master Ito and I will go.\nI want you to come with us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.005",
+  "sig": "2d557e44d534fb64cac0",
+  "en": "%p010We'll also be escorting a prisoner from Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.006",
+  "sig": "ad22b1b293763937671c",
+  "en": "%p010He's Akane Taketo, former commander\nof a unit called the Kiheitai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.007",
+  "sig": "ff287d4c0546fcf0e93c",
+  "en": "%p006Hold it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.008",
+  "sig": "2812cbdb69bd14cb1338",
+  "en": "%p006We've come to take Akane back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.009",
+  "sig": "5a9ad4a04eff75c76165",
+  "en": "%p022It's the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.010",
+  "sig": "2e601688d2fbf192a1d5",
+  "en": "%p006Now there's a worthy opponent.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.011",
+  "sig": "ec1634c6c4d7343055bb",
+  "en": "%p010Get Akane to the rear!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.012",
+  "sig": "16288ee38092a8f5244d",
+  "en": "%p041That's Takasugi Shinsaku and Yamagata Kyosuke.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.013",
+  "sig": "407c0bc24154a5ec3859",
+  "en": "%p041They're two of the most\ninfluential men in Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.014",
+  "sig": "ad43fa88f90f7adc58d6",
+  "en": "%p000Let's make them regret\nunderestimating the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.015",
+  "sig": "c5d66c9da9c8d5ebc66b",
+  "en": "%p006Damn, you're good.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.016",
+  "sig": "44bc74bd2aeb9ea2de38",
+  "en": "%p041I hear there was a struggle\nfor power within Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.017",
+  "sig": "10926b6d2231ca9715ea",
+  "en": "%p041Takasugi Shinsaku\nand his so-called reformers won.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.018",
+  "sig": "1595596b84e82a0e2322",
+  "en": "%p041Now all of Choshu wants\nto overthrow the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.019",
+  "sig": "9f2b46e01a99e8d1434d",
+  "en": "%p000They hardly looked like men about to surrender.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.020",
+  "sig": "eaa40f2c84e29706ef80",
+  "en": "%p041I fear a hard campaign for the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.021",
+  "sig": "a432b4575a6fa5124d6f",
+  "en": "%p010Hmm...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.022",
+  "sig": "6a875b89c28244f4218b",
+  "en": "%p273Excuse me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.023",
+  "sig": "9705775582ef53597993",
+  "en": "%p000Who are you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.024",
+  "sig": "2a1683ece93c7408c197",
+  "en": "%p273Shibusawa, retainer to the house\nof Hitotsubashi. A pleasure.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.025",
+  "sig": "50908cae469b178f6ffe",
+  "en": "%p273I asked Master Kondo for a favor,\nand he recommended you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.026",
+  "sig": "bc48599d191851801051",
+  "en": "%p273I hear you're quite a swordsman for your age.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.027",
+  "sig": "3c54f4d3adaeeaf2e20d",
+  "en": "%p000You're too kind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.028",
+  "sig": "f37b2f88788c3f0d5f07",
+  "en": "%p273The Mimawarigumi guard Kyoto, just as you do.\nI hear there's a traitor among them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.029",
+  "sig": "11e4be51279f83657586",
+  "en": "%p273I'd like you to help arrest him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.030",
+  "sig": "1257ef0b11675f6f58e5",
+  "en": "%p273May I count on you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.031",
+  "sig": "34586646a5d177469e6d",
+  "en": "%p052Our orders are to capture\na man named Osawa Genjiro.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.032",
+  "sig": "15584282a1766ef3703d",
+  "en": "%p052He's said to have betrayed\nhis old unit, the Mimawarigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.033",
+  "sig": "27985284f2bdd54abb9f",
+  "en": "%p015Wait.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.034",
+  "sig": "13c8a55ae53999eeaef0",
+  "en": "%p052...Lord Sasaki.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.035",
+  "sig": "999b858b3efcebfe3977",
+  "en": "%p015The Mimawarigumi settle their own affairs.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.036",
+  "sig": "3740d30921a7e129e0c2",
+  "en": "%p015Leave Osawa Genjiro to us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.037",
+  "sig": "e8584c9b5e556d499f15",
+  "en": "%p015The Shinsengumi are to stay out of it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.038",
+  "sig": "a0344f2b94db20f932fb",
+  "en": "%p000The Shinsengumi have formally\naccepted this mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.039",
+  "sig": "6522d1c282c161a8099d",
+  "en": "%p000We can't withdraw on your say-so.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.040",
+  "sig": "a55150b96b20d1bd7f84",
+  "en": "%p015Then we'll do as we please.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.041",
+  "sig": "2e259ab47d0cbeb82e9d",
+  "en": "%p083Even the Shinsengumi are here...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.042",
+  "sig": "622b06d8fdfedfd13091",
+  "en": "%p041There seem to be more deserters lately.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.043",
+  "sig": "710130c2dca14dff206d",
+  "en": "%p041I wonder if discontent is mounting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.044",
+  "sig": "7dfcb7c4f0dc3316bb83",
+  "en": "%p041Master Yamanami's fate may have played a part.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.045",
+  "sig": "ae70556b208fe049ae86",
+  "en": "%p041Even an officer must commit\nseppuku for desertion.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.046",
+  "sig": "a1b96095f5cd9d24da2b",
+  "en": "%p041Rule by fear and resentment will grow.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.047",
+  "sig": "eae46a6403195b866beb",
+  "en": "%p041Maybe the men have outgrown the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.048",
+  "sig": "e80a26c2fa3bec8d7b2c",
+  "en": "%p041Perhaps the men want a different\nkind of organization altogether.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.049",
+  "sig": "a2036d0496ddfb0ac0d2",
+  "en": "%p045Even Saito got drunk that time, for once.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.050",
+  "sig": "96bcb8d9081fa6b8ac03",
+  "en": "%p012Ha ha! I'd have loved to see that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.051",
+  "sig": "5ae73a9936d20a998ffa",
+  "en": "%p045You'd be more charming\nif you'd get drunk once in a while.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.052",
+  "sig": "2370fc3742c3dd3c5a31",
+  "en": "%p000What need has a samurai of charm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.053",
+  "sig": "7c41e51f027d8c70bc45",
+  "en": "%p012You don't even turn red. How dull!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.054",
+  "sig": "777c6b77cf0399061109",
+  "en": "%p000I don't drink to amuse you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.055",
+  "sig": "aa77e5c26577dd9c9207",
+  "en": "%p045Well, I'm not asking you to put on a show...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.056",
+  "sig": "e58c3e665e855346ebc8",
+  "en": "%p045Oops.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.057",
+  "sig": "c789c11eb2a439c9d594",
+  "en": "%p032Out of the way!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.058",
+  "sig": "56b0af85ee7914a7c084",
+  "en": "%p000You bumped into us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.059",
+  "sig": "e9d5782b943d7f5270af",
+  "en": "%p032What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.060",
+  "sig": "917cf0e3db80815d5682",
+  "en": "%p094Hey, they're Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.061",
+  "sig": "1449eedf164d3764cdf3",
+  "en": "%p032Shinsengumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.062",
+  "sig": "3b322151a1a74b9c833f",
+  "en": "%p032Then I won't hold back. Prepare to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.063",
+  "sig": "ea006a1a660abb36bd0f",
+  "en": "%p012Oh dear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.064",
+  "sig": "616e72121301b136016f",
+  "en": "%p045Ah, lawless ronin, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.065",
+  "sig": "d58222f728373b4fa1c3",
+  "en": "%p000What a nuisance...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.066",
+  "sig": "0d6977efb1ce6421db66",
+  "en": "%p012They picked a fight with us, then ran away?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.067",
+  "sig": "5ae89cae56b9e5cf6a7f",
+  "en": "%p012They didn't put up much of a fight, did they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.068",
+  "sig": "1c65c49f7de889360c3a",
+  "en": "%p045Sorry I dragged you into that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.069",
+  "sig": "b842b295aff91b10ef1d",
+  "en": "%p000They attacked us knowing we're\nShinsengumi. We had to fight back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.070",
+  "sig": "53dd787b560b57f1eaef",
+  "en": "%p045Fair enough.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.071",
+  "sig": "7a229fba9f3bc480c745",
+  "en": "%p041A moment, please. This is confidential.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.072",
+  "sig": "2b1078d38cd4742db0b1",
+  "en": "%p000...What is it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.073",
+  "sig": "55b5962e8756ae0a7390",
+  "en": "%p041I'm leaving the Shinsengumi\nto form a new organization.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.074",
+  "sig": "fc2abef03c7c5733cda8",
+  "en": "%p041Officially, of course, we'll be a detachment.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.075",
+  "sig": "a4a597de58b4cdf7ee8c",
+  "en": "%p041Our duty will be to guard the tomb\nof Emperor Komei, who died last year.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.076",
+  "sig": "c74e8be9a36655a8ccc1",
+  "en": "%p041Now to the point. I'd like you to join us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.077",
+  "sig": "94e90df4d16047528445",
+  "en": "%p000Me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.078",
+  "sig": "389abd4b9476d30e1a27",
+  "en": "%p041You were close to Master Yamanami. Haven't\nyou had doubts about us since his death?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.079",
+  "sig": "4b8f1097041d641c728f",
+  "en": "%p041Todo has already agreed to join.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.080",
+  "sig": "474b92b0a4a9b3d513dd",
+  "en": "%p041No need to answer now. Give it some thought.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.081",
+  "sig": "be960a2e638b4c88ec03",
+  "en": "%p041Good day.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.082",
+  "sig": "273a75e1cdd39ceaf34d",
+  "en": "%p000...What did Yamanami die for...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.083",
+  "sig": "f3ab5c3e0b0affed241f",
+  "en": "%p000Todo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.084",
+  "sig": "819ed725edc6b8cbb1a2",
+  "en": "%p000You're going with Ito, then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.085",
+  "sig": "c946c1263845faeca62b",
+  "en": "%p044Yes. I'll serve in the Imperial Tomb Guard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.086",
+  "sig": "76e4ec54a1577e47203d",
+  "en": "%p044Master Ito said he asked you, too.\n...You turned him down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.087",
+  "sig": "d359186b96f4df426752",
+  "en": "%p000I did.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.088",
+  "sig": "5d3b7411f2594cab3cb8",
+  "en": "%p000Why join the Tomb Guard, Todo?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.089",
+  "sig": "d85d431ab406fc1a89e8",
+  "en": "%p044I look up to Master Ito.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.090",
+  "sig": "ffe31299188eaf4284fe",
+  "en": "%p044For a long time I've felt that what we do\nin the Shinsengumi isn't what I want to do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.091",
+  "sig": "ccfcc52e5e9d15ec59b5",
+  "en": "%p044I'm a samurai serving the shogunate,\nand it's trying to drive out the foreigners...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.092",
+  "sig": "48fce0e6072f11046000",
+  "en": "%p044I thought that was what I wanted, too...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.093",
+  "sig": "436d1674c7db168be6c2",
+  "en": "%p044But I want to be of use to Master Ito.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.094",
+  "sig": "2873a3400f2885bf88cd",
+  "en": "%p044I can't quite put it into words.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.095",
+  "sig": "63d228b2066929ed73fb",
+  "en": "%p000Todo...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.096",
+  "sig": "929021472e03df1c6783",
+  "en": "%p044I'll miss the men I came here\nwith from Edo, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.097",
+  "sig": "31f7ba5982f08bf6bdba",
+  "en": "%p066Todo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.098",
+  "sig": "bc32bbc3e9aac3e479a5",
+  "en": "%p044I'd better go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.099",
+  "sig": "4cc7d4a5af4b4210b9b1",
+  "en": "%p000...Take care.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.100",
+  "sig": "8802cabf1611e50775fa",
+  "en": "%p044You, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.101",
+  "sig": "1103b334622f4dff1421",
+  "en": "%p012I never thought even Saito would\njoin Master Ito's Tomb Guard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.102",
+  "sig": "f2caf6acafce5fe37a78",
+  "en": "%p012I expected Todo to go. He adored Master Ito.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.103",
+  "sig": "129103d3d5fca289d963",
+  "en": "%p012I wonder what'll become of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.104",
+  "sig": "7aca60ee523fe9e66a27",
+  "en": "%p000...You don't look all that worried.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.105",
+  "sig": "fee3ee241efa223e3328",
+  "en": "%p012Like I always say, I know what I'm going to do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.106",
+  "sig": "cc92161c3a2e08799d5a",
+  "en": "%p000Just follow Commander Kondo\nand Vice Commander Hijikata?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.107",
+  "sig": "99f47de51793333e24ff",
+  "en": "%p012Exactly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.108",
+  "sig": "e20d7cf117303879efe9",
+  "en": "%p011There you are.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.109",
+  "sig": "3921e9e40b457a62ea9f",
+  "en": "%p012Hijikata.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.110",
+  "sig": "fee97a58caffcc0abbe5",
+  "en": "%p011I've heard something interesting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.111",
+  "sig": "65e8da7d27aa5b94d43b",
+  "en": "%p011It seems the Tomb Guard are\nplotting to assassinate Kondo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.112",
+  "sig": "f9e8ef28de0f6a3cbcb6",
+  "en": "%p000Is that true...?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.113",
+  "sig": "0c2e7166dd350c4025fb",
+  "en": "%p011Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.114",
+  "sig": "3a04dcc23e5f9ccbd160",
+  "en": "%p012What's so interesting about that?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.115",
+  "sig": "92eeed2368d1fe479437",
+  "en": "%p000How did you find out?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.116",
+  "sig": "f58fc74814c75fe8ac87",
+  "en": "%p011Saito told me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.117",
+  "sig": "84ad3487bcf32f2cc877",
+  "en": "%p012What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.118",
+  "sig": "c2390737707e50ff4125",
+  "en": "%p011He's our spy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.119",
+  "sig": "1a01b68303b1a005c926",
+  "en": "%p000I see. So that's why Saito\njoined the Tomb Guard...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.120",
+  "sig": "af2e0277dfba598e0d97",
+  "en": "%p000...I'd expect no less of you, Vice Commander.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.121",
+  "sig": "514c72e0e11ab215e21e",
+  "en": "%p011We can't let them kill Kondo. We'll strike first.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.122",
+  "sig": "3e0f2a38c61bd9b14f12",
+  "en": "%p011We've gone our separate ways, but we\nwere comrades once. I don't relish this...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.123",
+  "sig": "916c6df44ffd88b7aed5",
+  "en": "%p000They turned on us first, didn't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.124",
+  "sig": "66d4400e321e7c3e8827",
+  "en": "%p011Exactly.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.125",
+  "sig": "859bb2ad8fcabfe16663",
+  "en": "%p011I want you to handle this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.126",
+  "sig": "ab23700297ac15fc8013",
+  "en": "%p000...Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.127",
+  "sig": "7177007ab93779b39a4f",
+  "en": "%p011Kondo should be treating\nIto to a drink about now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.128",
+  "sig": "32bd6d678165eb04af4a",
+  "en": "%p011Get him on his way home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.129",
+  "sig": "44ff9ecab652edf1caa0",
+  "en": "%p011Don't let him spot you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.130",
+  "sig": "d359186b96f4df426752",
+  "en": "%p000Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.131",
+  "sig": "32bc831c1d06ef10837d",
+  "en": "%p000...Here he comes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.132",
+  "sig": "1d865d67c4120bb76c40",
+  "en": "%p041Whew... Perhaps I've had a little too much.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.133",
+  "sig": "0698690b3475dbb84759",
+  "en": "%p041You treacherous dogs...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.134",
+  "sig": "93597835a72aca1a687d",
+  "en": "%p000...Yamanami feared this very thing.\nFormer comrades at each other's throats...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.135",
+  "sig": "35edf613a609a9b42649",
+  "en": "%p000You trampled on his wishes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.136",
+  "sig": "a3e497e0b29ad7d605ce",
+  "en": "%p012The Tomb Guard should have heard\nof Master Ito's death by now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.137",
+  "sig": "51de7ff5d39132585860",
+  "en": "%p012We'll strike when they come for his body.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.138",
+  "sig": "8abb225cea0027fe11b9",
+  "en": "%p000Will Todo come, too...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.139",
+  "sig": "251bec60c3948ab93202",
+  "en": "%p045I don't know...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.140",
+  "sig": "3302c3ff96b4ad00940d",
+  "en": "%p046I'd like to spare Heisuke, at least.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.141",
+  "sig": "1874728530bcf52dd044",
+  "en": "%p045Let's hope he'll let us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.142",
+  "sig": "081686124bd251aa1ca6",
+  "en": "%p046He can be stubborn at the strangest times.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.143",
+  "sig": "ab485bb4b0c551e78729",
+  "en": "%p000I think they're here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.144",
+  "sig": "28a0c5d547b0e9244102",
+  "en": "%p066Master Ito!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.145",
+  "sig": "02260c66a90f67e24d63",
+  "en": "%p067The Shinsengumi...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.146",
+  "sig": "5443597f61e8695949cc",
+  "en": "%p044I had a feeling it was you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.147",
+  "sig": "f8cd88ed064ecbce1085",
+  "en": "%p045Heisuke!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.148",
+  "sig": "abe4f920d004ef4fba9a",
+  "en": "%p044Nagakura...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.149",
+  "sig": "b5af7311ad115ac617ac",
+  "en": "%p044Gaaagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.150",
+  "sig": "80a57aec6a1fbbff504c",
+  "en": "%p000Todo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.151",
+  "sig": "96b8e155c84a8bf3342e",
+  "en": "%p044...I have no regrets.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.152",
+  "sig": "6d352517c0e2731d5ee3",
+  "en": "%p044It's a shame it ends here,\nbut I fought the way I wanted to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.153",
+  "sig": "9825c833e725351fd3fb",
+  "en": "%p044I chose to follow Master Ito.\nI'm a member of the Tomb Guard now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.154",
+  "sig": "4cfcf33954b45496361a",
+  "en": "%p044What else could I do but fight as one?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.155",
+  "sig": "2d6195da02a517b99cb5",
+  "en": "%p044So I have no regrets...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.156",
+  "sig": "352cf03f9884a664d54c",
+  "en": "%p044Besides, when I die, you'll all\nmiss me a little, won't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.157",
+  "sig": "4cc1731ffc067a69f4a7",
+  "en": "%p044Heh heh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.158",
+  "sig": "c5ce87788f6a134a2b2c",
+  "en": "%p046You damn fool...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.159",
+  "sig": "d2fc8611d10dd4e204db",
+  "en": "%p012You seem a little down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.160",
+  "sig": "a392e7abbaae5396db52",
+  "en": "%p012Wasn't serving the shogunate\nwith your sword all you cared about?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.161",
+  "sig": "4c8a6065a806cde582f8",
+  "en": "%p000...That's what I thought.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.162",
+  "sig": "a4f6225498a5c54e9ee4",
+  "en": "%p000...But I can't bear to lose any more comrades.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.163",
+  "sig": "fb15d8a888a45e6dc13b",
+  "en": "%p012Then why not leave it at that?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.164",
+  "sig": "c5191825d84237e800d8",
+  "en": "%p012\"I fight for my comrades.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.165",
+  "sig": "ac88d9b8be6252694445",
+  "en": "%p012Just like me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.166",
+  "sig": "fc74ed54ebdc856529d0",
+  "en": "%p000Maybe you're right...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.167",
+  "sig": "cc35798b14e232eacbdf",
+  "en": "%p012Want to join Nagakura and me on patrol?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.168",
+  "sig": "432c25bf518c8b85b0b6",
+  "en": "%p012Ha ha! The patrol's just an excuse.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.169",
+  "sig": "0c8c2858a61f59287939",
+  "en": "%p012Nagakura won a bet with Harada,\nso he says he'll treat us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1330.170",
+  "sig": "4a8f99f215914c1089bc",
+  "en": "%p012Let's keep it a secret from the others.",
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,314 @@
+[
+ {
+  "id": "D1308.000",
+  "sig": "8449138c159fb5776e42",
+  "en": "%p003Katsura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.001",
+  "sig": "5971c3c3ffb8fb084289",
+  "en": "%p005Oh, Sakamoto. You're here, too?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.002",
+  "sig": "10751808af279885d04e",
+  "en": "%p003I'm just entering to kill a little time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.003",
+  "sig": "21f38c4e8c61b0c13c86",
+  "en": "%p003I hear you've gotten pretty good with a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.004",
+  "sig": "3a74a550036d0fe1be6f",
+  "en": "%p005I hear quite a bit about you, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.005",
+  "sig": "07b272d3a540fc10da98",
+  "en": "%p003Oh? You do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.006",
+  "sig": "49dfd44c423b42146033",
+  "en": "%p005They say you're quite the oddball.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.007",
+  "sig": "c2dab9f5906e4cbca430",
+  "en": "%p003Hey, now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.008",
+  "sig": "8854ceb4a9db90e38820",
+  "en": "%p003Well, where's the fun in doing\nwhat everyone else does?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.009",
+  "sig": "8ed48d0c9ae42cba35f5",
+  "en": "%p005You've got a point.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.010",
+  "sig": "d71f5b361b805cefdb71",
+  "en": "%p003If we meet in the finals,\ngo easy on me, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.011",
+  "sig": "f06fd9866fa86c800720",
+  "en": "%p005I can't do that. The honor\nof the Saito dojo is at stake.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.012",
+  "sig": "1842d02f7414859e9a40",
+  "en": "%p003I knew you'd say that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.013",
+  "sig": "797035cc16157663c37a",
+  "en": "%p003You're as good as they say.\nYou were just like a grasshopper!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.014",
+  "sig": "f1cae47af17a5816c430",
+  "en": "%p005Is that supposed to be a compliment?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.015",
+  "sig": "50a311728a6b99be72fd",
+  "en": "%p003Of course it is! I shudder to think\nwhat you'd have done with a real sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.016",
+  "sig": "2ae37ac1c6e74c845ab7",
+  "en": "%p005The moment you draw a real\nsword, you've already lost.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.017",
+  "sig": "ad48c1252fce804e6d08",
+  "en": "%p003Huh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.018",
+  "sig": "ab55aa1c748d47646b49",
+  "en": "%p005If you have to draw your sword,\nthings have already gone terribly wrong.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.019",
+  "sig": "414f4a1207e184e1e2f5",
+  "en": "%p005I wonder if a truly strong man would\never find himself in that position.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.020",
+  "sig": "11222784028bce686232",
+  "en": "%p003Maybe you're the oddball here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.021",
+  "sig": "af0d4b58dbbacd0ea2a2",
+  "en": "%p005Oh dear, is it that late already?\nI'd better get to the meeting...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.022",
+  "sig": "967a165a575a870d5377",
+  "en": "%p201Oh, Katsura! So this is where you are!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.023",
+  "sig": "397636efac96adfa6316",
+  "en": "%p005Yes. I was just heading to the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.024",
+  "sig": "86a0dec0e4eb76bddd86",
+  "en": "%p201You can't go to the Ikedaya!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.025",
+  "sig": "3b40d9c8755b9e702b63",
+  "en": "%p005What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.026",
+  "sig": "38821beabac5d881c456",
+  "en": "%p201The Shinsengumi have raided it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.027",
+  "sig": "2c0953f65dbb8261087d",
+  "en": "%p011Some of their men may still be nearby.\nSearch every inch of the place!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.028",
+  "sig": "f8c5e8c8552810486980",
+  "en": "%p005This is bad. I'd better head back\nto the Choshu residence.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.029",
+  "sig": "c2b619e0eebe4d75ee35",
+  "en": "%p201Master Katsura, you're safe! I was so worried.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.030",
+  "sig": "8e3e4b36e2c1bafedee6",
+  "en": "%p005Yes, I managed somehow.\nWhat about Miyabe and Yoshida?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.031",
+  "sig": "518670efb0fb6dfd2d8a",
+  "en": "%p005I warned them, didn't I?\nIt was too soon after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.032",
+  "sig": "faf926302f04dbdfb2ff",
+  "en": "%p005Now that we've lost such able loyalists,\nwe'll have a hard road ahead.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.033",
+  "sig": "b2eee138398154fad8f0",
+  "en": "%p201They'll probably crack down even harder on us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.034",
+  "sig": "6da88a6bad9f4d3d2766",
+  "en": "%p005I have to stay alive to carry\non the work of those who died.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.035",
+  "sig": "91b0752e84b3eacb581a",
+  "en": "%p011All right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.036",
+  "sig": "b020f66e9923a70c1aff",
+  "en": "%p005What?! The Shinsengumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.037",
+  "sig": "9ac3609a48e07221c721",
+  "en": "%p251It's dangerous here. Hurry, now...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.038",
+  "sig": "cd4fb582855b7a228ad8",
+  "en": "%p005But where can I run...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.039",
+  "sig": "eda9184bec84defeacbf",
+  "en": "%p251There's a hidden passage. This way, please.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.040",
+  "sig": "be3f4911a98eaa26268c",
+  "en": "%p005Sorry to put you to such trouble.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.042",
+  "sig": "6b2b166a049e36b0e916",
+  "en": "%p010Open up! Official inspection!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.043",
+  "sig": "84d14f187ab3e40d1695",
+  "en": "%p251What brings you here, Kondo?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.044",
+  "sig": "96ac1ad5194c34daf5b9",
+  "en": "%p010Oh, well, is Katsura Kogoro here, by any chance?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.045",
+  "sig": "84fe468b1ceca79ddd0c",
+  "en": "%p251Katsura? I haven't seen him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.046",
+  "sig": "8996f72730139f8695fb",
+  "en": "%p010Toshi, let's try somewhere else.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.047",
+  "sig": "537e23dea98bd85e8d27",
+  "en": "%p011Hey, something smells fishy here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.048",
+  "sig": "61c49e2ddfe72ef16458",
+  "en": "%p010Toshi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.049",
+  "sig": "cd20c08ffecab558ebe9",
+  "en": "%p011Honestly, you're far too soft on women.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.050",
+  "sig": "981f5dbcd0b51c5183c8",
+  "en": "%p011Soji, did you find him?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.051",
+  "sig": "d5bc20dae885459b7f6a",
+  "en": "%p012No luck. There's no sign of him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1308.052",
+  "sig": "2d14b72c362b8c7b4fd6",
+  "en": "%p011Damn, he's quick on his feet.",
+  "status": "reviewed"
+ }
+]

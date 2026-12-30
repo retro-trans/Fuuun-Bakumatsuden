@@ -1,0 +1,236 @@
+[
+ {
+  "id": "T993.017",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.018",
+  "sig": "3abc3a34ba18541c259f",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.020",
+  "sig": "9f06d36a6f51d076a950",
+  "en": "Edit your forms or switch between them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.021",
+  "sig": "9c937305af51fcec5262",
+  "en": "You can also review the skills you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.022",
+  "sig": "61304e34e2fe8e399a50",
+  "en": "or change your settings.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.023",
+  "sig": "820142426f37a7b0d1ca",
+  "en": "View profiles and the timeline",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.024",
+  "sig": "2d95580865448ed0928c",
+  "en": "or replay movies you've seen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.025",
+  "sig": "aa9999eefc292e372e4a",
+  "en": "Save or load your game",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.045",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.047",
+  "sig": "3abc3a34ba18541c259f",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.053",
+  "sig": "3da1ce3932f98b9eb597",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.055",
+  "sig": "3a2266c6ca23b5cd3535",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.059",
+  "sig": "632f0bbf01f395e3c96b",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.065",
+  "sig": "149f75f9f53a18341c16",
+  "en": "Choose a mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.066",
+  "sig": "097ddb90dd221085bade",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.067",
+  "sig": "22c1f23efaa4970c9776",
+  "en": "Bringing an ally costs Fame equal to their rank.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.068",
+  "sig": "2439a3e249c001448670",
+  "en": "Choose Confirm to accept this mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.069",
+  "sig": "0de56efb136b8644caa8",
+  "en": "Choose allies to join you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.070",
+  "sig": "60fec4baa54d01d98070",
+  "en": "Mission details.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.072",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.019",
+  "sig": "00f664d5823a91dabb7f",
+  "en": "Prepare",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.026",
+  "sig": "07eb0c8d6118c02ffa3e",
+  "en": "Start the mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.046",
+  "sig": "193442904db9aa579693",
+  "en": "Character",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.064",
+  "sig": "3a6ce5c88609a99d5f0c",
+  "en": "Team",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.073",
+  "sig": "bbba4c0005e08c14f207",
+  "en": "choose Deploy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T993.074",
+  "sig": "4eaa0cdbfdc3350d292e",
+  "en": "Check your team. When you are ready,",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.000",
+  "sig": "5932789bc42bc4c840aa",
+  "en": "Nakamura Hanjiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.001",
+  "sig": "40efb776ad15c480baf4",
+  "en": "Hijikata Toshizo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.002",
+  "sig": "597434b46730f1c7bddc",
+  "en": "Okada Izo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.003",
+  "sig": "7fd285d0d185dcef489f",
+  "en": "Katsura Kogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.004",
+  "sig": "f12fa2254fe0b60e23cc",
+  "en": "Kawakami Gensai",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.005",
+  "sig": "8ba1ca1b80e4372f9cca",
+  "en": "Kondo Isami",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.006",
+  "sig": "b7a22597efc91228cbdd",
+  "en": "Okita Soji",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.007",
+  "sig": "b299a3454f1b8c4b78fb",
+  "en": "Saigo Takamori",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.008",
+  "sig": "14a4d4a61e211af0de8b",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.040",
+  "sig": "14a4d4a61e211af0de8b",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.009",
+  "sig": "33559e9b70e8e7d016ab",
+  "en": "Sasaki Tadasaburo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.010",
+  "sig": "0e74efd261be7019a588",
+  "en": "Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1145.011",
+  "sig": "94ecf18a92e9896ac994",
+  "en": "Takasugi Shinsaku",
+  "status": "reviewed"
+ }
+]

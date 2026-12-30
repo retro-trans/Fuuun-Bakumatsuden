@@ -1,0 +1,194 @@
+[
+ {
+  "id": "T966.000",
+  "sig": "cc101db810c1c5ad5d09",
+  "en": "Yellow",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.001",
+  "sig": "d6f825e4d1aa7f780101",
+  "en": "Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.002",
+  "sig": "a9ec740111c4f5d85ab6",
+  "en": "See your TV manual for help|adjusting the colors.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.003",
+  "sig": "0b169122c737396fc0ce",
+  "en": "Blue",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.004",
+  "sig": "27c734c878b27c385ead",
+  "en": "Cyan",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.005",
+  "sig": "7c4e35d1eeaefac450b9",
+  "en": "Green",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.006",
+  "sig": "5972a70ba04be1c64bc1",
+  "en": "Magenta",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.007",
+  "sig": "4dce350b159f93d66fcc",
+  "en": "Red",
+  "status": "reviewed"
+ },
+ {
+  "id": "T966.008",
+  "sig": "39f2e7f4f208ad15473d",
+  "en": "White",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.016",
+  "sig": "9b46085b1ac057aa4c3f",
+  "en": "Quit Challenge and return to the title screen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.017",
+  "sig": "3bf3fdde0a050bac9a71",
+  "en": "Choose another mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.018",
+  "sig": "ee99a4560dbae442d363",
+  "en": "Choose new fighters for this mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.019",
+  "sig": "12d300af944aee004387",
+  "en": "Try this mission again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.022",
+  "sig": "749d4e4a25a853a818f3",
+  "en": "1|2|3|4|5",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.028",
+  "sig": "5f9c2af3875a5248418c",
+  "en": "Subjugation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.029",
+  "sig": "d0dc39a442beac55ab40",
+  "en": "Breakthrough",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.030",
+  "sig": "a79436c3110531009ad6",
+  "en": "Annihilation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.031",
+  "sig": "c917ad3a9f51f0c3c566",
+  "en": "100 Kills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.033",
+  "sig": "c040b0c59e1be0c6c9fb",
+  "en": "Tough Rivals",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.034",
+  "sig": "1cd973f610fe97961547",
+  "en": "Retry|Missions|Fighters|Quit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.038",
+  "sig": "3f49717fcebd0a84b192",
+  "en": "Time|Fighter|Player 1|Player 2|Allies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.041",
+  "sig": "3f49717fcebd0a84b192",
+  "en": "Time|Fighter|Player 1|Player 2|Allies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1000.080",
+  "sig": "ae7a6307f77f716ebdef",
+  "en": "Time|sec",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1069.000",
+  "sig": "f5b806330c01406e2220",
+  "en": "Loading",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1070.000",
+  "sig": "f5b806330c01406e2220",
+  "en": "Loading",
+  "status": "reviewed"
+ },
+ {
+  "id": "T972.011",
+  "sig": "f5b806330c01406e2220",
+  "en": "Loading",
+  "status": "reviewed"
+ },
+ {
+  "id": "T979.021",
+  "sig": "e496143d585a103bb304",
+  "en": "Use the D-pad to move the screen.|Apply|Cancel|Reset",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.024",
+  "sig": "eb83075dbc0d777e3444",
+  "en": "Ranks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1062.003",
+  "sig": "81b8adcf1e930dd8e10f",
+  "en": "This game is still in development.|You may encounter unexpected problems.|The final game may differ from this version.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1062.004",
+  "sig": "4e6a394fffacb313cadf",
+  "en": "This game is still in development.|You may encounter unexpected problems.|We cannot replace this disc, even if|the game fails to run.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1066.000",
+  "sig": "573a5e4e5272628f1eb7",
+  "en": "White|Yellow|Cyan|Green|Magenta|Red|Blue|See your TV manual for help|adjusting the colors.|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1066.001",
+  "sig": "91024ef23945efb08ac7",
+  "en": "White|Yellow|Cyan|Green|Magenta|Red|Blue|See your TV manual for help|adjusting the colors.|Back",
+  "status": "reviewed"
+ }
+]

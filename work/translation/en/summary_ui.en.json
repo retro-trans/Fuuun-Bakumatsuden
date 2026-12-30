@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "E393308",
+  "sig": "febb593a9fb65148b513",
+  "en": "%d",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393310",
+  "sig": "a98fba428bc359b1fb5d",
+  "en": "%dm %ds",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393330",
+  "sig": "434b5bf65bf843bd8292",
+  "en": "More",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393338",
+  "sig": "d00ed112a00788d7ddac",
+  "en": "None",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393348",
+  "sig": "73cf8eb3d32f2ad8519f",
+  "en": "HP",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393350",
+  "sig": "351d85af6c6fd6d199b8",
+  "en": "+%d",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393358",
+  "sig": "d9edd5cfd49315506a43",
+  "en": "STR",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393360",
+  "sig": "3cfed786afb598596b4b",
+  "en": "AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393368",
+  "sig": "ecaf2b0ac3a39730a2dd",
+  "en": "%s %s",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393378",
+  "sig": "30dd9f5cad7f40ca5eb2",
+  "en": "    ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393388",
+  "sig": "43951da6ff8879d5ee36",
+  "en": "Break ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393390",
+  "sig": "91fa23fa813449efc323",
+  "en": "Open ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393398",
+  "sig": "7e3b0618d8d2ddd21c4e",
+  "en": "Attack ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3934E8",
+  "sig": "5845a3f69ea59cfc1221",
+  "en": " ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3934F0",
+  "sig": "08bbaa58677acc87e799",
+  "en": "Edit Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393510",
+  "sig": "19cafae57e8e0a6d6d8e",
+  "en": "Now selectable.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393530",
+  "sig": "6922e93e3827642ce4b8",
+  "en": "-",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393538",
+  "sig": "4c1a949acb1a8481ff39",
+  "en": "Legends",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393550",
+  "sig": "8d560ce0ae9b9ad0cc54",
+  "en": "Now playable.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393570",
+  "sig": "44b4592f058e4b0bc4b1",
+  "en": "Versus / Challenge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3933A0",
+  "sig": "242b2e7c8d3092af92c9",
+  "en": "Blade vs Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3933B0",
+  "sig": "c8f95f9b6b13b6901d73",
+  "en": "Blade vs Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3933C0",
+  "sig": "4cba572ea23da2b67ea1",
+  "en": "Blade vs Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3933D0",
+  "sig": "a9297f6c5d2092eb7f35",
+  "en": "Blade vs Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3933E0",
+  "sig": "ac74e8a14505049ed069",
+  "en": "Spear vs Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3933F0",
+  "sig": "647f1be0015ac97ad56f",
+  "en": "Spear vs Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393400",
+  "sig": "bca19797cda580babc8e",
+  "en": "Spear vs Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393410",
+  "sig": "83a2c52be98fc56fed20",
+  "en": "Spear vs Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393420",
+  "sig": "1cde8ae2d02094990c4c",
+  "en": " vs High",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393430",
+  "sig": "2dacca524e3c6598f010",
+  "en": " vs Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393440",
+  "sig": "c90dee7226da2f4e7dd6",
+  "en": " vs Low",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393450",
+  "sig": "688e222ff59e34297304",
+  "en": " vs Hasso",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393468",
+  "sig": "f006c7f8cff026245302",
+  "en": "High - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393478",
+  "sig": "ba1233a4b99ff21cf792",
+  "en": "Center - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393488",
+  "sig": "2ae4a64dc26be0e57294",
+  "en": "Low - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393498",
+  "sig": "e207aeb8cd2c34711056",
+  "en": "Hasso - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3934A8",
+  "sig": "94f9203bd84bae1649c3",
+  "en": "Sheathed - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3934B8",
+  "sig": "af49d13c417d32c76fd7",
+  "en": "Dummy - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3934C8",
+  "sig": "8eaa731f522037e52f3c",
+  "en": "Spear - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3934D8",
+  "sig": "15258b338db406548e24",
+  "en": "Bayonet - ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393958",
+  "sig": "47fc441731ff5c2eb025",
+  "en": "Miyamoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393968",
+  "sig": "bc5e648160c938f14dbf",
+  "en": "Akizuki",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393978",
+  "sig": "7a2d38c2495f331126f3",
+  "en": "Sosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393988",
+  "sig": "735ab128d1a8ed42ba8a",
+  "en": "Kojiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T989.003",
+  "sig": "000818bb3517acc107aa",
+  "en": "Restoration",
+  "status": "reviewed"
+ },
+ {
+  "id": "T989.005",
+  "sig": "dd40d59721de8debdec0",
+  "en": "Shogunate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T989.016",
+  "sig": "06e308581fc74a81ea86",
+  "en": "a|i|u|e|o|ha|hi|fu|he|ho|ka|ki|ku|ke|ko|ma|mi|mu|me|mo|sa|shi|su|se|so|ya||yu||yo|ta|chi|tsu|te|to|ra|ri|ru|re|ro|na|ni|nu|ne|no|wa||wo||n|ABC|Sym|OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.005",
+  "sig": "43cf62e42154af2d3823",
+  "en": "Next",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.014",
+  "sig": "a0e3b7bb5a0be3c282b1",
+  "en": "Results",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.022",
+  "sig": "03ace30cf56bb795243c",
+  "en": "Defeated|Fame|Time|Bond|Total KOs|KOs",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.046",
+  "sig": "e8601ffdfb22ac8c5121",
+  "en": " ",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.047",
+  "sig": "07604a5d78d9adcb08eb",
+  "en": "Mission Failed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.048",
+  "sig": "9f4c6ce2334e7e5a86a5",
+  "en": "Mission Clear",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.049",
+  "sig": "632aabdf05b9e759611c",
+  "en": "Mission Aborted",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.055",
+  "sig": "aa31813e3a463149308a",
+  "en": "Stat Gains",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.063",
+  "sig": "cbc773ea56a1132253c0",
+  "en": "New Skills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.071",
+  "sig": "88af007588e1244ebade",
+  "en": "New Schools",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.080",
+  "sig": "a467708b88f0344d61be",
+  "en": "Items Found",
+  "status": "reviewed"
+ },
+ {
+  "id": "T970.090",
+  "sig": "8fb1630b9c58bab0e961",
+  "en": "Unlocks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.000",
+  "sig": "96a31745c742dada2aa9",
+  "en": "Red Team Wins",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.001",
+  "sig": "7808291fd9cc2ce2c976",
+  "en": "Defeat",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.002",
+  "sig": "8921b4006e7c68278ce3",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.003",
+  "sig": "d64e2182c19ab838e44f",
+  "en": "Mission Start",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.004",
+  "sig": "48870cedcfff28e83837",
+  "en": "Mission Complete",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.012",
+  "sig": "285e35f78f7d02e8ac7f",
+  "en": "Battle Start",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.013",
+  "sig": "ed92ee3ee7674284f252",
+  "en": "You Died",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.014",
+  "sig": "67c72d8866a73cd3ab4e",
+  "en": "Mission Failed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.015",
+  "sig": "746acfbdbaca5c17614c",
+  "en": "White Team Wins",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.016",
+  "sig": "82a5f2a1071ae213384d",
+  "en": "Victory",
+  "status": "reviewed"
+ },
+ {
+  "id": "T973.017",
+  "sig": "d23f92cd7d7f5449c645",
+  "en": "Mission Aborted",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.004",
+  "sig": "ecbbe13df0f449d43d2f",
+  "en": "Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.004",
+  "sig": "ecbbe13df0f449d43d2f",
+  "en": "Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T986.004",
+  "sig": "ecbbe13df0f449d43d2f",
+  "en": "Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.000",
+  "sig": "ecbbe13df0f449d43d2f",
+  "en": "Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.001",
+  "sig": "3fff148c8d99de4b6c30",
+  "en": "Shinagawa",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.002",
+  "sig": "1a013e410ac6127c8e4b",
+  "en": "Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.003",
+  "sig": "963b664241fd6a903fa7",
+  "en": "Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.004",
+  "sig": "e8023f89caf1acc13c15",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.005",
+  "sig": "3274f507f3deb7134025",
+  "en": "Musashi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.006",
+  "sig": "354a9a87bc0c75b18635",
+  "en": "Omi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.007",
+  "sig": "2fc5d9f780fe59d0c3d6",
+  "en": "Osaka",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.008",
+  "sig": "a6168c0e5119ee20c9ab",
+  "en": "Aizu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.009",
+  "sig": "48cd54733522546a6ed6",
+  "en": "Tosa",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1149.010",
+  "sig": "e140909ab70ec4a31dad",
+  "en": "Mito",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.000",
+  "sig": "d14f7c8bb0f24624b6ef",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.000",
+  "sig": "1ac6c372906aea53a69d",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.000",
+  "sig": "18e79594c80646e0e4bd",
+  "en": "New Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.001",
+  "sig": "d31416079dc553226656",
+  "en": "New Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.001",
+  "sig": "b745e63f9a673c6484fa",
+  "en": "New Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.001",
+  "sig": "209f67657bb278c694e0",
+  "en": "Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.002",
+  "sig": "6f59db6351269d8853cf",
+  "en": "Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.002",
+  "sig": "f91c7c5f0d7c4d5be1a6",
+  "en": "Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.002",
+  "sig": "5019d529318796c826a1",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.003",
+  "sig": "836b77177cdb31415601",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.003",
+  "sig": "f7f99eaa062ef98b53f3",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.003",
+  "sig": "32efb31eebc94c156ef8",
+  "en": "Bayonet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.004",
+  "sig": "59ff0c7c58f7a1c5aabc",
+  "en": "Bayonet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.004",
+  "sig": "2fc5ff84236a98beaa51",
+  "en": "Bayonet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.004",
+  "sig": "474d954f41763c2043b4",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.005",
+  "sig": "a56cd3cbe4f22283bde1",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.005",
+  "sig": "163918e6e13711b9117b",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.005",
+  "sig": "d13adcf89eaced2ba1ba",
+  "en": "Kobusho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.006",
+  "sig": "7470de740e499b9e5b54",
+  "en": "Kobusho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.006",
+  "sig": "9505bced3bec43b6ac83",
+  "en": "Kobusho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.006",
+  "sig": "69e8dba10134586cb63b",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.007",
+  "sig": "d65470d8f1b5e410bc25",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.007",
+  "sig": "46e420a1079d098d8e04",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.007",
+  "sig": "91f7cc225fbd65756bb5",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.008",
+  "sig": "77faa37653f25f21e618",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.008",
+  "sig": "7b50d6c2204554c20f2c",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1150.008",
+  "sig": "fc778d884d05eee897b0",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1152.009",
+  "sig": "1d45b580c8d67ac8c9f1",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1153.009",
+  "sig": "71cff79d740f830a422e",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.000",
+  "sig": "f0efc8bdb9cdd0de5a6e",
+  "en": "Drw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.001",
+  "sig": "2b698dd070d69a890165",
+  "en": "Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.002",
+  "sig": "d18850a29ac09e6aa732",
+  "en": "Spr",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.003",
+  "sig": "06ef6c7b47452be22a16",
+  "en": "Sat",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.004",
+  "sig": "64b9dc5c99471c7aa6a5",
+  "en": "Bay",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.005",
+  "sig": "d7669c31cb58506d543b",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.006",
+  "sig": "9812bc1c54f281c3dde2",
+  "en": "Kob",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.007",
+  "sig": "d383a9bfcc0de96e1b10",
+  "en": "Oth",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.008",
+  "sig": "2e2c5a8022c3a560d823",
+  "en": "Tam",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.009",
+  "sig": "2e2c5a8022c3a560d823",
+  "en": "Tam",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1151.010",
+  "sig": "60fbeb8297cdfca6ca6d",
+  "en": "Cho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1156.000",
+  "sig": "1b0b035e83fed47b2588",
+  "en": "Low",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1156.001",
+  "sig": "86bc86b5f8d119019e76",
+  "en": "Hasso",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1156.002",
+  "sig": "9b119518e8488b3df09b",
+  "en": "High",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1156.003",
+  "sig": "fe93f5414907cc7ea5b9",
+  "en": "Sheathed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1156.004",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1395.000",
+  "sig": "67c72d8866a73cd3ab4e",
+  "en": "Mission Failed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1396.000",
+  "sig": "48870cedcfff28e83837",
+  "en": "Mission Complete",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.005",
+  "sig": "43cf62e42154af2d3823",
+  "en": "Next",
+  "status": "reviewed"
+ },
+ {
+  "id": "T991.013",
+  "sig": "a0e3b7bb5a0be3c282b1",
+  "en": "Results",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1392.007",
+  "sig": "a467708b88f0344d61be",
+  "en": "Items Found",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1393.007",
+  "sig": "a467708b88f0344d61be",
+  "en": "Items Found",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.004",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.021",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.038",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.080",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.130",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.159",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.183",
+  "sig": "c4a7cc74d817b37dda7d",
+  "en": "Center",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.014",
+  "sig": "7b50d6c2204554c20f2c",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.031",
+  "sig": "7b50d6c2204554c20f2c",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.048",
+  "sig": "7b50d6c2204554c20f2c",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.079",
+  "sig": "77faa37653f25f21e618",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.129",
+  "sig": "77faa37653f25f21e618",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.158",
+  "sig": "77faa37653f25f21e618",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.182",
+  "sig": "77faa37653f25f21e618",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.101",
+  "sig": "474d954f41763c2043b4",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.334",
+  "sig": "2e2c5a8022c3a560d823",
+  "en": "Tam",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.256",
+  "sig": "32efb31eebc94c156ef8",
+  "en": "Bayonet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.257",
+  "sig": "209f67657bb278c694e0",
+  "en": "Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.258",
+  "sig": "5019d529318796c826a1",
+  "en": "Satsuma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.259",
+  "sig": "18e79594c80646e0e4bd",
+  "en": "New Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.260",
+  "sig": "474d954f41763c2043b4",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.261",
+  "sig": "d13adcf89eaced2ba1ba",
+  "en": "Kobusho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.262",
+  "sig": "fc778d884d05eee897b0",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.263",
+  "sig": "69e8dba10134586cb63b",
+  "en": "Other",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.264",
+  "sig": "91f7cc225fbd65756bb5",
+  "en": "Tama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.278",
+  "sig": "60fbeb8297cdfca6ca6d",
+  "en": "Cho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.279",
+  "sig": "2b698dd070d69a890165",
+  "en": "Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.280",
+  "sig": "d18850a29ac09e6aa732",
+  "en": "Spr",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.281",
+  "sig": "06ef6c7b47452be22a16",
+  "en": "Sat",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.282",
+  "sig": "64b9dc5c99471c7aa6a5",
+  "en": "Bay",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.283",
+  "sig": "d7669c31cb58506d543b",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.284",
+  "sig": "9812bc1c54f281c3dde2",
+  "en": "Kob",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.285",
+  "sig": "d383a9bfcc0de96e1b10",
+  "en": "Oth",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.286",
+  "sig": "2e2c5a8022c3a560d823",
+  "en": "Tam",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.287",
+  "sig": "f0efc8bdb9cdd0de5a6e",
+  "en": "Drw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.299",
+  "sig": "60fbeb8297cdfca6ca6d",
+  "en": "Cho",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.300",
+  "sig": "2b698dd070d69a890165",
+  "en": "Edo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.301",
+  "sig": "d18850a29ac09e6aa732",
+  "en": "Spr",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.302",
+  "sig": "06ef6c7b47452be22a16",
+  "en": "Sat",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.303",
+  "sig": "64b9dc5c99471c7aa6a5",
+  "en": "Bay",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.304",
+  "sig": "d7669c31cb58506d543b",
+  "en": "Itto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.305",
+  "sig": "9812bc1c54f281c3dde2",
+  "en": "Kob",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.306",
+  "sig": "d383a9bfcc0de96e1b10",
+  "en": "Oth",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.307",
+  "sig": "2e2c5a8022c3a560d823",
+  "en": "Tam",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.308",
+  "sig": "f0efc8bdb9cdd0de5a6e",
+  "en": "Drw",
+  "status": "reviewed"
+ }
+]

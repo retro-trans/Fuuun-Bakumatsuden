@@ -1,0 +1,758 @@
+{
+ "build": "0.1.55",
+ "tables": {
+  "1307": {
+   "group": "dialogue",
+   "slots": 103,
+   "active": 103,
+   "translated": 103
+  },
+  "1308": {
+   "group": "dialogue",
+   "slots": 53,
+   "active": 52,
+   "translated": 52
+  },
+  "1309": {
+   "group": "dialogue",
+   "slots": 57,
+   "active": 57,
+   "translated": 57
+  },
+  "1310": {
+   "group": "dialogue",
+   "slots": 86,
+   "active": 86,
+   "translated": 86
+  },
+  "1311": {
+   "group": "dialogue",
+   "slots": 60,
+   "active": 60,
+   "translated": 60
+  },
+  "1312": {
+   "group": "dialogue",
+   "slots": 45,
+   "active": 44,
+   "translated": 44
+  },
+  "1313": {
+   "group": "dialogue",
+   "slots": 86,
+   "active": 80,
+   "translated": 80
+  },
+  "1314": {
+   "group": "dialogue",
+   "slots": 66,
+   "active": 66,
+   "translated": 66
+  },
+  "1315": {
+   "group": "dialogue",
+   "slots": 104,
+   "active": 104,
+   "translated": 104
+  },
+  "1316": {
+   "group": "dialogue",
+   "slots": 55,
+   "active": 53,
+   "translated": 53
+  },
+  "1317": {
+   "group": "dialogue",
+   "slots": 79,
+   "active": 70,
+   "translated": 70
+  },
+  "1318": {
+   "group": "dialogue",
+   "slots": 103,
+   "active": 103,
+   "translated": 103
+  },
+  "1319": {
+   "group": "dialogue",
+   "slots": 17,
+   "active": 17,
+   "translated": 17
+  },
+  "1320": {
+   "group": "dialogue",
+   "slots": 120,
+   "active": 120,
+   "translated": 120
+  },
+  "1321": {
+   "group": "dialogue",
+   "slots": 152,
+   "active": 152,
+   "translated": 152
+  },
+  "1322": {
+   "group": "dialogue",
+   "slots": 153,
+   "active": 153,
+   "translated": 153
+  },
+  "1323": {
+   "group": "dialogue",
+   "slots": 135,
+   "active": 135,
+   "translated": 135
+  },
+  "1324": {
+   "group": "dialogue",
+   "slots": 206,
+   "active": 206,
+   "translated": 206
+  },
+  "1325": {
+   "group": "dialogue",
+   "slots": 195,
+   "active": 195,
+   "translated": 195
+  },
+  "1326": {
+   "group": "dialogue",
+   "slots": 48,
+   "active": 48,
+   "translated": 48
+  },
+  "1327": {
+   "group": "dialogue",
+   "slots": 203,
+   "active": 203,
+   "translated": 203
+  },
+  "1328": {
+   "group": "dialogue",
+   "slots": 148,
+   "active": 148,
+   "translated": 148
+  },
+  "1329": {
+   "group": "dialogue",
+   "slots": 190,
+   "active": 190,
+   "translated": 190
+  },
+  "1330": {
+   "group": "dialogue",
+   "slots": 171,
+   "active": 171,
+   "translated": 171
+  },
+  "1331": {
+   "group": "dialogue",
+   "slots": 191,
+   "active": 191,
+   "translated": 191
+  },
+  "1332": {
+   "group": "dialogue",
+   "slots": 134,
+   "active": 134,
+   "translated": 134
+  },
+  "1333": {
+   "group": "dialogue",
+   "slots": 411,
+   "active": 409,
+   "translated": 409
+  },
+  "1334": {
+   "group": "dialogue",
+   "slots": 19,
+   "active": 19,
+   "translated": 19
+  },
+  "1432": {
+   "group": "equipment",
+   "slots": 71,
+   "active": 70,
+   "translated": 70
+  },
+  "1433": {
+   "group": "history",
+   "slots": 117,
+   "active": 73,
+   "translated": 73
+  },
+  "1434": {
+   "group": "biographies",
+   "slots": 912,
+   "active": 356,
+   "translated": 356
+  },
+  "1435": {
+   "group": "help",
+   "slots": 144,
+   "active": 45,
+   "translated": 45
+  },
+  "1436": {
+   "group": "missions",
+   "slots": 628,
+   "active": 313,
+   "translated": 313
+  },
+  "1437": {
+   "group": "recruitment",
+   "slots": 248,
+   "active": 248,
+   "translated": 248
+  },
+  "1438": {
+   "group": "narration",
+   "slots": 102,
+   "active": 95,
+   "translated": 95
+  }
+ },
+ "elf_message_slots": 5193,
+ "elf_messages": {
+  "pending": 1453,
+  "numeric test line": 1920
+ },
+ "target_plates": {
+  "rows": 169,
+  "names": 139,
+  "affiliations": 27,
+  "by_member": {
+   "1383": 28,
+   "1388": 6,
+   "1384": 38,
+   "1391": 42,
+   "1389": 3,
+   "1390": 19,
+   "1385": 4,
+   "1386": 23,
+   "1387": 6
+  },
+  "source": "Reuses speaker and affiliation records"
+ },
+ "speaker_labels": 224,
+ "battle_affiliations": 32,
+ "message_status_definitions": {
+  "pending": "Source candidates including translated messages",
+  "numeric test line": "1,869 number sentences formatted as No.NNNN, 51 bare IDs unchanged. Trigger unknown."
+ },
+ "message_ranges": [
+  {
+   "first": 0,
+   "last": 239,
+   "base": "M33EA10",
+   "null": 26,
+   "numeric": 0,
+   "translated": 214,
+   "remaining": 0
+  },
+  {
+   "first": 10000,
+   "last": 10192,
+   "base": "M343830",
+   "null": 0,
+   "numeric": 0,
+   "translated": 193,
+   "remaining": 0
+  },
+  {
+   "first": 1200,
+   "last": 1299,
+   "base": "M33EDD0",
+   "null": 0,
+   "numeric": 76,
+   "translated": 24,
+   "remaining": 0
+  },
+  {
+   "first": 1500,
+   "last": 1599,
+   "base": "M33EF60",
+   "null": 0,
+   "numeric": 71,
+   "translated": 29,
+   "remaining": 0
+  },
+  {
+   "first": 1800,
+   "last": 1899,
+   "base": "M33F0F0",
+   "null": 0,
+   "numeric": 64,
+   "translated": 36,
+   "remaining": 0
+  },
+  {
+   "first": 2100,
+   "last": 2199,
+   "base": "M33F280",
+   "null": 0,
+   "numeric": 78,
+   "translated": 22,
+   "remaining": 0
+  },
+  {
+   "first": 2400,
+   "last": 2499,
+   "base": "M33F410",
+   "null": 0,
+   "numeric": 66,
+   "translated": 34,
+   "remaining": 0
+  },
+  {
+   "first": 2700,
+   "last": 2799,
+   "base": "M33F5A0",
+   "null": 0,
+   "numeric": 66,
+   "translated": 34,
+   "remaining": 0
+  },
+  {
+   "first": 3000,
+   "last": 3099,
+   "base": "M33F730",
+   "null": 0,
+   "numeric": 51,
+   "translated": 49,
+   "remaining": 0
+  },
+  {
+   "first": 3300,
+   "last": 3399,
+   "base": "M33F8C0",
+   "null": 0,
+   "numeric": 58,
+   "translated": 42,
+   "remaining": 0
+  },
+  {
+   "first": 3600,
+   "last": 3699,
+   "base": "M33FA50",
+   "null": 0,
+   "numeric": 76,
+   "translated": 24,
+   "remaining": 0
+  },
+  {
+   "first": 3900,
+   "last": 3999,
+   "base": "M33FBE0",
+   "null": 0,
+   "numeric": 77,
+   "translated": 23,
+   "remaining": 0
+  },
+  {
+   "first": 4200,
+   "last": 4299,
+   "base": "M33FD70",
+   "null": 0,
+   "numeric": 67,
+   "translated": 33,
+   "remaining": 0
+  },
+  {
+   "first": 4500,
+   "last": 4599,
+   "base": "M33FF00",
+   "null": 0,
+   "numeric": 64,
+   "translated": 36,
+   "remaining": 0
+  },
+  {
+   "first": 4600,
+   "last": 4699,
+   "base": "M340090",
+   "null": 0,
+   "numeric": 75,
+   "translated": 25,
+   "remaining": 0
+  },
+  {
+   "first": 4700,
+   "last": 4799,
+   "base": "M340220",
+   "null": 0,
+   "numeric": 90,
+   "translated": 10,
+   "remaining": 0
+  },
+  {
+   "first": 4800,
+   "last": 4899,
+   "base": "M3403B0",
+   "null": 0,
+   "numeric": 82,
+   "translated": 18,
+   "remaining": 0
+  },
+  {
+   "first": 4900,
+   "last": 4999,
+   "base": "M340540",
+   "null": 0,
+   "numeric": 73,
+   "translated": 27,
+   "remaining": 0
+  },
+  {
+   "first": 5000,
+   "last": 5099,
+   "base": "M3406D0",
+   "null": 0,
+   "numeric": 79,
+   "translated": 21,
+   "remaining": 0
+  },
+  {
+   "first": 5100,
+   "last": 5199,
+   "base": "M340860",
+   "null": 0,
+   "numeric": 87,
+   "translated": 13,
+   "remaining": 0
+  },
+  {
+   "first": 5200,
+   "last": 5299,
+   "base": "M3409F0",
+   "null": 0,
+   "numeric": 82,
+   "translated": 18,
+   "remaining": 0
+  },
+  {
+   "first": 5300,
+   "last": 5399,
+   "base": "M340B80",
+   "null": 0,
+   "numeric": 78,
+   "translated": 22,
+   "remaining": 0
+  },
+  {
+   "first": 5400,
+   "last": 5499,
+   "base": "M340D10",
+   "null": 0,
+   "numeric": 64,
+   "translated": 36,
+   "remaining": 0
+  },
+  {
+   "first": 5500,
+   "last": 5599,
+   "base": "M340EA0",
+   "null": 0,
+   "numeric": 88,
+   "translated": 12,
+   "remaining": 0
+  },
+  {
+   "first": 5600,
+   "last": 5699,
+   "base": "M341030",
+   "null": 0,
+   "numeric": 83,
+   "translated": 17,
+   "remaining": 0
+  },
+  {
+   "first": 5700,
+   "last": 5799,
+   "base": "M3411C0",
+   "null": 0,
+   "numeric": 79,
+   "translated": 21,
+   "remaining": 0
+  },
+  {
+   "first": 5800,
+   "last": 5899,
+   "base": "M341350",
+   "null": 0,
+   "numeric": 51,
+   "translated": 49,
+   "remaining": 0
+  },
+  {
+   "first": 5900,
+   "last": 5999,
+   "base": "M3414E0",
+   "null": 0,
+   "numeric": 95,
+   "translated": 5,
+   "remaining": 0
+  },
+  {
+   "first": 1000,
+   "last": 1180,
+   "base": "M341670",
+   "null": 164,
+   "numeric": 0,
+   "translated": 17,
+   "remaining": 0
+  },
+  {
+   "first": 1300,
+   "last": 1460,
+   "base": "M341950",
+   "null": 135,
+   "numeric": 0,
+   "translated": 26,
+   "remaining": 0
+  },
+  {
+   "first": 1600,
+   "last": 1770,
+   "base": "M341BE0",
+   "null": 143,
+   "numeric": 0,
+   "translated": 28,
+   "remaining": 0
+  },
+  {
+   "first": 1900,
+   "last": 2045,
+   "base": "M341E90",
+   "null": 127,
+   "numeric": 0,
+   "translated": 19,
+   "remaining": 0
+  },
+  {
+   "first": 2200,
+   "last": 2395,
+   "base": "M3420E0",
+   "null": 170,
+   "numeric": 0,
+   "translated": 26,
+   "remaining": 0
+  },
+  {
+   "first": 2500,
+   "last": 2665,
+   "base": "M3423F0",
+   "null": 142,
+   "numeric": 0,
+   "translated": 24,
+   "remaining": 0
+  },
+  {
+   "first": 2800,
+   "last": 2970,
+   "base": "M342690",
+   "null": 151,
+   "numeric": 0,
+   "translated": 20,
+   "remaining": 0
+  },
+  {
+   "first": 3100,
+   "last": 3280,
+   "base": "M342940",
+   "null": 159,
+   "numeric": 0,
+   "translated": 22,
+   "remaining": 0
+  },
+  {
+   "first": 3400,
+   "last": 3590,
+   "base": "M342C20",
+   "null": 159,
+   "numeric": 0,
+   "translated": 32,
+   "remaining": 0
+  },
+  {
+   "first": 3700,
+   "last": 3875,
+   "base": "M342F20",
+   "null": 142,
+   "numeric": 0,
+   "translated": 34,
+   "remaining": 0
+  },
+  {
+   "first": 4000,
+   "last": 4175,
+   "base": "M3431E0",
+   "null": 148,
+   "numeric": 0,
+   "translated": 28,
+   "remaining": 0
+  },
+  {
+   "first": 4300,
+   "last": 4450,
+   "base": "M3434A0",
+   "null": 134,
+   "numeric": 0,
+   "translated": 17,
+   "remaining": 0
+  },
+  {
+   "first": 501,
+   "last": 573,
+   "base": "M343700",
+   "null": 0,
+   "numeric": 0,
+   "translated": 73,
+   "remaining": 0
+  }
+ ],
+ "message_alignment_slots": 20,
+ "messages_remaining": 0,
+ "table_rows_remaining": 0,
+ "retained_in_remaining": {},
+ "pictures_by_group": {
+  "character illustrations": {
+   "original": 12
+  },
+  "equipment icons": {
+   "original": 140
+  },
+  "equipment illustrations": {
+   "original": 70
+  },
+  "event images and effects": {
+   "original": 191,
+   "translated": 73
+  },
+  "glyphs": {
+   "original": 1
+  },
+  "location previews": {
+   "original": 110
+  },
+  "logo or faction emblem": {
+   "original": 4
+  },
+  "maps": {
+   "original": 50,
+   "translated": 8
+  },
+  "menus, HUD and effects": {
+   "translated": 864,
+   "original": 1891
+  },
+  "models, clothing and effects": {
+   "original": 2956
+  },
+  "movie thumbnails": {
+   "original": 25,
+   "translated": 8
+  },
+  "portraits": {
+   "original": 147
+  },
+  "portraits, scenery and props": {
+   "original": 222,
+   "translated": 11
+  },
+  "scenery, signs and objects": {
+   "original": 8239
+  },
+  "title cards and backgrounds": {
+   "translated": 112,
+   "original": 56
+  }
+ },
+ "original_picture_policy": "Unedited images include ornamental Japanese, emblems, logos, background writing and source fonts. See docs/asset_review.md.",
+ "null_message_slots": 1820,
+ "ui": 2105,
+ "other_elf_candidates": 844,
+ "candidate_classification": {
+  "instruction bytes": 106,
+  "apparent binary data, retain for audit": 68,
+  "translated move with leading binary data": 56,
+  "original name fields and readings": 600,
+  "player substitution markers": 2,
+  "original ranking names": 10,
+  "inside translated date slot": 1,
+  "memory card icon title": 1
+ },
+ "pictures": 15190,
+ "movie_cues": {
+  "J_J_C": 21,
+  "J_J_K": 16,
+  "J_J_T": 20,
+  "J_J_H": 14,
+  "J_T_0": 25,
+  "J_S_0": 32,
+  "J_T_1": 17,
+  "J_S_1": 17,
+  "J_T_2": 16,
+  "J_S_2": 13,
+  "J_T_3": 23,
+  "J_S_3": 15,
+  "J_T_4": 19,
+  "J_S_4": 16,
+  "J_T_5": 17,
+  "J_S_5": 24,
+  "J_T_6": 15,
+  "J_S_6": 21,
+  "E01": 2,
+  "E02": 1,
+  "E04": 2,
+  "E06": 1,
+  "E07": 5,
+  "E11": 6,
+  "E13": 2,
+  "E14": 8,
+  "SROLL": 53
+ },
+ "movies": [
+  "MOV/MV1/E01.PSS",
+  "MOV/MV1/E02.PSS",
+  "MOV/MV1/E03.PSS",
+  "MOV/MV1/E04.PSS",
+  "MOV/MV1/E05.PSS",
+  "MOV/MV1/E06.PSS",
+  "MOV/MV1/E07.PSS",
+  "MOV/MV1/E08.PSS",
+  "MOV/MV1/E09.PSS",
+  "MOV/MV1/E10.PSS",
+  "MOV/MV1/E11.PSS",
+  "MOV/MV1/E12.PSS",
+  "MOV/MV1/E13.PSS",
+  "MOV/MV1/E14.PSS",
+  "MOV/MV1/OP.PSS",
+  "MOV/MV1/SROLL.PSS",
+  "MOV/MV2/J_J_C.PSS",
+  "MOV/MV2/J_J_H.PSS",
+  "MOV/MV2/J_J_K.PSS",
+  "MOV/MV2/J_J_T.PSS",
+  "MOV/MV2/J_S_0.PSS",
+  "MOV/MV2/J_S_1.PSS",
+  "MOV/MV2/J_S_2.PSS",
+  "MOV/MV2/J_S_3.PSS",
+  "MOV/MV2/J_S_4.PSS",
+  "MOV/MV2/J_S_5.PSS",
+  "MOV/MV2/J_S_6.PSS",
+  "MOV/MV2/J_T_0.PSS",
+  "MOV/MV2/J_T_1.PSS",
+  "MOV/MV2/J_T_2.PSS",
+  "MOV/MV2/J_T_3.PSS",
+  "MOV/MV2/J_T_4.PSS",
+  "MOV/MV2/J_T_5.PSS",
+  "MOV/MV2/J_T_6.PSS"
+ ],
+ "translated": {
+  "T": 1076,
+  "E": 2105,
+  "M": 1453,
+  "D": 4569,
+  "V": 421
+ }
+}

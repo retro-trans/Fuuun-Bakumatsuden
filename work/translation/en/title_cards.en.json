@@ -1,0 +1,692 @@
+[
+ {
+  "id": "T1482.000",
+  "sig": "82aba99591066c4704e6",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1483.000",
+  "sig": "47a22b387d100c01412f",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1484.000",
+  "sig": "a08d3eb4151c89a84105",
+  "en": "The Fencing Meet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1485.000",
+  "sig": "51dc730af2e8868f21eb",
+  "en": "The Fencing Meet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1486.000",
+  "sig": "1c6f385f51c68a2bd69b",
+  "en": "Burning the Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1487.000",
+  "sig": "19f2a72ac1ff3129406e",
+  "en": "Burning the Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1488.000",
+  "sig": "e9c30492ec64fcc5b749",
+  "en": "Burning the Yamatoya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1489.000",
+  "sig": "876898fb8a78f3192919",
+  "en": "Burning the Yamatoya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1490.000",
+  "sig": "cfccb4ccb32ee6c44566",
+  "en": "Escape from Yoshidaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1491.000",
+  "sig": "3c3710c2a0718eebf2df",
+  "en": "Escape from Yoshidaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1492.000",
+  "sig": "460620c3c81964fd36d5",
+  "en": "Escape from Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1493.000",
+  "sig": "251cf56ec7aa7c5c6371",
+  "en": "Escape from Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1494.000",
+  "sig": "5aea31f7dd6bf291706a",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1495.000",
+  "sig": "af428f0b6321bc291878",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1496.000",
+  "sig": "d33759a593805af87f8f",
+  "en": "The Omiya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1497.000",
+  "sig": "644fe0835ffd05321338",
+  "en": "The Omiya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1498.000",
+  "sig": "a8b65066a0523ffee0d3",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1499.000",
+  "sig": "f3091124084c6000119f",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1500.000",
+  "sig": "0800b2c08c0460b64666",
+  "en": "The Great Bonfire",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1501.000",
+  "sig": "cac87272148ae6d44ff3",
+  "en": "The Great Bonfire",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1502.000",
+  "sig": "3d4988677184587844be",
+  "en": "Osaka Sumo Brawl",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1503.000",
+  "sig": "bf79674474b3ea5ba3cc",
+  "en": "Osaka Sumo Brawl",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1504.000",
+  "sig": "d53986a0584460cc8257",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1505.000",
+  "sig": "bd88e3e1bcbd5bcdfd75",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1506.000",
+  "sig": "5bf2aea042536d4cd715",
+  "en": "Killing Sakuma Shozan",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1507.000",
+  "sig": "ebeac0ae0d67d5d1f45e",
+  "en": "Killing Sakuma Shozan",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1508.000",
+  "sig": "ac3940c0e8066ae48fea",
+  "en": "Killing Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1509.000",
+  "sig": "10b1d4bcbc1b5efe39b9",
+  "en": "Killing Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1510.000",
+  "sig": "ca43c81e0d51f44facb1",
+  "en": "Killing Kiyokawa Hachiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1511.000",
+  "sig": "e42f09aadac52a4bb389",
+  "en": "Killing Kiyokawa Hachiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1512.000",
+  "sig": "1cf0b3439c346c07f368",
+  "en": "Killing Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1513.000",
+  "sig": "f5b54474612a4f5f0614",
+  "en": "Killing Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1514.000",
+  "sig": "80baddc462a320882d31",
+  "en": "Capturing Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1515.000",
+  "sig": "dadeefd1652103b1e47d",
+  "en": "Capturing Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1516.000",
+  "sig": "d7264562669e719619fa",
+  "en": "Guarding Katsu Kaishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1517.000",
+  "sig": "a421150ad2f540a43611",
+  "en": "Guarding Katsu Kaishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1518.000",
+  "sig": "a401726092994ec58b29",
+  "en": "The Choshu Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1519.000",
+  "sig": "9b9c183202b69c913af8",
+  "en": "The Choshu Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1520.000",
+  "sig": "9afa1134433b54b0738d",
+  "en": "Satsuma-Choshu Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1521.000",
+  "sig": "b6920133c7d1ea11ec9b",
+  "en": "Satsuma-Choshu Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1522.000",
+  "sig": "258f71caac39ed57944b",
+  "en": "Showdown",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1523.000",
+  "sig": "21dfa8245e162f6185cf",
+  "en": "Showdown",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1524.000",
+  "sig": "5241ec2c404af200af99",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1525.000",
+  "sig": "b15f1c20b9ce26d857f9",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1526.000",
+  "sig": "9234f23f3e465f6778a0",
+  "en": "A Chance Meeting",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1527.000",
+  "sig": "132bc6eab27e476bd985",
+  "en": "A Chance Meeting",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1528.000",
+  "sig": "8941a23d87a7596ee0e7",
+  "en": "Melee",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1529.000",
+  "sig": "28374430960642cda0a5",
+  "en": "Melee",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1530.000",
+  "sig": "1b7da75448514e95c9d5",
+  "en": "Secret Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1531.000",
+  "sig": "06732d85081c23c70a62",
+  "en": "Secret Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1532.000",
+  "sig": "9ec51f67bdad4edd09a8",
+  "en": "Ambush",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1533.000",
+  "sig": "fd7430fa61f5dbbe0c00",
+  "en": "Ambush",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1534.000",
+  "sig": "7af5055d6e0f638718fd",
+  "en": "Parting",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1535.000",
+  "sig": "d8f2d4440c4552583aae",
+  "en": "Parting",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1536.000",
+  "sig": "e0115307dfef292d79ea",
+  "en": "Winds of Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1537.000",
+  "sig": "32fe8d314d14f32783bb",
+  "en": "Winds of Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1538.000",
+  "sig": "5522fa341eae6ba8e9bd",
+  "en": "Burning Ambition",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1539.000",
+  "sig": "e245f7bea2f73a45b9f9",
+  "en": "Burning Ambition",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1540.000",
+  "sig": "a8a08af097c6f327c02b",
+  "en": "A Pledge of Sincerity",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1541.000",
+  "sig": "b0a0ee53ff35bfaef634",
+  "en": "A Pledge of Sincerity",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1542.000",
+  "sig": "8342e213b6bd26f9d26f",
+  "en": "Signs of a Storm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1543.000",
+  "sig": "6fdac9b63f9d17019d21",
+  "en": "Signs of a Storm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1544.000",
+  "sig": "e18b369e60d4c5d40be0",
+  "en": "A Breach of the Code",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1545.000",
+  "sig": "5f465cccffa7bc98921c",
+  "en": "A Breach of the Code",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1546.000",
+  "sig": "fc3fada3a70751abb179",
+  "en": "Sword of Loyalty",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1547.000",
+  "sig": "746a103e9c6a07826813",
+  "en": "Sword of Loyalty",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1548.000",
+  "sig": "64199814466065ca6d7b",
+  "en": "Kyoto Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1549.000",
+  "sig": "dd2f2c8e57d0e0bc54fe",
+  "en": "Kyoto Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1550.000",
+  "sig": "c4f7fd85d7933ff4b186",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1551.000",
+  "sig": "6ab79b6f611dde793b9f",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1552.000",
+  "sig": "c48de4468428da0fe0bf",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1553.000",
+  "sig": "963e5274204b90b1b5d7",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1554.000",
+  "sig": "dd43b1a8f7487ea43603",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1555.000",
+  "sig": "0f7d05f0da509afffca0",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1556.000",
+  "sig": "cea697bf98728c99407e",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1557.000",
+  "sig": "729064cfab0d8e267907",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1558.000",
+  "sig": "08e96cf30100c1f3f179",
+  "en": "Battle of Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1559.000",
+  "sig": "7295128a637c5b0aa7b5",
+  "en": "Battle of Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1560.000",
+  "sig": "9be54604e491b3ac19fb",
+  "en": "Pursuit on Mount Tenno",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1561.000",
+  "sig": "44e814cfcab6e4f31562",
+  "en": "Pursuit on Mount Tenno",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1562.000",
+  "sig": "ee68b174031e5a50833e",
+  "en": "Uprising at Kozanji",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1563.000",
+  "sig": "2df16e3c46c29ef35050",
+  "en": "Uprising at Kozanji",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1564.000",
+  "sig": "d1a4ae1243d6f892425f",
+  "en": "First Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1565.000",
+  "sig": "56ea5c35c60de3c7c7bf",
+  "en": "First Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1417.000",
+  "sig": "5b88193a4ac81797953b",
+  "en": "The Sakuradamon Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1417.002",
+  "sig": "87b9f1b7c4942721a03b",
+  "en": "The Sakuradamon Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1418.000",
+  "sig": "5aea31f7dd6bf291706a",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1418.002",
+  "sig": "af428f0b6321bc291878",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1419.000",
+  "sig": "a8b65066a0523ffee0d3",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1419.002",
+  "sig": "f3091124084c6000119f",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1420.000",
+  "sig": "d53986a0584460cc8257",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1420.002",
+  "sig": "bd88e3e1bcbd5bcdfd75",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1421.000",
+  "sig": "c48de4468428da0fe0bf",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1421.002",
+  "sig": "963e5274204b90b1b5d7",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1422.000",
+  "sig": "08e96cf30100c1f3f179",
+  "en": "Battle of Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1422.002",
+  "sig": "7295128a637c5b0aa7b5",
+  "en": "Battle of Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1423.000",
+  "sig": "9afa1134433b54b0738d",
+  "en": "Satsuma-Choshu Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1423.002",
+  "sig": "b6920133c7d1ea11ec9b",
+  "en": "Satsuma-Choshu Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1424.000",
+  "sig": "c4f7fd85d7933ff4b186",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1424.002",
+  "sig": "6ab79b6f611dde793b9f",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1425.000",
+  "sig": "dd43b1a8f7487ea43603",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1425.002",
+  "sig": "0f7d05f0da509afffca0",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1426.000",
+  "sig": "fea40bd15ba32955e4a1",
+  "en": "The Roshigumi Form",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1426.002",
+  "sig": "c7cf22ca6ea44327df85",
+  "en": "The Roshigumi Form",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1427.000",
+  "sig": "ac3940c0e8066ae48fea",
+  "en": "Killing Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1427.002",
+  "sig": "10b1d4bcbc1b5efe39b9",
+  "en": "Killing Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1428.000",
+  "sig": "80baddc462a320882d31",
+  "en": "Capturing Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1428.002",
+  "sig": "dadeefd1652103b1e47d",
+  "en": "Capturing Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1429.000",
+  "sig": "9d8e5efeabe023f08bf9",
+  "en": "The Aburanokoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1429.002",
+  "sig": "f71a41ef43d16edb74fd",
+  "en": "The Aburanokoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1430.000",
+  "sig": "cea697bf98728c99407e",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1430.002",
+  "sig": "729064cfab0d8e267907",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T992.003",
+  "sig": "47a22b387d100c01412f",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T992.004",
+  "sig": "82aba99591066c4704e6",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T992.005",
+  "sig": "5b32a53b8fdd0d54e2fe",
+  "en": "Next|Back",
+  "status": "reviewed"
+ }
+]

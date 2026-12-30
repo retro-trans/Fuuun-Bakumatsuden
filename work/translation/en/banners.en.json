@@ -1,0 +1,542 @@
+[
+ {
+  "id": "T1002.000",
+  "sig": "ba30a7fa7d6d03054e99",
+  "en": "Sand Ripples",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1002.002",
+  "sig": "5dad88dd12f6f1a78fdb",
+  "en": "Grass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1003.000",
+  "sig": "8b0cd20a47eaa5b59b40",
+  "en": "Fleeting Grace",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1003.002",
+  "sig": "5dad88dd12f6f1a78fdb",
+  "en": "Grass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1004.000",
+  "sig": "f8434e59021608230f50",
+  "en": "Sandstorm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1004.002",
+  "sig": "5dad88dd12f6f1a78fdb",
+  "en": "Grass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1005.000",
+  "sig": "494355bf335fec2848e4",
+  "en": "Skull Split",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1005.002",
+  "sig": "cc420d43fbfbece9637a",
+  "en": "Dragons",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1006.000",
+  "sig": "df2325a74b2f317142c7",
+  "en": "Fire Cart",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1006.002",
+  "sig": "db00a135a3ce82e9b503",
+  "en": "Mountain",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1007.000",
+  "sig": "34062b76e4b56797c573",
+  "en": "Sentinel",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1007.002",
+  "sig": "db00a135a3ce82e9b503",
+  "en": "Mountain",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1008.000",
+  "sig": "6f458e1076820698f9a2",
+  "en": "Branding Iron",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1009.000",
+  "sig": "1c3de2164d8296f2b997",
+  "en": "Inverted Skewer",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1010.000",
+  "sig": "50a7ab9fb4c03dd1a489",
+  "en": "Flood",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1010.002",
+  "sig": "f1f6c6cb9ac1ca54290a",
+  "en": "Surround",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1011.000",
+  "sig": "1d4ab4f23e7b244312d8",
+  "en": "Mist",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1011.002",
+  "sig": "f1f6c6cb9ac1ca54290a",
+  "en": "Surround",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1012.000",
+  "sig": "c37d56051ca4eda25b6e",
+  "en": "Demon Host",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1012.002",
+  "sig": "f1f6c6cb9ac1ca54290a",
+  "en": "Surround",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1013.000",
+  "sig": "544b4cb7b0883e0766b9",
+  "en": "Fang Frenzy",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1014.000",
+  "sig": "bc473569100335b3c5d9",
+  "en": "Petal Thrust Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1015.000",
+  "sig": "80f78946ebfba04ca4c0",
+  "en": "Sleeping Ox Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1016.000",
+  "sig": "29a6bb2b84cd5fce3225",
+  "en": "Azure Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1017.000",
+  "sig": "c81f1d0ae8536d6dd988",
+  "en": "Vanguard Dust",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1018.000",
+  "sig": "55bde5b7c0ffe5f73540",
+  "en": "Capture Successful",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1019.000",
+  "sig": "335534abe32934e7aa17",
+  "en": "Capture Failed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1020.000",
+  "sig": "634fd5bef1f0bcccc2ff",
+  "en": "Forbidden Hook Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1021.000",
+  "sig": "4c3b1badeeceae95a75c",
+  "en": "Red Light in Darkness",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1022.000",
+  "sig": "5530291607ca4ea774f9",
+  "en": "Hare Slayer",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1023.000",
+  "sig": "55bde5b7c0ffe5f73540",
+  "en": "Capture Successful",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1024.000",
+  "sig": "335534abe32934e7aa17",
+  "en": "Capture Failed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1025.000",
+  "sig": "64553ca9ba72391d6f5e",
+  "en": "Tree Feller",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1025.002",
+  "sig": "5dad88dd12f6f1a78fdb",
+  "en": "Grass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1026.000",
+  "sig": "64553ca9ba72391d6f5e",
+  "en": "Tree Feller",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1026.002",
+  "sig": "5dad88dd12f6f1a78fdb",
+  "en": "Grass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1027.000",
+  "sig": "118ba6c7d4ebc816f392",
+  "en": "Blade Lock",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1027.002",
+  "sig": "5dad88dd12f6f1a78fdb",
+  "en": "Grass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1028.000",
+  "sig": "118ba6c7d4ebc816f392",
+  "en": "Blade Lock",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1028.002",
+  "sig": "cc420d43fbfbece9637a",
+  "en": "Dragons",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1029.000",
+  "sig": "8b6c0687a23cb6a8a097",
+  "en": "Mad Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1029.002",
+  "sig": "db00a135a3ce82e9b503",
+  "en": "Mountain",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1030.000",
+  "sig": "caa9547beb769d1e4d49",
+  "en": "Two Rats",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1030.002",
+  "sig": "f1f6c6cb9ac1ca54290a",
+  "en": "Surround",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1031.000",
+  "sig": "ecdd2817b7e8be03bb1f",
+  "en": "Three Rats",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1031.002",
+  "sig": "f1f6c6cb9ac1ca54290a",
+  "en": "Surround",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1032.000",
+  "sig": "268ea40051b989b28bba",
+  "en": "Four Rats",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1032.002",
+  "sig": "f1f6c6cb9ac1ca54290a",
+  "en": "Surround",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1033.000",
+  "sig": "2472440655fc6e3544a6",
+  "en": "Force",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1033.002",
+  "sig": "67ad180797f6668c72f7",
+  "en": "Twin Blades",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1034.000",
+  "sig": "9bb814fa1be098c218cb",
+  "en": "Fury",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1034.002",
+  "sig": "67ad180797f6668c72f7",
+  "en": "Twin Blades",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1035.000",
+  "sig": "78a34721a2189dda101c",
+  "en": "Grief",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1035.002",
+  "sig": "67ad180797f6668c72f7",
+  "en": "Twin Blades",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1036.000",
+  "sig": "87243aebf691917e6828",
+  "en": "Firelight",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1036.002",
+  "sig": "70aca81ac6f78306eb33",
+  "en": "Surge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1037.000",
+  "sig": "fc69513b849a1a3948b2",
+  "en": "Kingfisher",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1037.002",
+  "sig": "70aca81ac6f78306eb33",
+  "en": "Surge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1038.000",
+  "sig": "b087bf2e487c2ff8543f",
+  "en": "Waterfall",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1038.002",
+  "sig": "70aca81ac6f78306eb33",
+  "en": "Surge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1039.000",
+  "sig": "ccfefe72c6320e67ad6f",
+  "en": "Unbroken Thunder",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1040.000",
+  "sig": "688d7fcc2d32c3c547cc",
+  "en": "The Abyss",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1041.000",
+  "sig": "0b375d867c12fd5156a7",
+  "en": "Yin and Yang",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1041.002",
+  "sig": "4e9c248562018b45bcd6",
+  "en": "Omens",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1042.000",
+  "sig": "4a6cf2f6cd27c9ebc96e",
+  "en": "Flying Cloud",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1042.002",
+  "sig": "4e9c248562018b45bcd6",
+  "en": "Omens",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1043.000",
+  "sig": "006c555a6461ea313327",
+  "en": "Scatter",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1043.002",
+  "sig": "4e9c248562018b45bcd6",
+  "en": "Omens",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1044.000",
+  "sig": "cddccfe88d4b75aee355",
+  "en": "Underworld - Void",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1045.000",
+  "sig": "70fae2aa218fe0e435ff",
+  "en": "Thudding Hooves",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1046.000",
+  "sig": "95ac6e9315a40d1b20f1",
+  "en": "Gut Splitter",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1047.000",
+  "sig": "2c60d1c263ed2a8fdec2",
+  "en": "Roaring Wild Cherry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1048.000",
+  "sig": "ab880d40032719ff4624",
+  "en": "Crystal Chime",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1049.000",
+  "sig": "f27754902b5f4eb070dd",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1050.000",
+  "sig": "68db0353f8afda1519a9",
+  "en": "Feather on Water",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1051.000",
+  "sig": "252ed8e13a5e63f0dfbe",
+  "en": "Drunken Wanderer",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1052.000",
+  "sig": "b8c021c3d516c7d3b757",
+  "en": "Instant",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1052.002",
+  "sig": "f8b6d44f766ffa5dcec0",
+  "en": "Lance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1053.000",
+  "sig": "2f2022958a651e844e4b",
+  "en": "Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1053.002",
+  "sig": "f8b6d44f766ffa5dcec0",
+  "en": "Lance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1054.000",
+  "sig": "888adfb13e2ca2a828d8",
+  "en": "Hazy Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1054.002",
+  "sig": "a0c2a4dc108a370053dd",
+  "en": "Pincer",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1055.000",
+  "sig": "791d50681fb36d4dafb1",
+  "en": "Blood Mist",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1055.002",
+  "sig": "a0c2a4dc108a370053dd",
+  "en": "Pincer",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1056.000",
+  "sig": "655ca1ddca2b727c3733",
+  "en": "Rime",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1056.002",
+  "sig": "f9ea273db05ca110f7c1",
+  "en": "Nine Gates",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1057.000",
+  "sig": "af4ff7e5668602446912",
+  "en": "Foghorn",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1057.002",
+  "sig": "f9ea273db05ca110f7c1",
+  "en": "Nine Gates",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1058.000",
+  "sig": "a050e7a6530474763023",
+  "en": "Fog Bell",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1058.002",
+  "sig": "f9ea273db05ca110f7c1",
+  "en": "Nine Gates",
+  "status": "reviewed"
+ }
+]

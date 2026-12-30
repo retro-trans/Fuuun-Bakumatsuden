@@ -1,0 +1,3944 @@
+[
+ {
+  "id": "E2A5730",
+  "sig": "0ebb59da0ccaa5fe11a5",
+  "en": "Dummy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5748",
+  "sig": "a1e2fe0d7e75709b7536",
+  "en": "Test Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5760",
+  "sig": "ecae8d72c0f1f399506f",
+  "en": "Test Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5778",
+  "sig": "c2e7fb8c822ba5cbd43a",
+  "en": "Test Left",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5790",
+  "sig": "6ee8f2366daa02ac6d90",
+  "en": "Test Right",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A57A8",
+  "sig": "fd67b9fbc02a26d35045",
+  "en": "Test Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A57C0",
+  "sig": "8b635fe21cf2b57c4bcf",
+  "en": "Spear T Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A57D8",
+  "sig": "6725e19c949544999db0",
+  "en": "Spear T Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A57F0",
+  "sig": "0a3b8f64cec9931ce36b",
+  "en": "Spear T L",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5808",
+  "sig": "9f8a5c2b4aa0334ecdb5",
+  "en": "Spear T R",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5820",
+  "sig": "182082dafb74e7027837",
+  "en": "Spear T Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5838",
+  "sig": "c9d4c40c730b2a363fb6",
+  "en": "Blade Finish",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5850",
+  "sig": "c721f340acb33f4dbef8",
+  "en": "Spear Finish",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5868",
+  "sig": "0541dbcc52a93264fae9",
+  "en": "Gun Finish",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5880",
+  "sig": "a147ac3c6db1d96df453",
+  "en": "Dash Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5898",
+  "sig": "30cddb56347f5c1737d3",
+  "en": "Dash Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A58B0",
+  "sig": "aff084dd6fedf456fa76",
+  "en": "Dash Spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A58C8",
+  "sig": "039d0ac6b22ede8f2593",
+  "en": "Dash Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A58E0",
+  "sig": "e58a873de20cd409d2c3",
+  "en": "Rise Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A58F8",
+  "sig": "1768e9056032967ed194",
+  "en": "Rise Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5910",
+  "sig": "52ebce8114f1a331b9cb",
+  "en": "Rise Left",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5928",
+  "sig": "4624c0404f8e23f03ad3",
+  "en": "Rise Right",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5940",
+  "sig": "6134fbef3a5ba216e085",
+  "en": "Rise Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5958",
+  "sig": "8b514790f5dfdd267136",
+  "en": "Prone Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5970",
+  "sig": "33204c4fddb2af30ddac",
+  "en": "Prone Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5988",
+  "sig": "759004da95bcc3edbb8a",
+  "en": "Prone Left",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A59A0",
+  "sig": "a5c07be5367ae492e079",
+  "en": "Prone Right",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A59B8",
+  "sig": "5e97a88b8f812f2a0131",
+  "en": "Prone Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A59D0",
+  "sig": "d4b2ad7fa5379dda0477",
+  "en": "Draw Rise D",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A59E8",
+  "sig": "7e6ed520105251ba246b",
+  "en": "Draw Rise U",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A00",
+  "sig": "c092f9d9a04e62859e0d",
+  "en": "Draw Rise L",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A18",
+  "sig": "5ba6c8f962f99df71757",
+  "en": "Draw Rise R",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A30",
+  "sig": "332ff59cc7d15b588260",
+  "en": "Draw Rise T",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A48",
+  "sig": "f0ebda1cd48aae1a0816",
+  "en": "Draw Prone D",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A60",
+  "sig": "51a1f569535b9f266984",
+  "en": "Draw Prone U",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A78",
+  "sig": "2993f9d90187fd949684",
+  "en": "Draw Prone L",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5A90",
+  "sig": "60b60120b80d92177af5",
+  "en": "Draw Prone R",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5AA8",
+  "sig": "bd597ce797fee75b4e00",
+  "en": "Draw Prone T",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5AC0",
+  "sig": "84c7a3e2bc25fef3161a",
+  "en": "Spear Rise D",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5AD8",
+  "sig": "71bd563f29e71554fcc8",
+  "en": "Spear Rise U",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5AF0",
+  "sig": "775fb38f7b70dd18df0b",
+  "en": "Spear Rise L",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B08",
+  "sig": "8b1fa479bd5e6b5d59f7",
+  "en": "Spear Rise R",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B20",
+  "sig": "a6d8859e04ff5ae3d616",
+  "en": "Spear Rise T",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B38",
+  "sig": "aaeaa6de300393a3b8d0",
+  "en": "Spr Prone D",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B50",
+  "sig": "0ac60d2f349407d09478",
+  "en": "Spr Prone U",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B68",
+  "sig": "6562eafc88d85d1a424c",
+  "en": "Spr Prone L",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B80",
+  "sig": "b56a2214ad3cb3b47e26",
+  "en": "Spr Prone R",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5B98",
+  "sig": "131259269294530b2c3a",
+  "en": "Spr Prone T",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5BB0",
+  "sig": "a1f27c07b4c5315a662b",
+  "en": "Rise Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5BC8",
+  "sig": "7b21bdef6ff9a7a068cc",
+  "en": "Prone Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5BE0",
+  "sig": "06b6de44b9c05a122660",
+  "en": "Foot Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5BF8",
+  "sig": "0bad115b5d8c311aa327",
+  "en": "Old Rifle",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5C10",
+  "sig": "81edccaf6b2a8860d901",
+  "en": "New Rifle",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5C28",
+  "sig": "880e3bb31bca1d113540",
+  "en": "High Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5C40",
+  "sig": "ddecf25046386db0cdb2",
+  "en": "Low Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5C58",
+  "sig": "ba73b4e3595e8e6938f2",
+  "en": "Center Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5C70",
+  "sig": "1349a4932a96f199522d",
+  "en": "Hasso Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5C88",
+  "sig": "50e8f1d31a650649881a",
+  "en": "Draw Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5CA0",
+  "sig": "549b4eed1b0aacce0870",
+  "en": "Spear Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5CB8",
+  "sig": "4b981861ce413cc489ce",
+  "en": "Bayonet Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5CD0",
+  "sig": "c552f6bef41452888bd8",
+  "en": "Tri Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5CE8",
+  "sig": "758d5ace5f64b8715301",
+  "en": "Centipede",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D00",
+  "sig": "e2a543e02381db14a5f4",
+  "en": "May Rain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D18",
+  "sig": "2090d3f61a820f933841",
+  "en": "Phantom Leaf",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D30",
+  "sig": "0a83c86be5dce4381083",
+  "en": "White Water",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D48",
+  "sig": "689aa3270cdf7cae1e9a",
+  "en": "Swallow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D60",
+  "sig": "165f5a2d327617afaf60",
+  "en": "Tiger's Maw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D78",
+  "sig": "9010dceb230ef7d38594",
+  "en": "Still Bloom",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5D90",
+  "sig": "ac7a9b58a45fab865e96",
+  "en": "White Bolt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5DA8",
+  "sig": "afb032ce96ff3e90c8bd",
+  "en": "Cross Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5DC0",
+  "sig": "d598a909a698cff8a902",
+  "en": "Fall Split",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5DD8",
+  "sig": "ef6eaf8ea378962bef37",
+  "en": "Twin Falls",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5DF0",
+  "sig": "956d463cf29289d6b97f",
+  "en": "Immovable",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E08",
+  "sig": "5716176e61b09b1a3acb",
+  "en": "Woodpecker",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E20",
+  "sig": "a8566e7b1850e52db6c4",
+  "en": "Lone Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E38",
+  "sig": "4dc75503e4fe8210dd1e",
+  "en": "Glide Kill",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E50",
+  "sig": "3799da84e24540108a2e",
+  "en": "Hoof Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E68",
+  "sig": "6559eee7ccf7817d8237",
+  "en": "Pine Needle",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E80",
+  "sig": "b85c22a4ccb4630fe727",
+  "en": "Glide Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5E98",
+  "sig": "df46c0b5548a4d5ac524",
+  "en": "Tree Hollow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5EB0",
+  "sig": "39241db8bfb165605341",
+  "en": "High Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5EC8",
+  "sig": "2da71f98d8b8b750b7c9",
+  "en": "Maple Dance",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5EE0",
+  "sig": "c850d06b3170c70d7911",
+  "en": "Tengu Slayer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5EF8",
+  "sig": "26296d166fea6d280422",
+  "en": "Helm Split",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5F10",
+  "sig": "f2bb8441d7cc8bab717f",
+  "en": "Peak Drop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5F28",
+  "sig": "fea3bc039faa70ea40bd",
+  "en": "First Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5F40",
+  "sig": "25b509c052658a270f06",
+  "en": "Mirror Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5F58",
+  "sig": "e7ccc73e5147b16e10f7",
+  "en": "Fury",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5F70",
+  "sig": "e8e1cd559e84e0c0d15a",
+  "en": "Wind Scythe",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5F88",
+  "sig": "4e5e6ff38df582890061",
+  "en": "Flying Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5FA0",
+  "sig": "7b6881a9b6b40d4befd7",
+  "en": "Yamato Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5FB8",
+  "sig": "57dd1689cbdf6bc6dcae",
+  "en": "Carnage",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5FD0",
+  "sig": "3eac598815a4c721414d",
+  "en": "Moon Scoop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A5FE8",
+  "sig": "9037ddab4f5faeee485b",
+  "en": "Dust Scoop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6000",
+  "sig": "048520e6136b660c1008",
+  "en": "Okita Rush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6018",
+  "sig": "2a2f7443097c7ca5d758",
+  "en": "Hazy Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6030",
+  "sig": "b1af92ebf6f8bdb697ae",
+  "en": "Gale",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6048",
+  "sig": "431ecd9e95e040d88738",
+  "en": "Majesty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6060",
+  "sig": "aa631c3b8c06fb8caf36",
+  "en": "Earth Stomp",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6078",
+  "sig": "1f5d4b29f209b931fcf0",
+  "en": "Mid Test 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6090",
+  "sig": "19c3d9d19f7f4dc86bb0",
+  "en": "Mid Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A60A8",
+  "sig": "2d2461a649c42204562e",
+  "en": "Mid Test 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A60C0",
+  "sig": "b1685116d8ce07295983",
+  "en": "Mid Test 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A60D8",
+  "sig": "0a05524b735e2ec35b37",
+  "en": "Rime",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A60F0",
+  "sig": "e1fc30f221dd776a4ddb",
+  "en": "Genbu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6108",
+  "sig": "e902e2eb964083871243",
+  "en": "Sanzu Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6120",
+  "sig": "4bfa7d1cf8c774e9829d",
+  "en": "Blaze Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6138",
+  "sig": "c22006ad6bb90b498087",
+  "en": "Windmill",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6150",
+  "sig": "d02d8807e42744b51f03",
+  "en": "Blade Dance",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6168",
+  "sig": "a733da599c1f1936a61c",
+  "en": "Flying Hem",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6180",
+  "sig": "7d23d047dc05c193c524",
+  "en": "Six Paths",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6198",
+  "sig": "784ef5d41350a77de6bc",
+  "en": "Last Rites",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A61B0",
+  "sig": "f1bc4f2647695f77311a",
+  "en": "Frost Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A61C8",
+  "sig": "597700ae4c6a34390d23",
+  "en": "Hibiscus",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A61E0",
+  "sig": "e6604a04ae199e296c3b",
+  "en": "Dust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A61F8",
+  "sig": "71f874035de5ba185492",
+  "en": "Dust Bolt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6210",
+  "sig": "40064145765aed8db3ff",
+  "en": "Return Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6228",
+  "sig": "ffcd90ef67a91529d2d3",
+  "en": "Resolve",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6240",
+  "sig": "61f3530ddc446ca64628",
+  "en": "Small Wheel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6258",
+  "sig": "d68c25a314e864a4658c",
+  "en": "Low Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6270",
+  "sig": "b71b1400c94f76c1badf",
+  "en": "Low Test 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6288",
+  "sig": "4a7b1240e1d14ca30bbc",
+  "en": "Low Test 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A62A0",
+  "sig": "719f214d2d2a823b91ea",
+  "en": "Pine Blight",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A62B8",
+  "sig": "978af6e85eac16e06070",
+  "en": "Ground Rush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A62D0",
+  "sig": "45209e7fc381c29fd95c",
+  "en": "Winter Wind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A62E8",
+  "sig": "14375a26d806178db7d9",
+  "en": "Twist Blow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6300",
+  "sig": "e3d9877b189e7fa17ce3",
+  "en": "Swallow Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6318",
+  "sig": "a9cc03025f61e3658c99",
+  "en": "Flowing Wave",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6330",
+  "sig": "67d532770d417ac47bfa",
+  "en": "Wave Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6348",
+  "sig": "9447bf0d0877909b2746",
+  "en": "Grace",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6360",
+  "sig": "88e1dd159abffdeab5cd",
+  "en": "Wild Goose",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6378",
+  "sig": "2f86b02c7c8f2b4a0970",
+  "en": "Valor Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6390",
+  "sig": "98f7cdc0f4c5af225d52",
+  "en": "Twin Wings",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A63A8",
+  "sig": "de14ee44f145d94dce9c",
+  "en": "Sand Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A63C0",
+  "sig": "209ab99af93964050f4f",
+  "en": "Cloud Drake",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A63D8",
+  "sig": "93b5790fe7872a801662",
+  "en": "Kick Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A63F0",
+  "sig": "b5f55dc8876c5e3458ee",
+  "en": "Hidden Dirk",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6408",
+  "sig": "a40999cbee831299cf95",
+  "en": "Mighty Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6420",
+  "sig": "f8dcbc321a90b201f25b",
+  "en": "Hasso Test 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6438",
+  "sig": "7c61cdaf1d5d188b9cab",
+  "en": "Hasso Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6450",
+  "sig": "3605ce1ba606879c4534",
+  "en": "Hasso Test 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6468",
+  "sig": "4b78286d87ddf3a25787",
+  "en": "Hasso Test 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6480",
+  "sig": "e6e8c43506857d643de5",
+  "en": "Draw Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6498",
+  "sig": "1f65020da5306af12b94",
+  "en": "Night Crow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A64B0",
+  "sig": "e75bdbed8fb60fd72bf5",
+  "en": "Flying Knee",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A64C8",
+  "sig": "d4db68c0b6a5ededa1c1",
+  "en": "Six Shots",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A64E0",
+  "sig": "eea1547c93f8b76ba278",
+  "en": "Ten Shots",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A64F8",
+  "sig": "ac3f98333b1c47da0f72",
+  "en": "Ghost Fire",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6510",
+  "sig": "e8a0272ecebdd2f3aba9",
+  "en": "Leap Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6528",
+  "sig": "6824ceff65dd990291a3",
+  "en": "Blade Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6540",
+  "sig": "868398c1e70931d5d2db",
+  "en": "Palm Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6558",
+  "sig": "8ad2e18e26e4b4fb7177",
+  "en": "Sumo Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6570",
+  "sig": "cc26b0a0b1f4161850ca",
+  "en": "Iron Fan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6588",
+  "sig": "dc8350a53fa324a6b6ed",
+  "en": "Fan Dance",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A65A0",
+  "sig": "fef622a509fd54646e4a",
+  "en": "Whirlwind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A65B8",
+  "sig": "1fa016d4f95296878d4d",
+  "en": "Quick Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A65D0",
+  "sig": "606c7f6c820d319affab",
+  "en": "White Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A65E8",
+  "sig": "594ff999c13fbd9cec8c",
+  "en": "Swift Wave",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6600",
+  "sig": "0f2af85626ec694137f6",
+  "en": "Line Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6618",
+  "sig": "0b4fc1a3be2ccef0f970",
+  "en": "Wide Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6630",
+  "sig": "5746f8119f0a5421ea2f",
+  "en": "Uppercut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6648",
+  "sig": "5036154806155534bd01",
+  "en": "Water Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6660",
+  "sig": "c3bd3a007c1320000754",
+  "en": "Backwash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6678",
+  "sig": "9fb34d4fa6d1f7a9f85a",
+  "en": "Waterwheel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6690",
+  "sig": "9a174fca9815da222ba7",
+  "en": "Chaos",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A66A8",
+  "sig": "89a991dae22bc96696be",
+  "en": "Air Frenzy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A66C0",
+  "sig": "9a4f6b18ab2372ac9ba3",
+  "en": "Zanshin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A66D8",
+  "sig": "2a9c6bcd3f0c2e0e6fd7",
+  "en": "Agyu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A66F0",
+  "sig": "31b4957a03061329e93e",
+  "en": "Thunder",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6708",
+  "sig": "bfec7e85d0feacf839b2",
+  "en": "Demon Host",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6720",
+  "sig": "8438e5592d55a06b3ec8",
+  "en": "Iron Might",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6738",
+  "sig": "06d4a1edc0add96aa419",
+  "en": "Hagakure",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6750",
+  "sig": "90e7df9bb3aac992974d",
+  "en": "Rifle Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6768",
+  "sig": "d12d625c0c399af2132a",
+  "en": "Cross Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6780",
+  "sig": "833db04b1be6d63aa05b",
+  "en": "Slip Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6798",
+  "sig": "bb44350603bd997cfe3c",
+  "en": "High Line",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A67B0",
+  "sig": "8c3bb6efc1237e2c4245",
+  "en": "Satsuma Toss",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A67C8",
+  "sig": "40566fc8f925717c86e4",
+  "en": "Flow Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A67E0",
+  "sig": "2f54127a227200e79d14",
+  "en": "Wrist Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A67F8",
+  "sig": "0a31f68022a9edcf7244",
+  "en": "Raider",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6810",
+  "sig": "a1188ed3828c14c1c5ec",
+  "en": "Slide Drop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6828",
+  "sig": "a1188ed3828c14c1c5ec",
+  "en": "Slide Drop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6840",
+  "sig": "b37e3184170f088c4bfe",
+  "en": "Hand Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6858",
+  "sig": "b37e3184170f088c4bfe",
+  "en": "Hand Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6870",
+  "sig": "de89fc875309890b019f",
+  "en": "Side Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6888",
+  "sig": "de89fc875309890b019f",
+  "en": "Side Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A68A0",
+  "sig": "42673bdb0e010bee6751",
+  "en": "Jab Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A68B8",
+  "sig": "37ffa16fe619af661168",
+  "en": "Flash Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A68D0",
+  "sig": "7b109249421d09e07d16",
+  "en": "Bane Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A68E8",
+  "sig": "ee9c26a5640bdb3b5768",
+  "en": "Dancing Leaf",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6900",
+  "sig": "673a1c27bbbd2cd37d3c",
+  "en": "Rising Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6918",
+  "sig": "aa463879363e3d761b25",
+  "en": "Clinch Push",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6930",
+  "sig": "7b35adacdcb6c06c95a3",
+  "en": "Dirk Pull",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6948",
+  "sig": "4314e7025020f1dbb8d7",
+  "en": "Beat Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6960",
+  "sig": "9a9e9089469c54695647",
+  "en": "Rise Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6978",
+  "sig": "94e81e9ac846ccfedbc9",
+  "en": "Rise Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6990",
+  "sig": "c29855533cc06733610c",
+  "en": "Steel Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A69A8",
+  "sig": "c29855533cc06733610c",
+  "en": "Steel Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A69C0",
+  "sig": "fbebcea2bba6ed15ed89",
+  "en": "Sidestep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A69D8",
+  "sig": "fbebcea2bba6ed15ed89",
+  "en": "Sidestep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A69F0",
+  "sig": "bfcb5631caa3a00a6fd1",
+  "en": "Side Arc",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A08",
+  "sig": "bfcb5631caa3a00a6fd1",
+  "en": "Side Arc",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A20",
+  "sig": "d2c161c026cea712cb03",
+  "en": "Pin Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A38",
+  "sig": "7124cec0656a7776cde2",
+  "en": "Wind In",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A50",
+  "sig": "fdcfb4dea6bb8a2f3219",
+  "en": "Swift Pin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A68",
+  "sig": "7550e16b6c130dabc253",
+  "en": "Bait Strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A80",
+  "sig": "b56228f1aeecb29336e0",
+  "en": "Coil Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6A98",
+  "sig": "b425749bac9e46b59af5",
+  "en": "Coil Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6AB0",
+  "sig": "b39d66e4569c1c4e155a",
+  "en": "Parry Push",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6AC8",
+  "sig": "bfbaf67504ea06f8c46a",
+  "en": "Pull Aside",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6AE0",
+  "sig": "b985d3d309d0ec025cdb",
+  "en": "Gut Slash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6AF8",
+  "sig": "07e7cb5d62faf51f92f0",
+  "en": "Genbu Arc",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6B10",
+  "sig": "c6affcdd539d7173244b",
+  "en": "Blade Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6B28",
+  "sig": "c6affcdd539d7173244b",
+  "en": "Blade Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6B40",
+  "sig": "fe5e273e18611522ceda",
+  "en": "Twist Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6B58",
+  "sig": "fe5e273e18611522ceda",
+  "en": "Twist Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6B70",
+  "sig": "87905da2d6050554dc8d",
+  "en": "White Bowl",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6B88",
+  "sig": "87905da2d6050554dc8d",
+  "en": "White Bowl",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6BA0",
+  "sig": "63a9135fc64d33fec9e2",
+  "en": "Deflect",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6BB8",
+  "sig": "193ef4bf3d431251561d",
+  "en": "Sweep Aside",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6BD0",
+  "sig": "d4d011d1635068d51d66",
+  "en": "Oneness",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6BE8",
+  "sig": "cdb3de3a82b7e41ad40c",
+  "en": "Daybreak",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C00",
+  "sig": "8fec0d7602c7ff33d2c5",
+  "en": "Beat Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C18",
+  "sig": "7b1fb76d56e9f04e5b3d",
+  "en": "Blade Slip",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C30",
+  "sig": "92685b5bbd8b4e284082",
+  "en": "Turn Strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C48",
+  "sig": "ce8e80e5a21a176c50dd",
+  "en": "Beat Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C60",
+  "sig": "3b374199c8fd04f83e6a",
+  "en": "Mole",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C78",
+  "sig": "ed97861eabe8468cb528",
+  "en": "Step Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6C90",
+  "sig": "d836483519b86deab172",
+  "en": "Bat Aside",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6CA8",
+  "sig": "d836483519b86deab172",
+  "en": "Bat Aside",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6CC0",
+  "sig": "e62d9e3f9ba26b0d8519",
+  "en": "Side Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6CD8",
+  "sig": "e62d9e3f9ba26b0d8519",
+  "en": "Side Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6CF0",
+  "sig": "43af1b930481917c88e4",
+  "en": "Demon Bind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D08",
+  "sig": "43af1b930481917c88e4",
+  "en": "Demon Bind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D20",
+  "sig": "92297b94d0004cc1cf8c",
+  "en": "Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D38",
+  "sig": "c5b495102615909610ca",
+  "en": "Heavy Blow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D50",
+  "sig": "ee0719c84f5cd2b7bfaf",
+  "en": "Fan Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D68",
+  "sig": "d94c970ea6737a0c3c07",
+  "en": "Circle Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D80",
+  "sig": "008b5842b307c081f289",
+  "en": "Blade Catch",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6D98",
+  "sig": "45e5386e60d38f89437b",
+  "en": "Hilt Stop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6DB0",
+  "sig": "3322c11fb2bff83ef381",
+  "en": "Hip Wheel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6DC8",
+  "sig": "c87466c5daf9d96c192e",
+  "en": "Twist Pin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6DE0",
+  "sig": "235feb754e6012cc0eee",
+  "en": "Dirk Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6DF8",
+  "sig": "7f342c072e06433c7402",
+  "en": "Neck Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6E10",
+  "sig": "7f342c072e06433c7402",
+  "en": "Neck Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6E28",
+  "sig": "8b37d409d3ece571cdf5",
+  "en": "Knee Strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6E40",
+  "sig": "8b37d409d3ece571cdf5",
+  "en": "Knee Strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6E58",
+  "sig": "9003c37a8e2b7ffc41fa",
+  "en": "Double Knee",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6E70",
+  "sig": "9003c37a8e2b7ffc41fa",
+  "en": "Double Knee",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6E88",
+  "sig": "abd649e19455d063f0b2",
+  "en": "Body Lean",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6EA0",
+  "sig": "684cd790677da1768ad7",
+  "en": "Draw Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6EB8",
+  "sig": "881e8d8fe62cde8e8836",
+  "en": "Parry Test 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6ED0",
+  "sig": "1cdfc8cc5c7289f9c32b",
+  "en": "Parry Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6EE8",
+  "sig": "25618a7a0304161d9f09",
+  "en": "Parry Test 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F00",
+  "sig": "13ba14dfc24aaa58fc13",
+  "en": "Parry Test 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F18",
+  "sig": "3e2cfbac9f82d83d9e45",
+  "en": "Spear Slip",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F30",
+  "sig": "7b769abea383b0268bf0",
+  "en": "Spear Drop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F48",
+  "sig": "5de2a95624f4521a2556",
+  "en": "Spear Dodge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F60",
+  "sig": "5de2a95624f4521a2556",
+  "en": "Spear Dodge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F78",
+  "sig": "70348fe03592cf8bf923",
+  "en": "Spear Pull",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6F90",
+  "sig": "c495f7d213ae3fd779ed",
+  "en": "Dodge Kick",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6FA8",
+  "sig": "60ef99f307a4ae7e32d7",
+  "en": "Top Spin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6FC0",
+  "sig": "58999402aced639713f1",
+  "en": "Spear Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6FD8",
+  "sig": "58999402aced639713f1",
+  "en": "Spear Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A6FF0",
+  "sig": "9a0e0661c7ea6058f064",
+  "en": "Kick Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7008",
+  "sig": "4ff80a5db6e13171fb4c",
+  "en": "Head Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7020",
+  "sig": "dbfc4cf03cafd5437b05",
+  "en": "Spear Swing",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7038",
+  "sig": "b3341703d66cbc21440b",
+  "en": "Spear Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7050",
+  "sig": "b3341703d66cbc21440b",
+  "en": "Spear Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7068",
+  "sig": "1139b11a1570ae547fc8",
+  "en": "Shaft Kick",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7080",
+  "sig": "bf6e7dd8a408162adccf",
+  "en": "Slip Smash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7098",
+  "sig": "4cea6cc5d2a09781f1e3",
+  "en": "Spear Slam",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A70B0",
+  "sig": "ce1104a95ba1dc53a2b5",
+  "en": "Sweep Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A70C8",
+  "sig": "ce1104a95ba1dc53a2b5",
+  "en": "Sweep Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A70E0",
+  "sig": "2adca4ebf2a5aa2383ca",
+  "en": "Slip Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A70F8",
+  "sig": "f06088ff97b697f41422",
+  "en": "Blade Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7110",
+  "sig": "1271745292e71eeb315b",
+  "en": "Shaft Drop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7128",
+  "sig": "f9ff55e395587141d5ae",
+  "en": "Spear Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7140",
+  "sig": "f9ff55e395587141d5ae",
+  "en": "Spear Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7158",
+  "sig": "38e3c0f02423ebfe3a57",
+  "en": "Spear Grab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7170",
+  "sig": "920b160e7f87f0260468",
+  "en": "Block Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7188",
+  "sig": "08646a8fce19802b4a8b",
+  "en": "Block Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A71A0",
+  "sig": "31f4a39ca8489a0829d4",
+  "en": "Block Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A71B8",
+  "sig": "6dcfc4a1ebd44cebed0e",
+  "en": "Coil Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A71D0",
+  "sig": "bb01e394959d32c899b5",
+  "en": "Coil Slash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A71E8",
+  "sig": "8ead35c064878c25eb9a",
+  "en": "Coil Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7200",
+  "sig": "fff2a30abfb668365fcc",
+  "en": "Stop Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7218",
+  "sig": "fff2a30abfb668365fcc",
+  "en": "Stop Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7230",
+  "sig": "c5d39b13cc25ef6ebcc6",
+  "en": "Stop Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7248",
+  "sig": "c5d39b13cc25ef6ebcc6",
+  "en": "Stop Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7260",
+  "sig": "647bb115ba3d10b34cdb",
+  "en": "Stop Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7278",
+  "sig": "647bb115ba3d10b34cdb",
+  "en": "Stop Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7290",
+  "sig": "32649b0a8b8e63d7817a",
+  "en": "Stock Bash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A72A8",
+  "sig": "c91325df20a5c12846d6",
+  "en": "Slap Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A72C0",
+  "sig": "86148891fb048f3e2f69",
+  "en": "Slap Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A72D8",
+  "sig": "dc46869569b83037ccdb",
+  "en": "Circle Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A72F0",
+  "sig": "7124cec0656a7776cde2",
+  "en": "Wind In",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7308",
+  "sig": "4f4f8a8d52cb1993765e",
+  "en": "Blade Bash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7320",
+  "sig": "82fbc624eab1b35fe154",
+  "en": "Beat Kick",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7338",
+  "sig": "ce8e80e5a21a176c50dd",
+  "en": "Beat Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7350",
+  "sig": "a438ace3ad11b86e515b",
+  "en": "Kick Slash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7368",
+  "sig": "3d2dc6ef34de8e0ab99c",
+  "en": "Sweep Blow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7380",
+  "sig": "fe4667c8b283f2923447",
+  "en": "Right Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7398",
+  "sig": "36d6bc083fc522ace6f0",
+  "en": "Right Rush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A73B0",
+  "sig": "176336ecb60a866a0ba1",
+  "en": "Elbow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A73C8",
+  "sig": "c396872012ec261a3a28",
+  "en": "Elbow Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A73E0",
+  "sig": "f19f97c3ee15798e9b57",
+  "en": "Elbow Drop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A73F8",
+  "sig": "65e6923b470645310579",
+  "en": "Swing Round",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7410",
+  "sig": "19ed4f36051cf533915d",
+  "en": "Hilt Bash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7428",
+  "sig": "e96f28300cedc905d457",
+  "en": "Hilt Fury",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7440",
+  "sig": "d2c161c026cea712cb03",
+  "en": "Pin Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7458",
+  "sig": "92297b94d0004cc1cf8c",
+  "en": "Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7470",
+  "sig": "11da1151651e3ad99e3a",
+  "en": "Slap Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7488",
+  "sig": "ac90807e4f90ed879ca4",
+  "en": "Divine Might",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A74A0",
+  "sig": "3c68ed9370a1c003e755",
+  "en": "Blade Push",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A74B8",
+  "sig": "220f94fe903fab6d4e32",
+  "en": "Pin Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A74D0",
+  "sig": "d02f45a577eecafc1f7c",
+  "en": "Pin Kick",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A74E8",
+  "sig": "78845a928cbe08963f8e",
+  "en": "Shldr Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7500",
+  "sig": "3b00d340c198bad0438f",
+  "en": "Rain of Cuts",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7518",
+  "sig": "1d8506fc2bb9af97911c",
+  "en": "Taboo Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7530",
+  "sig": "bbe4dfafc87a1dc5646a",
+  "en": "Hip Slash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7548",
+  "sig": "f4ebbd16084808eea697",
+  "en": "Hip Push",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7560",
+  "sig": "c6b957398f70fc1c50bb",
+  "en": "Elbow Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7578",
+  "sig": "5784dcc236bb0d91a8bc",
+  "en": "Basara",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7590",
+  "sig": "75899e4d477a31a94a39",
+  "en": "Blade Bind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A75A8",
+  "sig": "7a85ef5857f5c4a7ac56",
+  "en": "Wind Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A75C0",
+  "sig": "ececce8c331628b46cb4",
+  "en": "Coiling Arc",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A75D8",
+  "sig": "e307ab961bb6737d7fa7",
+  "en": "Pry and Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A75F0",
+  "sig": "4a2770dbb08083d3095b",
+  "en": "Fold Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7608",
+  "sig": "a48326241bf19b4923fd",
+  "en": "Fold Palm",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7620",
+  "sig": "f5419690278c2ed99ee3",
+  "en": "Arm Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7638",
+  "sig": "e772b0571749641af672",
+  "en": "Bind Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7650",
+  "sig": "ea8fa31b2bccf5184ac1",
+  "en": "Twin Bind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7668",
+  "sig": "65d2160efabf51ffb50e",
+  "en": "Wrist Twist",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7680",
+  "sig": "df7383fca254c4e73e1e",
+  "en": "Flash Lock",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7698",
+  "sig": "c947826b0652561aefe5",
+  "en": "Power Lock",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A76B0",
+  "sig": "d03a88696949580e0a0b",
+  "en": "Close Slash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A76C8",
+  "sig": "e061da0372d124e1b924",
+  "en": "Ram and Stab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A76E0",
+  "sig": "96c712df300c14ca1506",
+  "en": "Rear Hilt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A76F8",
+  "sig": "1c693f8688563b2ef58c",
+  "en": "Low Bind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7710",
+  "sig": "b57b2111e39c7186f72a",
+  "en": "Wild Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7728",
+  "sig": "51409cff30e83805b4c4",
+  "en": "Wild Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7740",
+  "sig": "a437e0b30f85e577abaa",
+  "en": "Shoulder Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7758",
+  "sig": "9d267d963a5abc532411",
+  "en": "Swift Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7770",
+  "sig": "fe5bc4237b51f0dc4b47",
+  "en": "Demon Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7788",
+  "sig": "c2102a45dfb7d8620920",
+  "en": "Hip Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A77A0",
+  "sig": "2c7908a6537d78b70cfe",
+  "en": "Plexus Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A77B8",
+  "sig": "a6d1cbee974fa3a72cd3",
+  "en": "Orb Wheel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A77D0",
+  "sig": "550d310aca51516e2703",
+  "en": "Draw Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A77E8",
+  "sig": "fbca63c9dd7dab862610",
+  "en": "Draw Bind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7800",
+  "sig": "df8c3d26e739986791ed",
+  "en": "Wrist Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7818",
+  "sig": "c1ddf62131948d198798",
+  "en": "Draw Ram",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7830",
+  "sig": "61a21dfbe545520260d3",
+  "en": "Spring Haze",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7848",
+  "sig": "69ec4b520c7f95e73ef4",
+  "en": "Headbutt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7860",
+  "sig": "97b0bfa53cec5ab006a6",
+  "en": "Head to Hilt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7878",
+  "sig": "ce6f5fa5dda070931cda",
+  "en": "Open Test 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7890",
+  "sig": "1de793c0071a2586b19d",
+  "en": "Open Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A78A8",
+  "sig": "0b5f2a7bd52021edc8ec",
+  "en": "Open Test 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A78C0",
+  "sig": "03484dd4daa0ced3abf0",
+  "en": "Pin and Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A78D8",
+  "sig": "39b6edfea699ebc4e7b7",
+  "en": "Blade Pin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A78F0",
+  "sig": "76a5a7821c1a26bf66cc",
+  "en": "Pin and Slap",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7908",
+  "sig": "db615ff6c8fef1416374",
+  "en": "Stomp Shot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7920",
+  "sig": "a0725c3fec45fa991909",
+  "en": "Heel Hook",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7938",
+  "sig": "46f821b8313bedfb7032",
+  "en": "Wave Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7950",
+  "sig": "4bb0e8a3b584e8d6a1e5",
+  "en": "Hook Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7968",
+  "sig": "30fe1f3468d1f2f1f318",
+  "en": "Hook Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7980",
+  "sig": "234c6f6f2bfb34970e14",
+  "en": "Dirk Drag",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7998",
+  "sig": "df0ea0941026032f59d5",
+  "en": "Cock's Neck",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A79B0",
+  "sig": "0640c144a08c4b186ed3",
+  "en": "Rising Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A79C8",
+  "sig": "638039466fae4582bd56",
+  "en": "Lift Strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A79E0",
+  "sig": "c3ab981bb879972e13ac",
+  "en": "Lift Smash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A79F8",
+  "sig": "496f6c52243dc52f0255",
+  "en": "Fan Lift",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7A10",
+  "sig": "3eed3dc5f3bbc09633f3",
+  "en": "Hilt Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7A28",
+  "sig": "649f13da8b85636b4ab4",
+  "en": "Bone Crush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7A40",
+  "sig": "33f0db50f5c56f4d605f",
+  "en": "Bone Burst",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7A58",
+  "sig": "cbf35a76c37281dd6d92",
+  "en": "Beast Cup",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7A70",
+  "sig": "fe23cae564b47ee2f729",
+  "en": "Hilt Pin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7A88",
+  "sig": "e33c6bc1a797ab83246f",
+  "en": "Naruto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7AA0",
+  "sig": "81f0feb00d66f272d911",
+  "en": "Gluttony",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7AB8",
+  "sig": "d3293788925e7f3f7b61",
+  "en": "Break Test 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7AD0",
+  "sig": "b7d13641b903a8c7d7c5",
+  "en": "Break Test 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7AE8",
+  "sig": "0d2a30831e7093834a3e",
+  "en": ":Capture",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B00",
+  "sig": "0d2a30831e7093834a3e",
+  "en": ":Capture",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B18",
+  "sig": "e3e77b037fe8e288da46",
+  "en": ":Chaos",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B30",
+  "sig": "2a3d273c4adad7ea9c0f",
+  "en": ":Chaos 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B48",
+  "sig": "b6254595499c2a3e0e62",
+  "en": ":Winter Wind",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B60",
+  "sig": "8e2f7cced067299766cf",
+  "en": ":Hilt Bash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B78",
+  "sig": "5d7a94d6a17d26499166",
+  "en": ":Play Dead",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7B90",
+  "sig": "d1683c4e525c8719f8fe",
+  "en": ":Dragon Fist",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7BA8",
+  "sig": "09389e427a7f6e7244ac",
+  "en": ":Hard Chase",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7BC0",
+  "sig": "4898266abba3c84b6259",
+  "en": ":Swallow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7BD8",
+  "sig": "dab4a7001cb6c58907ad",
+  "en": ":Water Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7BF0",
+  "sig": "bfe2700f6cb1f0ee8726",
+  "en": ":Night Crow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C08",
+  "sig": "8ac923050ae6d91addac",
+  "en": ":Hijikata SP",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C20",
+  "sig": "a05ea25ff8372ca059ed",
+  "en": ":Woodpecker",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C38",
+  "sig": "fd738e1b739757246dda",
+  "en": ":Hidden Edge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C50",
+  "sig": "90f94489cd32af858811",
+  "en": ":Genbu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C68",
+  "sig": "bec35ecb0b202c8309d4",
+  "en": ":High Chase",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C80",
+  "sig": "f0dc37336214617f5403",
+  "en": ":Centipede 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7C98",
+  "sig": "4142562cfcbac5c89b61",
+  "en": ":Tengu Kill",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7CB0",
+  "sig": "107eb4b310ab91cbae71",
+  "en": ":Wrist Twist",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7CC8",
+  "sig": "40f15f97fb4cd106ba4a",
+  "en": ":Dust Trio",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7CE0",
+  "sig": "b823a43aa9e73a33b57b",
+  "en": ":Hasso Chase",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7CF8",
+  "sig": "8748722781d68b5e7bc5",
+  "en": ":Wave Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7D10",
+  "sig": "e5d4259aacff477b85c9",
+  "en": ":Ghost Fire",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7D28",
+  "sig": "0ed163fde781fec0295a",
+  "en": ":Flowing",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7D40",
+  "sig": "cd5d0b3dcea3c946aa0a",
+  "en": ":Flying Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7D58",
+  "sig": "283d5a36c62ab512f76e",
+  "en": ":Yamato Alt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7D70",
+  "sig": "6c849dfaaf315975fdd8",
+  "en": ":Wave Alt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7D88",
+  "sig": "8abf8a6bbdd53350b474",
+  "en": ":Fang Frenzy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7DA0",
+  "sig": "6ab7664289c68343e675",
+  "en": ":Hip Throw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7DB8",
+  "sig": "a5744e552a414aa40546",
+  "en": ":Jab Rush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7DD0",
+  "sig": "83a6461ed479cddc0b3c",
+  "en": ":Sanzu 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7DE8",
+  "sig": "e12386f39cf233242ea3",
+  "en": ":Evade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E00",
+  "sig": "ec4e34736cda9b33b924",
+  "en": ":Waterwheel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E18",
+  "sig": "d925a84de75a7e0fd6ea",
+  "en": ":Tri Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E30",
+  "sig": "dcf0b1c8706d52cf1ed4",
+  "en": ":Ox Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E48",
+  "sig": "40a8af01465aba582a0c",
+  "en": ":Taboo Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E60",
+  "sig": "0b8680327b8e04090500",
+  "en": ":Orders",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E78",
+  "sig": "aab482fc2a7e9aad4445",
+  "en": ":Grace 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7E90",
+  "sig": "8faf5efa888da97ac272",
+  "en": ":Elbow Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7EA8",
+  "sig": "d2e776abbf2d52485b92",
+  "en": ":Down Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7EC0",
+  "sig": "c0ceab29cbf96e6f42e0",
+  "en": ":Still 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7ED8",
+  "sig": "8df37ec4250911533fd7",
+  "en": ":Night 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7EF0",
+  "sig": "5a6d64b96c2a5ff8a23c",
+  "en": ":Night 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F08",
+  "sig": "dd4a84ad39032b1347ae",
+  "en": "*Shldr Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F20",
+  "sig": "3cfd61b7d2b276b09fb8",
+  "en": "*Wild Goose",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F38",
+  "sig": "88922681469283803006",
+  "en": "*Coil Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F50",
+  "sig": "4d79151908830b7eba42",
+  "en": "*Woodpeck 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F68",
+  "sig": "986c55c1b5245b3ce54a",
+  "en": "*Elbow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F80",
+  "sig": "0066aa6d679f5b98c84c",
+  "en": "*Wind In",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7F98",
+  "sig": "dc28ac04378fb48c46e5",
+  "en": "*Test Thrust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7FB0",
+  "sig": "f29a071d40cada93e75a",
+  "en": "*Shldr Toss",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7FC8",
+  "sig": "a0e677dafe22e5c33f96",
+  "en": "*Shadow Arc",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7FE0",
+  "sig": "5835c800fc9ccf1593f1",
+  "en": "*Hasso Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A7FF8",
+  "sig": "a3a80cd4aedc753929fd",
+  "en": "*May Rain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8010",
+  "sig": "25f75e446cbcd957006a",
+  "en": "*Rain Cuts",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8028",
+  "sig": "b5beca55958a704b7465",
+  "en": "*Carnage",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8040",
+  "sig": "f5e1fea91c1795a1cf21",
+  "en": "*Zanshin",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8058",
+  "sig": "1ab2276c1f8b7a88e482",
+  "en": "*Waterwheel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8070",
+  "sig": "a075c69a41833b667253",
+  "en": "*Cross Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8088",
+  "sig": "217d74e72eff7c1ff5ce",
+  "en": "*Head Hilt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A80A0",
+  "sig": "725e27b960e02f7ebd02",
+  "en": "*Mirror Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A80B8",
+  "sig": "f385e668f9326348ab5f",
+  "en": "*Six Paths",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A80D0",
+  "sig": "1ab1aa0790247cf92658",
+  "en": "*Dirk Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A80E8",
+  "sig": "84939d177bb8e9d06e61",
+  "en": "*Maple Dance",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8100",
+  "sig": "873f68c9476f086ed73c",
+  "en": "*Dirk Block",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8118",
+  "sig": "8f50e15d407acd7733da",
+  "en": "*Test Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8130",
+  "sig": "0bcaf45626e5a88d0fc1",
+  "en": "*Grace 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8148",
+  "sig": "6fd3a7d41321bd9c2534",
+  "en": "*White Bolt",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8160",
+  "sig": "482d43b5573bfa718f11",
+  "en": "*Twin Wings",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8178",
+  "sig": "93cd6507214c8778ef9d",
+  "en": "*Moon Wave",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8190",
+  "sig": "88842cbeafc055578cb3",
+  "en": "*Naruto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A81A8",
+  "sig": "63e42ab8f3caec5a8656",
+  "en": "*Blaze Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A81C0",
+  "sig": "5239d134928b285a3995",
+  "en": "*High Charge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A81D8",
+  "sig": "42c83d94a3aeb22df34f",
+  "en": "*Mid Charge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A81F0",
+  "sig": "e051e79f8bff5de3f3a6",
+  "en": "*Draw Charge",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8208",
+  "sig": "18ff572d982194aad8d6",
+  "en": "*Genbu Push",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8220",
+  "sig": "35ddc567f5c8f4159e94",
+  "en": "*Helm Split",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8238",
+  "sig": "96c0d6ac597eb8abbcef",
+  "en": "*Misty Rain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8250",
+  "sig": "75a88666044b079cd7fd",
+  "en": "*Test Down",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8268",
+  "sig": "92a34e19cd69ca141d19",
+  "en": "*White Water",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8280",
+  "sig": "7261a0364e337a662a48",
+  "en": "*Wind Scythe",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8298",
+  "sig": "52b0bf0d5db1bfed172f",
+  "en": "*Sanzu Blade",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A82B0",
+  "sig": "b04fac22cdc8e364dced",
+  "en": "*Wave Return",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A82C8",
+  "sig": "9f38c0e56e122cc43262",
+  "en": "*Twin Falls",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A82E0",
+  "sig": "1d3f791d769f4b04bb0c",
+  "en": "*Gut Slash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A82F8",
+  "sig": "23481d367fb98a2d5882",
+  "en": "*Wind Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8310",
+  "sig": "f3bcd45e706b32bada93",
+  "en": "*Flowing",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8328",
+  "sig": "23feb3c2809dd9701848",
+  "en": "*Last Rites",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8340",
+  "sig": "f8af83f20f4929882dd9",
+  "en": "*Leap Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8358",
+  "sig": "fbcca8068fc20448d058",
+  "en": "*Dust Scoop",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8370",
+  "sig": "aaab922397ecc467b958",
+  "en": "*Ground Rush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8388",
+  "sig": "63e4f671474b55b474f0",
+  "en": "*Yamato Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A83A0",
+  "sig": "2a2616e66ceb90f20bfb",
+  "en": "*Centipede",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A83B8",
+  "sig": "13ff62dfcedbe4ff9fdd",
+  "en": "*Kick Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A83D0",
+  "sig": "46641865adefd5a81ac4",
+  "en": "*Iron Fan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A83E8",
+  "sig": "61a7ba04be86b23f27f6",
+  "en": "*Wide Sweep",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8400",
+  "sig": "8c7902e8abfeac3937e6",
+  "en": "*Swallow 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8418",
+  "sig": "a17e8cb8f9d817cc4b46",
+  "en": "*Water Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8430",
+  "sig": "354dfbb40562f1377f24",
+  "en": "*Coiling Arc",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8448",
+  "sig": "e79e8c9128ca662bbe14",
+  "en": "*Woodpeck 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8460",
+  "sig": "4f0656e6820584836c5c",
+  "en": "*Massacre",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8478",
+  "sig": "73b2f59c684864eef591",
+  "en": "*June Rain",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8490",
+  "sig": "b18f1471655150bc2334",
+  "en": "*Hip Push",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A84A8",
+  "sig": "276085858d7ab5293671",
+  "en": "*Draw Hold 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A84C0",
+  "sig": "b41976e01404fafef93f",
+  "en": "*High Hold 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A84D8",
+  "sig": "528312c0812b007ded9b",
+  "en": "*Moon 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A84F0",
+  "sig": "887a55950d79e0310039",
+  "en": "*Hasso Hold2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8508",
+  "sig": "b98568665c77e976eb48",
+  "en": "*Wheel 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8520",
+  "sig": "ccf24496e4ca73713216",
+  "en": "*Naruto Sea",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2A8538",
+  "sig": "03308d6c21619c52f8b7",
+  "en": "*Rain Fury",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CD960",
+  "sig": "bb2c795ca1cdca75da4f",
+  "en": "Lance - Instant",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDA10",
+  "sig": "c965004aeedb5bf38a07",
+  "en": "Lance - Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDAC0",
+  "sig": "49b3366858135b0fb33b",
+  "en": "Pincer - Hazy Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDB70",
+  "sig": "565054a7213a60bf781d",
+  "en": "Pincer - Blood Mist",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDC20",
+  "sig": "86e0c22635a876f57b5a",
+  "en": "Nine Gates - Rime",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDCD0",
+  "sig": "4f4d328d6cff00d9c6d4",
+  "en": "Nine Gates - Foghorn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDD80",
+  "sig": "3f67542a7d4645b71942",
+  "en": "Nine Gates - Fog Bell",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDE30",
+  "sig": "114b88f91687f86b619a",
+  "en": "Grass - Tree Feller",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDEE0",
+  "sig": "906effc7fe08108e3519",
+  "en": "Grass - Blade Lock",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CDF90",
+  "sig": "ffe04a923724ba5a8d68",
+  "en": "Dragons - Blade Lock",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE040",
+  "sig": "39a4da334e35ba1bc3e5",
+  "en": "Mountain - Mad Moon",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE0F0",
+  "sig": "44beaf77627d14abc97a",
+  "en": "Surround - Two Rats",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE1A0",
+  "sig": "48b08f95443afa51d83d",
+  "en": "Surround - Three Rats",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE250",
+  "sig": "e8cde38102129e9ff976",
+  "en": "Surround - Four Rats",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE300",
+  "sig": "ab8607abd7c379093c2b",
+  "en": "Twin Blades - Force",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE3B0",
+  "sig": "b40b0ad63cd812ac172e",
+  "en": "Twin Blades - Fury",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE460",
+  "sig": "bce4f7fdfc933f6de5f1",
+  "en": "Twin Blades - Grief",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE510",
+  "sig": "4cfa272d40b70587c0f3",
+  "en": "Surge - Firelight",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE5C0",
+  "sig": "7c8ffc44f8641277a113",
+  "en": "Unbroken Thunder",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE670",
+  "sig": "410c4fc13cb8ee862067",
+  "en": "The Abyss",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE720",
+  "sig": "db9d221e89ebdeb64c43",
+  "en": "Surge - Kingfisher",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE7D0",
+  "sig": "6d41075331316920d192",
+  "en": "Surge - Waterfall",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE880",
+  "sig": "9b5c95bbad5eb21515f0",
+  "en": "Omens - Yin and Yang",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE930",
+  "sig": "31e8879e036533285028",
+  "en": "Omens - Flying Cloud",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CE9E0",
+  "sig": "7ebe60c3e8a44997d336",
+  "en": "Omens - Scatter",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CEA90",
+  "sig": "b795158b19128f4537d7",
+  "en": "Grass - Sand Ripples",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CEB40",
+  "sig": "1e7fae2307f1db6c3bd5",
+  "en": "Grass - Fleeting Grace",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CEBF0",
+  "sig": "3ec60e413ce498644ece",
+  "en": "Grass - Sandstorm",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CECA0",
+  "sig": "34f19306188ed6e20d98",
+  "en": "Dragons - Skull Split",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CED50",
+  "sig": "d0c0d50f2a10ef5a65e0",
+  "en": "Branding Iron",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CEE00",
+  "sig": "3c7c8a19b51d9e66d628",
+  "en": "Inverted Skewer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CEEB0",
+  "sig": "7f8c704463ec535597c0",
+  "en": "Mountain - Fire Cart",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CEF60",
+  "sig": "ac6a7fe923794997e57a",
+  "en": "Mountain - Sentinel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF010",
+  "sig": "edc3057fe1148a54b4e3",
+  "en": "Surround - Flood",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF0C0",
+  "sig": "abad8e99546b706e82cf",
+  "en": "Surround - Mist",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF170",
+  "sig": "7e3cc08523bcfe779eef",
+  "en": "Surround - Demon Host",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF220",
+  "sig": "96b77ec18dc5458155c4",
+  "en": "Underworld - Void",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF2D0",
+  "sig": "1eb71d82600be17e5ea4",
+  "en": "Drunken Wanderer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF380",
+  "sig": "6d31245d962d3be68e2e",
+  "en": "Thudding Hooves",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF430",
+  "sig": "5c89b477e73cc4809dde",
+  "en": "Gut Splitter",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF4E0",
+  "sig": "e828cc525f46c0ef6873",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF590",
+  "sig": "b869a3d7917d80a0677e",
+  "en": "Feather on Water",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF640",
+  "sig": "80df1e1c48e892168d34",
+  "en": "Crystal Chime",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF6F0",
+  "sig": "02c4c11331b6ca405ea2",
+  "en": "Roaring Wild Cherry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF7A0",
+  "sig": "233650c73c8abc14eb78",
+  "en": "Vanguard Dust",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF850",
+  "sig": "45cdefc4f4f5b8da61f7",
+  "en": "Hare Slayer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF900",
+  "sig": "5639883f8b9271fffd46",
+  "en": "Fang Frenzy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CF9B0",
+  "sig": "540ffeeae2af6c252477",
+  "en": "Forbidden Hook Turn",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFA60",
+  "sig": "288ac3f800c1879ed1cb",
+  "en": "Red Light in Darkness",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFB10",
+  "sig": "3903b154dab84cf51bbf",
+  "en": "Petal Thrust Flurry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFBC0",
+  "sig": "554ddc68903b7705c4b3",
+  "en": "Azure Flash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFC70",
+  "sig": "736a0f9d949bc31e401d",
+  "en": "Sleeping Ox Cut",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFD20",
+  "sig": "eae918d9ed241060bcbe",
+  "en": "Capture I",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFDD0",
+  "sig": "f4c4efb9ee5a4670d75b",
+  "en": "Capture II",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFE80",
+  "sig": "3d09d95ec45b2bf54823",
+  "en": "Capture I X",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2CFF30",
+  "sig": "3347bb82845f68d48dbd",
+  "en": "Capture II X",
+  "status": "reviewed"
+ },
+ {
+  "id": "E366630",
+  "sig": "a6db9e28f94200e740d2",
+  "en": " 0 1 2 3 4 5 6 7 8 910",
+  "status": "reviewed"
+ },
+ {
+  "id": "E366820",
+  "sig": "a6db9e28f94200e740d2",
+  "en": " 0 1 2 3 4 5 6 7 8 910",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3668F0",
+  "sig": "a6db9e28f94200e740d2",
+  "en": " 0 1 2 3 4 5 6 7 8 910",
+  "status": "reviewed"
+ },
+ {
+  "id": "E366BC0",
+  "sig": "a6db9e28f94200e740d2",
+  "en": " 0 1 2 3 4 5 6 7 8 910",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393EC0",
+  "sig": "7153c1c520c83ae4bc10",
+  "en": "00x",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B8B0",
+  "sig": "714ac321e106389a24c5",
+  "en": "All fighters\nuse swords.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B8D0",
+  "sig": "332456690cda65c2b984",
+  "en": "Someone on either\nside uses a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B900",
+  "sig": "29ca7a84053f62ff8988",
+  "en": "Only Harada\nuses a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37B920",
+  "sig": "98ff356e92367f1419c3",
+  "en": "Only Miyoshi\nuses a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394528",
+  "sig": "35d9c432b3fb6060ac96",
+  "en": "Normal",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394538",
+  "sig": "fb6ebe49cd2dda6fd0b5",
+  "en": "Attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394548",
+  "sig": "2544b4f6451afed59ed4",
+  "en": "Defense",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394558",
+  "sig": "28575f22b9b8e6e5504e",
+  "en": "All Sides",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394568",
+  "sig": "3bab99c96e5c243e0f1f",
+  "en": "2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394570",
+  "sig": "87ab9e4e89aaf1ecbab1",
+  "en": "3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394578",
+  "sig": "599ab060146268e076da",
+  "en": "4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394580",
+  "sig": "728d81a3fd30e7753f5f",
+  "en": "Dn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394588",
+  "sig": "2af8eb357fbb16558232",
+  "en": "Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394590",
+  "sig": "3687d557bf4228f827be",
+  "en": "Swp.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394598",
+  "sig": "7cf63a24262a30fef458",
+  "en": "Jab",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945A0",
+  "sig": "6bc4667bb3c07d704f86",
+  "en": "High",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945A8",
+  "sig": "98296d12a649fe1b7a66",
+  "en": "Mid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945B0",
+  "sig": "e627ff83936e6b97fa5b",
+  "en": "Low",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945B8",
+  "sig": "f0d66225fee9dcba499a",
+  "en": "Has.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945C0",
+  "sig": "8bfebb45fb34c1b68761",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945C8",
+  "sig": "33ced9b0770b9964de14",
+  "en": "Def.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945D0",
+  "sig": "c1f540f8cb745f2ed32f",
+  "en": "Spr.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3945D8",
+  "sig": "0d35795e66f610d39599",
+  "en": "Bay.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394760",
+  "sig": "6cd3de5c200a7d48d49c",
+  "en": "Locked",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947A8",
+  "sig": "1e8d686c734fdebf3d9a",
+  "en": "Attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947B0",
+  "sig": "cc2ab6385cc4b281b95b",
+  "en": "S.Par.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947B8",
+  "sig": "824fa3619809d3582403",
+  "en": "Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947C0",
+  "sig": "f597d04c2891cc04790b",
+  "en": "Open",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947C8",
+  "sig": "1dfbd890cda01d0ad98f",
+  "en": "Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947D0",
+  "sig": "1e8d686c734fdebf3d9a",
+  "en": "Attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3947D8",
+  "sig": "0cc4d2ed4adbbe850e9c",
+  "en": "?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393F20",
+  "sig": "2ca6fc1d34170cd74193",
+  "en": "Attack\nThe basic attack\nof your form.\nYou must always\nhave one equipped.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393F80",
+  "sig": "6c401d2a0464b7ea948b",
+  "en": "Down\nThis parry only\nworks against\na downward cut\nfrom an enemy\nwielding a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393FF0",
+  "sig": "79eb24ffc9c76eb83e06",
+  "en": "Up\nThis parry only\nworks against\na rising cut\nfrom an enemy\nwielding a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394060",
+  "sig": "73a8128c5343787da3dd",
+  "en": "Sweep\nThis parry only\nworks against\na sweep\nfrom an enemy\nwielding a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3940D0",
+  "sig": "92ea7e934a0db11e02c9",
+  "en": "Thrust\nThis parry only\nworks against\na thrust\nfrom an enemy\nwielding a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394140",
+  "sig": "82aa3430bdfdab66f129",
+  "en": "High\nUse this opening\nmove against a\nswordsman. It only\nworks if your foe\nis in High stance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3941B0",
+  "sig": "354540f5dca583abbaa6",
+  "en": "Center\nUse this opening\nmove against a\nswordsman. It only\nworks if your foe\nis in Center stance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394220",
+  "sig": "0cc439d39fad9c52e3a1",
+  "en": "Low\nUse this opening\nmove against a\nswordsman. It only\nworks if your foe\nis in Low stance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394290",
+  "sig": "60b6a563b444f317c5e4",
+  "en": "Hasso\nUse this opening\nmove against a\nswordsman. It only\nworks if your foe\nis in Hasso stance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394300",
+  "sig": "3f4641d3ce25b8921692",
+  "en": "Guard\nBreak a sword\nwielder's guard.\nThis works only\nwhile your foe\nis guarding.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394370",
+  "sig": "696a9baa1f805bb43735",
+  "en": "Down\nThis parry only\nworks against\na downward cut\nfrom an enemy\nwielding a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3943E0",
+  "sig": "3ea382082c34fa81ddcc",
+  "en": "Up\nThis parry only\nworks against\na rising cut\nfrom an enemy\nwielding a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394450",
+  "sig": "b0a1cd63835b2e1fa975",
+  "en": "Sweep\nThis parry only\nworks against\na sweep\nfrom an enemy\nwielding a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3944C0",
+  "sig": "452932ca25332d686a2f",
+  "en": "Thrust\nThis parry only\nworks against\na thrust\nfrom an enemy\nwielding a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.006",
+  "sig": "969f417cf06c24ffec03",
+  "en": "I",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.007",
+  "sig": "871613ee3a6ee6968be4",
+  "en": "II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.008",
+  "sig": "c93323cf72e72a6921a5",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.023",
+  "sig": "969f417cf06c24ffec03",
+  "en": "I",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.024",
+  "sig": "871613ee3a6ee6968be4",
+  "en": "II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.025",
+  "sig": "c93323cf72e72a6921a5",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.040",
+  "sig": "969f417cf06c24ffec03",
+  "en": "I",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.041",
+  "sig": "871613ee3a6ee6968be4",
+  "en": "II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.042",
+  "sig": "c93323cf72e72a6921a5",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.003",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.020",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.037",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.078",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.096",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.128",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.157",
+  "sig": "fa29ca010d6550760019",
+  "en": "Down|Up|Sweep|Thrust|High|Center|Low|Hasso|Guard",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.012",
+  "sig": "0ab70be92d4ad29f8924",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.029",
+  "sig": "0ab70be92d4ad29f8924",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.046",
+  "sig": "0ab70be92d4ad29f8924",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.066",
+  "sig": "40eaa6a1f03c209c19c7",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.116",
+  "sig": "40eaa6a1f03c209c19c7",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.145",
+  "sig": "40eaa6a1f03c209c19c7",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.173",
+  "sig": "40eaa6a1f03c209c19c7",
+  "en": "XP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.013",
+  "sig": "0938e0f418c3b636f9c3",
+  "en": "Atk|Parry|Open|Break|S.Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.030",
+  "sig": "0938e0f418c3b636f9c3",
+  "en": "Atk|Parry|Open|Break|S.Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.047",
+  "sig": "0938e0f418c3b636f9c3",
+  "en": "Atk|Parry|Open|Break|S.Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.072",
+  "sig": "3fbe27d78bfdbbc38a0d",
+  "en": "Atk|S.Parry|Parry|Open|Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.092",
+  "sig": "3fbe27d78bfdbbc38a0d",
+  "en": "Atk|S.Parry|Parry|Open|Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.122",
+  "sig": "3fbe27d78bfdbbc38a0d",
+  "en": "Atk|S.Parry|Parry|Open|Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.151",
+  "sig": "3fbe27d78bfdbbc38a0d",
+  "en": "Atk|S.Parry|Parry|Open|Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.323",
+  "sig": "3fbe27d78bfdbbc38a0d",
+  "en": "Atk|S.Parry|Parry|Open|Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.226",
+  "sig": "848de803b4b070709978",
+  "en": "E",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.327",
+  "sig": "848de803b4b070709978",
+  "en": "E",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.349",
+  "sig": "848de803b4b070709978",
+  "en": "E",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.276",
+  "sig": "79c6a47d1cb4288eeb22",
+  "en": "Style|Foe Cut|Stance|Type|Power|Foe St.|Usable Styles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.297",
+  "sig": "79c6a47d1cb4288eeb22",
+  "en": "Style|Against|Stance|Type|Power|Against|Usable Styles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.052",
+  "sig": "d7a69af64bcecd082ef0",
+  "en": "Balanced",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.053",
+  "sig": "e2dee0e324c3399a6695",
+  "en": "Defense",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.054",
+  "sig": "8e1c63e4bc24df4959b6",
+  "en": "Set Priority",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.057",
+  "sig": "e6077fd8cd99125aa491",
+  "en": "Offense",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.102",
+  "sig": "e3b735b78353cbf5de45",
+  "en": "High|Center|Low|Hasso",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.137",
+  "sig": "ba065173f85642a68d73",
+  "en": "Form I",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.139",
+  "sig": "2f324aba7573a5c5b525",
+  "en": "Draw Skills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.166",
+  "sig": "0c6e3fbf75404fdb08bd",
+  "en": "Form II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.209",
+  "sig": "4e4c8ce2b1c7f5ec3445",
+  "en": "Ally|Foe",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.210",
+  "sig": "1d8c8d12422496a46cb0",
+  "en": "You",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.211",
+  "sig": "f365239f59cb622caac1",
+  "en": "You|Ally",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.212",
+  "sig": "8cbb049c1e5687178d48",
+  "en": "Combo Positions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.214",
+  "sig": "d63889cd21de25c6fd69",
+  "en": "Formation|Group Size|Ally|Condition",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.239",
+  "sig": "db3db071d080dad8c9d0",
+  "en": "Unseen",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.240",
+  "sig": "9012809f45869bcc75a2",
+  "en": "Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.241",
+  "sig": "2d5dd4fef82da750e538",
+  "en": "Demo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.242",
+  "sig": "eaa43610297a8dbb12e9",
+  "en": "Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.243",
+  "sig": "459c2bf10a5d990cdbe5",
+  "en": "Atk",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.245",
+  "sig": "e52847c30dcaa0f7c0f6",
+  "en": "Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.248",
+  "sig": "5cf44eb8018017a3830a",
+  "en": "Open",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.249",
+  "sig": "d6507f86a96e93895e07",
+  "en": "S.Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.272",
+  "sig": "1addc342a19b3925fbb5",
+  "en": "Edit|Swap",
+  "status": "reviewed"
+ },
+ {
+  "id": "T982.360",
+  "sig": "e1769005a517afca0708",
+  "en": "Locked",
+  "status": "reviewed"
+ }
+]

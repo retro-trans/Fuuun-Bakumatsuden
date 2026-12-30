@@ -1,0 +1,620 @@
+[
+ {
+  "id": "D1307.000",
+  "sig": "034c7fe6ed700545ea23",
+  "en": "%p012Are you composing haiku again, Hijikata?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.001",
+  "sig": "5f6ef590aa8b97770aaf",
+  "en": "%p011Don't be stupid.\nI was thinking about the future.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.002",
+  "sig": "c92c842e2560511e819f",
+  "en": "%p012The future?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.003",
+  "sig": "fe4a373fd775fe93068d",
+  "en": "%p011Yeah. I'm not spending my whole\nlife peddling medicine.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.004",
+  "sig": "0431d694d211458b0258",
+  "en": "%p012So you challenge the dojos along your route?\nThat's just like you, Hijikata.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.005",
+  "sig": "fc6cf7b0d82e04bdde42",
+  "en": "%p011I'm serious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.006",
+  "sig": "08d80374219f7e14421d",
+  "en": "%p200What the hell do you mean by blocking our way?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.007",
+  "sig": "bb3efec184df19f09c5f",
+  "en": "%p011If you want us to move,\nall you have to do is ask.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.008",
+  "sig": "eae0235c4327ae4bafe6",
+  "en": "%p200What?! How dare a mere medicine\npeddler talk down to a samurai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.009",
+  "sig": "ade6cd3eadc218998a80",
+  "en": "%p011Hmph. If the likes of you can call yourselves\nsamurai, the world's gone to hell.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.010",
+  "sig": "ea9fe1b0356bfeaba51e",
+  "en": "%p012Now, Hijikata, that's rude. Even men like these\nare technically samurai if they wear swords.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.011",
+  "sig": "4c0e78dcb21dcf76a51f",
+  "en": "%p011Soji, you're a hell of a lot ruder.\nYou've always been...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.012",
+  "sig": "d8a9d9699f1624a9bcc1",
+  "en": "%p200You dare mock us? You'll regret it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.013",
+  "sig": "1e350611ab96afb6d4c7",
+  "en": "%p011Fine by me. I was getting bored anyway.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.014",
+  "sig": "1f0e9ee27621fe954675",
+  "en": "%p200Damn it! You'll pay for this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.015",
+  "sig": "9b06288a3d4b7c8bd6bb",
+  "en": "%p011They're all talk.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.016",
+  "sig": "1bb04b09545e47ce9c95",
+  "en": "%p012They picked the wrong fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.017",
+  "sig": "47441efc3a9e3401fe11",
+  "en": "%p011I've made up my mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.018",
+  "sig": "a5e3089c3f62c55a7d99",
+  "en": "%p012About what?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.019",
+  "sig": "682074b50b7e9138371a",
+  "en": "%p011I'm going to be a samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.020",
+  "sig": "81885d970d6eab82f5fd",
+  "en": "%p012W-Wait a minute...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.021",
+  "sig": "5cd51ff15f48488f7e61",
+  "en": "%p011If cowards like that can call themselves\nsamurai, there's no reason I can't be one.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.022",
+  "sig": "83304fb9682bb1282a6e",
+  "en": "%p012I'll be rooting for you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.023",
+  "sig": "5381c2647db78b4032c9",
+  "en": "%p011Will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.024",
+  "sig": "aabd234d4428cedebd91",
+  "en": "%p012Of course. With you as a samurai,\nsomething fun's bound to happen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.025",
+  "sig": "0f801a1a8c72a21e6fad",
+  "en": "%p011Oh, Soji, you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.026",
+  "sig": "abe1bda49aeb5c741801",
+  "en": "%p011You haven't a care in the world, neglecting\nyour duties for the pleasure quarter.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.027",
+  "sig": "cf5cc4d46845ed55931d",
+  "en": "%p050Wh-What?! How dare you speak\nto your Vice Commander like that!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.028",
+  "sig": "b0e3b05c0cc09b267c75",
+  "en": "%p011Then may I ask where you found the money\nto pay for all this pleasure?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.029",
+  "sig": "fa2ea7be3f847b4497b5",
+  "en": "%p050H-How dare you ask me that! It's my own...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.030",
+  "sig": "e57bf1e6a4674363fb88",
+  "en": "%p011Master Niimi ran up a fortune in debts\nin Commander Serizawa's name. Right, Yamazaki?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.031",
+  "sig": "9e004bfbfa78066c2a90",
+  "en": "%p052Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.032",
+  "sig": "cef768d0ae8b99cc8af0",
+  "en": "%p011A man like that has no right\nto call himself Vice Commander.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.033",
+  "sig": "03560735d29cb4e18366",
+  "en": "%p050You... You jumped-up peasant from Musashi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.034",
+  "sig": "8b61f7ac20982989f506",
+  "en": "%p011You're embarrassing yourself.\nI'll hear your excuses back at headquarters.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.035",
+  "sig": "9a2b93786240e39d4586",
+  "en": "%p050I won't take orders from you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.036",
+  "sig": "510f609187488e24b0d4",
+  "en": "%p050W-Wait. I'm a samurai, too.\nLet me take my own life.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.037",
+  "sig": "8324a832e6d0d4df807c",
+  "en": "%p011At least you talk like one.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.038",
+  "sig": "9402fd3d206b031ed3ad",
+  "en": "%p050Look, Hijikata! This is a samurai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.039",
+  "sig": "5b4d72763ded519a541b",
+  "en": "%p011You think a lot of yourself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.040",
+  "sig": "e97f8f3de25c56cbdb27",
+  "en": "%p012Master Serizawa isn't\nreally a bad man, you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.041",
+  "sig": "aaaf2dc911fad9201294",
+  "en": "%p011It's for the good of the corps.\nWe'll have to kill him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.042",
+  "sig": "b48ea379e5dba8f01bc4",
+  "en": "%p010Toshi, Soji, I'm counting on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.043",
+  "sig": "557d6d975ee18cbad050",
+  "en": "%p012Don't worry.\nIf Hijikata botches it, I'll bail him out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.044",
+  "sig": "2e15a06e8420778330b5",
+  "en": "%p011Hmph.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.045",
+  "sig": "59165c9613d244013778",
+  "en": "%p010Then I wish you luck in battle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.046",
+  "sig": "54630e02c76ebb4263ae",
+  "en": "%p013Grrrrrgh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.047",
+  "sig": "81d945725c58dafc6105",
+  "en": "%p011Master Serizawa, I've come for your life.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.048",
+  "sig": "8cf5eb1c504d367fc1c8",
+  "en": "%p051Master! What's going on?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.049",
+  "sig": "4eb7cbd17f4695b2db7d",
+  "en": "%p011Tch.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.050",
+  "sig": "a95abe1871696a4ad0a1",
+  "en": "%p013You bastards!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.051",
+  "sig": "2024e0a7b49e77b58ce8",
+  "en": "%p010I see. You did well.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.052",
+  "sig": "3e2e42c6343b5c8b05c6",
+  "en": "%p011The Shinsengumi's yours now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.053",
+  "sig": "f737318e8a197f4136dd",
+  "en": "%p010What's our next step?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.054",
+  "sig": "92657a42f9b9cf6b50b9",
+  "en": "%p011I'll make the Shinsengumi\na corps of true samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.055",
+  "sig": "82cd32604caac8a46114",
+  "en": "%p010A corps of true samurai?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.056",
+  "sig": "5d6cab6cac9351e3a47a",
+  "en": "%p011In a world full of samurai in name alone,\nwe'll show them the way of the warrior.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.057",
+  "sig": "9b6b5b4f97b2e8b1d9e6",
+  "en": "%p010Oh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.058",
+  "sig": "4b22880845a50b0a90fd",
+  "en": "%p011That takes strict discipline.\nI'll become a demon to enforce it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.059",
+  "sig": "ff17bd087f62796f823f",
+  "en": "%p010Toshi...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.060",
+  "sig": "f316dd0c32441555c1b2",
+  "en": "%p011Yamazaki? What's wrong?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.061",
+  "sig": "103bc585c63da00008a7",
+  "en": "%p052They're meeting at the Ikedaya. The Commander\nand Master Okita are fighting there now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.062",
+  "sig": "edfca0473636e61f0650",
+  "en": "%p011What?! All right, we're going to back them up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.063",
+  "sig": "d316ada088f9a8c8a21b",
+  "en": "%p052Choshu's already on the move.\nBe careful on the way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.064",
+  "sig": "122c8fbc587e9ebc21f3",
+  "en": "%p011Understood. Hurry! The enemy's at the Ikedaya!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.065",
+  "sig": "85c5fef65aca1d421541",
+  "en": "%p011This is it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.066",
+  "sig": "7e6124a54c75266849bb",
+  "en": "%p027Damn the Shinsengumi!\nThey've got us. In that case...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.067",
+  "sig": "e94b95d24a7c73254a1f",
+  "en": "%p024No, Master Miyabe! Please, get away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.068",
+  "sig": "85bda3d3750f5fdd5336",
+  "en": "%p027I'd disgrace the Miyabe name if I ran...\nno, the name of every imperial loyalist. You go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.069",
+  "sig": "f8cf2cff4fe7ed983364",
+  "en": "%p024No, I'll stay and fight with you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.070",
+  "sig": "3038d66f07662ca02f55",
+  "en": "%p027Suit yourself. Just don't get in my way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.071",
+  "sig": "99dcb3f092bb293e70ba",
+  "en": "%p024Thank you, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.072",
+  "sig": "7ecd4d19d0fbb50326fa",
+  "en": "%p045You made quite a mess in here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.073",
+  "sig": "cceffbbc96fd699304ec",
+  "en": "%p011That ought to keep them quiet for a while.\nBy the way, I don't see Soji...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.074",
+  "sig": "f4e51be11483262531f2",
+  "en": "%p045He collapsed during the fight.\nThey carried him out at once, but I'm worried.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.075",
+  "sig": "f2a837c46f9ac432add7",
+  "en": "%p046The nerve of those Satsuma and Choshu\nbastards, defying the shogunate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.076",
+  "sig": "ea21557ca0c85fe4a0cc",
+  "en": "%p045The Tokugawa gave power back to the court.\nThey don't have the clout they once had.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.077",
+  "sig": "61c92daab503d180b6ea",
+  "en": "%p011That's no concern of ours.\nAnyone who defies us gets cut down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.078",
+  "sig": "49c36322df97d19d52df",
+  "en": "%p045That's simple enough.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.079",
+  "sig": "8c30f8ce80bacc892b58",
+  "en": "%p046Sounds good to me. Let's go raise some hell!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.080",
+  "sig": "0025b7587d6e352ef63d",
+  "en": "%p011Is that Saigo of Satsuma?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.081",
+  "sig": "e5cbf8099d5c0f8c2f23",
+  "en": "%p045I hear he's quite a man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.082",
+  "sig": "5714561e616aa8cecddd",
+  "en": "%p011Interesting. Let's see just how strong he is.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.083",
+  "sig": "305e223b9b6e9bc9e88c",
+  "en": "%p007Grrh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.084",
+  "sig": "fedac4d7257a7070e170",
+  "en": "%p011We've got no choice. Fall back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.085",
+  "sig": "2b1334391a576dd47ece",
+  "en": "%p046What, we're done already?!\nI've got plenty of fight left in me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.086",
+  "sig": "ac0f4e864c3fdd0d79db",
+  "en": "%p045Hmm. I suppose we have no choice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.087",
+  "sig": "bc4cfd871bb185c0f411",
+  "en": "%p011Are the days of the sword over already?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.088",
+  "sig": "57adb86b2ac8c59ce4e3",
+  "en": "%p053You sent for me, sir?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.089",
+  "sig": "ed9de7f95b0feb0d1070",
+  "en": "%p011I have a favor to ask. I want you\nto take this back to my hometown.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.090",
+  "sig": "7a403fb324275e48effc",
+  "en": "%p053Hijikata...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.091",
+  "sig": "e043ddf423bc0881e952",
+  "en": "%p053You can't mean...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.092",
+  "sig": "281e655c5f79b1df8d46",
+  "en": "%p011Yes. I expect this is where I'll die.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.093",
+  "sig": "c41f9832bd3a407b4851",
+  "en": "%p053Please take me with you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.094",
+  "sig": "673a598b036b8f54daf1",
+  "en": "%p011No. In the age to come, we'll need\nthe strength of young men like you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.095",
+  "sig": "694edbb1cf852787280c",
+  "en": "%p011Tell everyone back home Hijikata\nToshizo died with honor, as a samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.096",
+  "sig": "b031520f8a8c01733a20",
+  "en": "%p053Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.097",
+  "sig": "68f3738c00e163fae749",
+  "en": "%p011Kondo, Soji... I'll be with you soon.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.098",
+  "sig": "39d5e882e4fd7d53e816",
+  "en": "%p267Hyaaah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.099",
+  "sig": "f3aa9ade853b89771e0b",
+  "en": "%p268Aaaah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.100",
+  "sig": "fa6fb700968bbfd2c30a",
+  "en": "%p267Gah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.101",
+  "sig": "e405038f504a4d549129",
+  "en": "%p011Watch closely. This is what\nit means to be a samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1307.102",
+  "sig": "8345e0e5262bf9a818ae",
+  "en": "%p050This is how a samurai dies!",
+  "status": "reviewed"
+ }
+]

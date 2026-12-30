@@ -1,0 +1,428 @@
+[
+ {
+  "id": "E393730",
+  "sig": "9c090b92b3075c4c521a",
+  "en": "Ch. %d   Day %d",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3951D0",
+  "sig": "87652be9fb123969fc0a",
+  "en": "No. 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3951D8",
+  "sig": "4fb2b6f61c5f9b196600",
+  "en": "No. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3951E0",
+  "sig": "22dfcaf166c1a74c8b2a",
+  "en": "No. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3951E8",
+  "sig": "5c6e2887080501ad719f",
+  "en": "No. 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3951F0",
+  "sig": "f753270f891a1785d839",
+  "en": "No. 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3951F8",
+  "sig": "26bc387ec87b90f6e58f",
+  "en": "No. 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395200",
+  "sig": "4fb318db128a7739c615",
+  "en": "No. 7",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395208",
+  "sig": "3503390d5479e5d53a15",
+  "en": "No. 8",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395210",
+  "sig": "a83f29a3c6a7ec3912c0",
+  "en": "No. 9",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395218",
+  "sig": "9471053607aa6da29ec1",
+  "en": "No. 10",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395220",
+  "sig": "389b12bda69342bebeff",
+  "en": "Restor.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395228",
+  "sig": "d20f10d2681bf84e5fbb",
+  "en": "Shogun.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395230",
+  "sig": "e54e56779b9f1fdf3079",
+  "en": "Ch. 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395238",
+  "sig": "886333efcd6b968e4da1",
+  "en": "Ch. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395240",
+  "sig": "11fcba82240b07b7dc92",
+  "en": "Ch. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395248",
+  "sig": "da86c68bb3f9353d5707",
+  "en": "Ch. 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395250",
+  "sig": "b8f00779915526d91cc2",
+  "en": "Ch. 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395258",
+  "sig": "09bf406fb10cfb746ca6",
+  "en": "Ch. 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395260",
+  "sig": "e12f22cc810f0c88851c",
+  "en": "0",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395268",
+  "sig": "620f5b7c5f0ffca8d5e4",
+  "en": "1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395270",
+  "sig": "9f7f0bdaac2f6d4008ef",
+  "en": "2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395278",
+  "sig": "0f1e067225b5153675a9",
+  "en": "3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395280",
+  "sig": "1e0c0857cf1877e07c31",
+  "en": "4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395288",
+  "sig": "a663f794b1226fe25e40",
+  "en": "5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395290",
+  "sig": "516b21380724ba5bacb1",
+  "en": "6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395298",
+  "sig": "b15c39cd0a45da161d77",
+  "en": "7",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3952A0",
+  "sig": "2a565720968e823e7822",
+  "en": "8",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3952A8",
+  "sig": "0de3ba7f01e0cc42a9d6",
+  "en": "9",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395310",
+  "sig": "061e810deec866dc7c4c",
+  "en": " Day ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395340",
+  "sig": "12bd09d0a890bcafdbc0",
+  "en": " Empty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979C8",
+  "sig": "87652be9fb123969fc0a",
+  "en": "No. 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979D0",
+  "sig": "4fb2b6f61c5f9b196600",
+  "en": "No. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979D8",
+  "sig": "22dfcaf166c1a74c8b2a",
+  "en": "No. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979E0",
+  "sig": "5c6e2887080501ad719f",
+  "en": "No. 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979E8",
+  "sig": "f753270f891a1785d839",
+  "en": "No. 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979F0",
+  "sig": "26bc387ec87b90f6e58f",
+  "en": "No. 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3979F8",
+  "sig": "4fb318db128a7739c615",
+  "en": "No. 7",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A00",
+  "sig": "3503390d5479e5d53a15",
+  "en": "No. 8",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A08",
+  "sig": "a83f29a3c6a7ec3912c0",
+  "en": "No. 9",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A10",
+  "sig": "9471053607aa6da29ec1",
+  "en": "No. 10",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A38",
+  "sig": "389b12bda69342bebeff",
+  "en": "Restoration",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A40",
+  "sig": "d20f10d2681bf84e5fbb",
+  "en": "Shogunate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A48",
+  "sig": "e54e56779b9f1fdf3079",
+  "en": "Ch. 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A50",
+  "sig": "886333efcd6b968e4da1",
+  "en": "Ch. 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A58",
+  "sig": "11fcba82240b07b7dc92",
+  "en": "Ch. 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A60",
+  "sig": "da86c68bb3f9353d5707",
+  "en": "Ch. 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A68",
+  "sig": "b8f00779915526d91cc2",
+  "en": "Ch. 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A70",
+  "sig": "09bf406fb10cfb746ca6",
+  "en": "Ch. 6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A78",
+  "sig": "e12f22cc810f0c88851c",
+  "en": "0",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A80",
+  "sig": "620f5b7c5f0ffca8d5e4",
+  "en": "1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A88",
+  "sig": "9f7f0bdaac2f6d4008ef",
+  "en": "2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A90",
+  "sig": "0f1e067225b5153675a9",
+  "en": "3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A98",
+  "sig": "1e0c0857cf1877e07c31",
+  "en": "4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397AA0",
+  "sig": "a663f794b1226fe25e40",
+  "en": "5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397AA8",
+  "sig": "516b21380724ba5bacb1",
+  "en": "6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397AB0",
+  "sig": "b15c39cd0a45da161d77",
+  "en": "7",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397AB8",
+  "sig": "2a565720968e823e7822",
+  "en": "8",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397AC0",
+  "sig": "0de3ba7f01e0cc42a9d6",
+  "en": "9",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397B28",
+  "sig": "061e810deec866dc7c4c",
+  "en": " Day ",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397B60",
+  "sig": "a50ce4ec92b050e11cf4",
+  "en": " Empty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A18",
+  "sig": "fd20c3df71f8c078f406",
+  "en": "Normal",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397A28",
+  "sig": "72bf4be05d4243d50427",
+  "en": "Easy",
+  "status": "reviewed"
+ },
+ {
+  "id": "T988.000",
+  "sig": "6bba0261d2c450e71c59",
+  "en": "Day",
+  "status": "reviewed"
+ },
+ {
+  "id": "T968.002",
+  "sig": "c9f9419123ef32ae39cf",
+  "en": "Paused",
+  "status": "reviewed"
+ },
+ {
+  "id": "T971.002",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T971.003",
+  "sig": "06c5c5b70f27ad04db27",
+  "en": "KO",
+  "status": "reviewed"
+ },
+ {
+  "id": "T971.005",
+  "sig": "8f8249459ccaefa2a49c",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T971.007",
+  "sig": "7d195f67656372023fb6",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T971.029",
+  "sig": "ad9eb22e32c57851e596",
+  "en": "Near Exit!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T971.015",
+  "sig": "9f6b90d1e20c2ece8e78",
+  "en": "Tam|Edo|Itto|Kob|Sat|Oth|Spr|Cho|Bay|I|II",
+  "status": "reviewed"
+ }
+]

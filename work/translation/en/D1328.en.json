@@ -1,0 +1,890 @@
+[
+ {
+  "id": "D1328.000",
+  "sig": "bcbb54f92d0d5b2b0a14",
+  "en": "%p052I see you're training as hard as ever.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.001",
+  "sig": "382cabb31e1d8057428a",
+  "en": "%p052By the way, have you heard about the man\nposing as one of the Shinsengumi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.002",
+  "sig": "4415a587ba18efcc7155",
+  "en": "%p052Some ronin keeps borrowing\nmoney in our name, apparently.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.003",
+  "sig": "8917297ff7ce75ba3f6d",
+  "en": "%p052He's far worse than the ronin who preach\nloyalty to the Emperor and expulsion.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.004",
+  "sig": "b02ab01ce3d421ed9a49",
+  "en": "%p052We'll have to cut him down soon.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.005",
+  "sig": "f7ab474bdaae2461809a",
+  "en": "%p089I'm with the dreaded Shinsengumi! Surely\nit wouldn't hurt to lend me a little money?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.006",
+  "sig": "50ecf3288d7c0fbd7fc2",
+  "en": "%p221B-But...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.007",
+  "sig": "4922eb86daa8ff074b95",
+  "en": "%p089Just shut up and...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.008",
+  "sig": "190f8c77ef37795672dd",
+  "en": "%p000Hey.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.009",
+  "sig": "49d41a8fb1cf28ec3fe6",
+  "en": "%p089Huh? Is that any way to address\na member of the Shinsengumi...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.010",
+  "sig": "80f05874e592869c6322",
+  "en": "%p000If you're a member of the Shinsengumi,\nyou know our code, of course.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.011",
+  "sig": "5022d2f27906b61e1277",
+  "en": "%p000No member shall raise funds without permission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.012",
+  "sig": "1b42b7160b08fc881f0f",
+  "en": "%p000Anyone in violation...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.013",
+  "sig": "fb11b8633871a1f67b8c",
+  "en": "%p000...shall be ordered to commit seppuku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.014",
+  "sig": "62f83586c024a8cbd17b",
+  "en": "%p089A-Aaagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.015",
+  "sig": "e2f0e0c91acdbc69df38",
+  "en": "%p000Stop!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.016",
+  "sig": "a08aab8fefc2478af235",
+  "en": "%p011It seems a great many lawless\nronin are hiding in Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.017",
+  "sig": "69107b58d97318edc8fa",
+  "en": "%p011The coup forced them underground.\nThey may try something drastic.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.018",
+  "sig": "82e8d7496f8b330eb226",
+  "en": "%p011We've had word of ronin coming and going\nat a merchant house called the Masuya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.019",
+  "sig": "793d4f83c896bbb97667",
+  "en": "%p011I suspect the proprietor, Masuya Kiuemon.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.020",
+  "sig": "1f376dce0ffa483dcdb5",
+  "en": "%p011We'll need to question him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.021",
+  "sig": "0fecea4618be3efda2c0",
+  "en": "%p048It's our first mission together.\nI'm Takeda Kanryusai, captain of the Sixth Unit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.022",
+  "sig": "33c12758005ace94bde0",
+  "en": "%p000It's an honor, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.023",
+  "sig": "e835c8181d63e1f9ceb5",
+  "en": "%p048Masuya Kiuemon is said\nto be hiding in this mansion.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.024",
+  "sig": "3c07857fd506d43f1a0e",
+  "en": "%p048I trust you've heard about\nhis suspected ties to the lawless ronin.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.025",
+  "sig": "ebcafa84241090189abe",
+  "en": "%p048Our mission is to capture him so we\ncan learn what the ronin are plotting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.026",
+  "sig": "28394b1c4437a660626c",
+  "en": "%p048You mustn't kill him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.027",
+  "sig": "9b3d7ff1ef9a443efc56",
+  "en": "%p000Understood, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.028",
+  "sig": "19fb6b2d4b92ad6df344",
+  "en": "%p096Th-The Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.029",
+  "sig": "6a164eaa48883388f3d4",
+  "en": "%p011We've learned Masuya Kiuemon's true identity.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.030",
+  "sig": "5bcf120864f350e29900",
+  "en": "%p011He's Furutaka Shuntaro of Omi.\nJust as I thought, he has ties to the ronin.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.031",
+  "sig": "d5ee06db6ae6f7671088",
+  "en": "%p000What exactly are they planning?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.032",
+  "sig": "3317827d4d1aa3128380",
+  "en": "%p011The bastards have cooked\nup something monstrous.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.033",
+  "sig": "b78e2bdafe86557feb3a",
+  "en": "%p011They plan to set fire to Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.034",
+  "sig": "5ee81332bb38ad5212f3",
+  "en": "%p000Fire?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.035",
+  "sig": "f5b0556d8d0f2daa6f0c",
+  "en": "%p011They'll light the fires on a windy day\nand abduct the Emperor in the confusion!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.036",
+  "sig": "076a4ef3c5a4400cf1c1",
+  "en": "%p011That's their plan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.037",
+  "sig": "2789f1fe8d79cf2e3453",
+  "en": "%p000We can't let them do that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.038",
+  "sig": "cc61fa3f822002933091",
+  "en": "%p011Of course not.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.039",
+  "sig": "cd53ad08da0e106120d5",
+  "en": "%p011The honor of the Shinsengumi is at stake.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.040",
+  "sig": "7a286770c5e8f98246ef",
+  "en": "%p010We uncovered a plot when we captured\nFurutaka Shuntaro, a ronin allied to Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.041",
+  "sig": "b983974bb155bc645a0f",
+  "en": "%p010A terrible plot to burn Kyoto\nand abduct the Emperor.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.042",
+  "sig": "33db08fdb6a4a4ea5aea",
+  "en": "%p010We must stop it at all costs.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.043",
+  "sig": "0346582c2ff1f6942873",
+  "en": "%p010There are two places where we believe\nthese lawless ronin may be meeting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.044",
+  "sig": "717a41397e19d205f53e",
+  "en": "%p010The Ikedaya and the Shikokuya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.045",
+  "sig": "4e2ed32fb62278a7850e",
+  "en": "%p010We'll split into two groups and raid them both.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.046",
+  "sig": "2aacbe8efba0a88bb92e",
+  "en": "%p010I'll lead the men going to the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.047",
+  "sig": "ab6d30d8d9632a62ccd4",
+  "en": "%p010Toshi! You take command\nof the men going to the Shikokuya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.048",
+  "sig": "934eb7d6f4245299d9a3",
+  "en": "%p011Understood.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.049",
+  "sig": "07b563fea0208c8aa169",
+  "en": "%p044I'm itching for a fight!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.050",
+  "sig": "57ca0b04fb2183570ec9",
+  "en": "%p045I hear Yamanami's been feeling poorly.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.051",
+  "sig": "4cc16d4c1313a3a8254a",
+  "en": "%p046Well, let's raise a little hell for him, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.052",
+  "sig": "866f4310ada382d97508",
+  "en": "%p012The Ikedaya or the Shikokuya...\nWhich will it be?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.053",
+  "sig": "0ce603ee03949cf6f65e",
+  "en": "%p000Either way, I'll see to it that this plot fails.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.054",
+  "sig": "0fb474ac7a8703b826b8",
+  "en": "%p010Everyone ready?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.055",
+  "sig": "6b2b166a049e36b0e916",
+  "en": "%p010Open up! Official inspection!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.056",
+  "sig": "58584ab4ce545020d182",
+  "en": "%p256Th-The Shinsengumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.057",
+  "sig": "e12449efa1577b434b09",
+  "en": "%p200The Shinsengumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.058",
+  "sig": "82b7079a33d6e3be5d98",
+  "en": "%p045So we picked the right one.\nLooks like I won my bet with Harada.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.059",
+  "sig": "780eea591d5c17f781d3",
+  "en": "%p012You owe me a treat, Nagakura.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.060",
+  "sig": "ad2c9c16252552913bff",
+  "en": "%p000You two, here they come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.061",
+  "sig": "165b9056b6fdd9c0eca5",
+  "en": "%p010Attack!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.062",
+  "sig": "f05e8644895c900d605d",
+  "en": "%p027To think our cause should end like this...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.063",
+  "sig": "179fae60586e82ccf530",
+  "en": "%p024Miyabe!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.064",
+  "sig": "917d36e558e479616f44",
+  "en": "%p027Yoshida! I told you to run!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.065",
+  "sig": "6b10abdd33fe203e716b",
+  "en": "%p024I can't just run away and leave you here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.066",
+  "sig": "a44707c1597b56e74c8d",
+  "en": "%p024I'll fight, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.067",
+  "sig": "d7c37c4d2ea15f6c5772",
+  "en": "%p045Well, that seems to have taken care of them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.068",
+  "sig": "c3a20a40c4ee522a53c7",
+  "en": "%p012That was a close call...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.069",
+  "sig": "4aa869b8fd96aaa9ef17",
+  "en": "%p010Soji?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.070",
+  "sig": "64791326ef6313a18d3b",
+  "en": "%p012Don't worry about me.\nI think I've caught a little cold.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.071",
+  "sig": "294b68eddd2d31adde96",
+  "en": "%p010I hope that's all it is...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.072",
+  "sig": "1fb7efe7f8b7a10420a0",
+  "en": "%p000Don't push yourself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.073",
+  "sig": "2c966ee7bea51ea0c1e2",
+  "en": "%p012I never thought you'd worry about me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.074",
+  "sig": "e518cc0a2b030e1729aa",
+  "en": "%p000A sick man would only slow us down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.075",
+  "sig": "1e39d840d5ccc3dd5497",
+  "en": "%p012Ah, there's the man I know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.076",
+  "sig": "8073ab312aa262d82f46",
+  "en": "%p075I never thought the Shinsengumi\nwould catch wind of it...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.077",
+  "sig": "50d74a2acded97270d0c",
+  "en": "%p115Shh! They'll cut us down if they find us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.078",
+  "sig": "63ed5c89072013f0bd80",
+  "en": "%p116The Shinsengumi are probably in the streets,\ntoo. We have to get away somehow.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.079",
+  "sig": "ce83f3ec534e0c568ebe",
+  "en": "%p075We're easier to spot in a group. Let's split up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.080",
+  "sig": "4e93ef1521bc5009c852",
+  "en": "%p052There you are!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.081",
+  "sig": "23e8c7294ff53bbba90e",
+  "en": "%p011Yamazaki.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.082",
+  "sig": "b199916057b90b537651",
+  "en": "%p052It seems the ronin got away...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.083",
+  "sig": "3cc6379746030129298e",
+  "en": "%p011So it seems...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.084",
+  "sig": "e3175838d2cf51140f85",
+  "en": "%p011We failed to foil their plot...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.085",
+  "sig": "e6aba449ee0d1f9ec055",
+  "en": "%p000Damn...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.086",
+  "sig": "434af6a17240d4dd9a8a",
+  "en": "%p075Nimura! Tokita!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.087",
+  "sig": "cd76d612fd4d677b7c12",
+  "en": "%p075Damn you, Shinsengumi...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.088",
+  "sig": "ed0340a82bbdee1cab9a",
+  "en": "%p005We have a problem. They've found us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.089",
+  "sig": "9342d04ab5b4e869db91",
+  "en": "%p001So it seems...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.090",
+  "sig": "482015adfea8f4cdaa33",
+  "en": "%p011You're Katsura Kogoro of Choshu!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.091",
+  "sig": "6a8f07a161ce20eb8448",
+  "en": "%p042Now there's a big catch!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.092",
+  "sig": "ae0dcda7fc3b0587276d",
+  "en": "%p001I won't let you lay a hand on Katsura!\nWe're coming through!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.093",
+  "sig": "bd74e5237d4fbcf67e10",
+  "en": "%p000No, you're not. Prepare yourself!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.094",
+  "sig": "4e93ef1521bc5009c852",
+  "en": "%p052There you are!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.095",
+  "sig": "23e8c7294ff53bbba90e",
+  "en": "%p011Yamazaki.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.096",
+  "sig": "1c9c4adc30b74de698c7",
+  "en": "%p052Their base was the Ikedaya.\nMaster Kondo's already led his men inside.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.097",
+  "sig": "838cde1261b5d9ee8da3",
+  "en": "%p011Knowing Kondo and his men,\nthere's no cause for concern, but...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.098",
+  "sig": "d32610f153ab8e1d61b9",
+  "en": "%p011Soji looked pale.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.099",
+  "sig": "24b528348ab51e120e94",
+  "en": "%p000Okita? What's wrong with him?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.100",
+  "sig": "aea243e28b67b3a7ee55",
+  "en": "%p011He said it was a cold.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.101",
+  "sig": "61660d65ac3086ee55ed",
+  "en": "%p000Oh, is that all?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.102",
+  "sig": "56bed6563ebfa97f5c4a",
+  "en": "%p042It's rare to see you worry about anyone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.103",
+  "sig": "b43561270ab64896fe6b",
+  "en": "%p011Quite. Don't you find Soji hard to handle?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.104",
+  "sig": "d4aaca42853d0d85c5f8",
+  "en": "%p000I do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.105",
+  "sig": "da2c3a0ce2ea91f078bb",
+  "en": "%p000Let's go to the Ikedaya!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.106",
+  "sig": "c8ab50e116c4f832c4ac",
+  "en": "%p047I hear you distinguished\nyourself at the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.107",
+  "sig": "d9e76d47bfa9234a4e81",
+  "en": "%p000Thank you, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.108",
+  "sig": "86039b2cf2ed21235529",
+  "en": "%p047You weren't alone. The Ikedaya raid won\nthe Shinsengumi great acclaim in Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.109",
+  "sig": "7b76458681a6a0199970",
+  "en": "%p047It seems the raid had a far greater\nimpact than any of us realized.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.110",
+  "sig": "3be19fde9f87133bf0d3",
+  "en": "%p047On the shogunate and on those who oppose it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.111",
+  "sig": "bd9e40867cebb64d560f",
+  "en": "%p000Has something happened?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.112",
+  "sig": "d7e37509ad1361130045",
+  "en": "%p047...Choshu's troops are on the march.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.113",
+  "sig": "4cbb9072d198e34465cd",
+  "en": "%p000Choshu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.114",
+  "sig": "6afae2cddd74dc870556",
+  "en": "%p047I hear they're advancing on\nKyoto from three directions.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.115",
+  "sig": "c5a772f865d92259d645",
+  "en": "%p047Some have already reached\nthe Choshu residence in Fushimi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.116",
+  "sig": "09c638b8e346a3d877f6",
+  "en": "%p047They say they want to reinstate the domain\nand the seven nobles ousted in the coup...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.117",
+  "sig": "dc11d248b0c0f27ad550",
+  "en": "%p047But the men Choshu lost at the Ikedaya\nmeant enough to them to move an army.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.118",
+  "sig": "2cee9ac6c6282bd0629e",
+  "en": "%p047If Choshu's troops enter Kyoto, there'll be war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.119",
+  "sig": "73a5b255e8926a36ddae",
+  "en": "%p000I'll simply wield my sword for the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.120",
+  "sig": "e9fb7280573d5d65686e",
+  "en": "%p000Even if it means war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.121",
+  "sig": "73188e53382b7dc065b9",
+  "en": "%p047I see...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.122",
+  "sig": "33af03ea1975a455629b",
+  "en": "%p010By marching on Kyoto, Choshu defies both\nthe shogunate and the imperial court.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.123",
+  "sig": "49b4a9f93c6166298024",
+  "en": "%p010Choshu's army is advancing on\nthe palace where His Majesty resides.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.124",
+  "sig": "fb02b22a0f4fd69d7f66",
+  "en": "%p010We must stop them at all costs!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.125",
+  "sig": "5695732d11c349e1444e",
+  "en": "%p010Be on your guard!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.126",
+  "sig": "2155c73e39bb62fe584d",
+  "en": "%p015We of the Kyoto Mimawarigumi\nwill fight alongside you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.127",
+  "sig": "f104538f97e57fc3330d",
+  "en": "%p010This is Captain Sasaki Tadasaburo of the\nMimawarigumi. Like us, they keep Kyoto safe!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.128",
+  "sig": "35b4e646c778a7135b32",
+  "en": "%p010Let's show him how the Shinsengumi fight!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.129",
+  "sig": "0968f236ea2e7e292c11",
+  "en": "%p044Who'd have thought we'd see war in Kyoto?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.130",
+  "sig": "52cca0116ae02736ae83",
+  "en": "%p046It's our chance to shine!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.131",
+  "sig": "7c200c1cbe62c67e4ee9",
+  "en": "%p045Don't get carried away, you two.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.132",
+  "sig": "fd3d39ddd15baae047cd",
+  "en": "%p095Damn you, Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.133",
+  "sig": "c54eb0638682277dafbe",
+  "en": "%p095How long will you stand in our way?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.134",
+  "sig": "501025558e662a0210d7",
+  "en": "%p000Kyoto's burning...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.135",
+  "sig": "a7911cde7ebed3d04e83",
+  "en": "%p011Someone set it alight...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.136",
+  "sig": "33994320088fb3bb6f2b",
+  "en": "%p010The Choshu troops advancing from the other\ntwo directions have also been routed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.137",
+  "sig": "66dcdd667a417abc2ea5",
+  "en": "%p010I hear they fought near the Hamaguri\nand Sakaimachi Gates.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.138",
+  "sig": "c4c0e465ceb5c1ea7f6d",
+  "en": "%p000So they fought right in the middle of Kyoto...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.139",
+  "sig": "9ca3e22a07d6102fd90a",
+  "en": "%p011We've won this battle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.140",
+  "sig": "848324ce0e8c3292b83d",
+  "en": "%p011But the damage to Kyoto will be severe.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.141",
+  "sig": "886e00401614e390f3bd",
+  "en": "%p000...So this is what it means to go to war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.142",
+  "sig": "e46adb6ca9f67794906a",
+  "en": "%p011Yes, it is.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.143",
+  "sig": "6cdd0b7d6bbcd08ecd72",
+  "en": "%p251Oh, this is your first visit, isn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.144",
+  "sig": "7efe5957fe2236fbc9e4",
+  "en": "%p251It's a pleasure to meet you.\nMy name is Ikumatsu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.145",
+  "sig": "a942126ba1f28eccf2eb",
+  "en": "%p251Are you with the Shinsengumi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.146",
+  "sig": "aa2511b6fe83562a077f",
+  "en": "%p251Oh, I was just thinking how strong you must be.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1328.147",
+  "sig": "55090a551a551e23c07e",
+  "en": "%p251I hope you'll come see me again.",
+  "status": "reviewed"
+ }
+]

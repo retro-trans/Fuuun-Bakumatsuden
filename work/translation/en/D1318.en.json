@@ -1,0 +1,620 @@
+[
+ {
+  "id": "D1318.000",
+  "sig": "bcdb2d0139f7fe880ff6",
+  "en": "%p025Takasugi, I set the fire.\nIt's one hell of a blaze!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.001",
+  "sig": "8a7a5071f6403382c96e",
+  "en": "%p006Good work! That should light a fire\nunder the shogunate's ass, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.002",
+  "sig": "d72fbdb4ca30d8fa9144",
+  "en": "%p016Ha ha! Good one!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.003",
+  "sig": "49945a0f478547d6a9d1",
+  "en": "%p020You've got as foul a mouth as ever.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.004",
+  "sig": "7471ab2177f4d040a9a9",
+  "en": "%p025Here come the guards.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.005",
+  "sig": "229b6b4a00c89e184560",
+  "en": "%p006What spoilsports. They won't even\ngive us time to enjoy the fire.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.006",
+  "sig": "723beff5868c81c08754",
+  "en": "%p006Burn, burn! Let it all burn to the ground!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.007",
+  "sig": "dbd66f60af524ce7dd21",
+  "en": "%p020What are you doing? We're leaving.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.008",
+  "sig": "76a93f89545d9c04e2ff",
+  "en": "%p006Huh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.009",
+  "sig": "2e9fb47da0a1bbd11fd0",
+  "en": "%p020If we linger, more guards will come.\nWe'll be in real trouble if we're caught.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.010",
+  "sig": "ea0a3a1e39cea7a0e0c3",
+  "en": "%p006I wonder if Master Shoin can see it, too...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.011",
+  "sig": "e55d67afcd591d7cc4f9",
+  "en": "%p020See what?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.012",
+  "sig": "47040dc8a309a87be74c",
+  "en": "%p006These flames. Our Ontatetai's signal\nfire to drive out the foreigners.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.013",
+  "sig": "735921e327b7734e7ff3",
+  "en": "%p020Takasugi...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.014",
+  "sig": "97c0339cbc90e8031474",
+  "en": "%p006Well, that's enough sightseeing.\nLet's go home and have a drink to celebrate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.015",
+  "sig": "5b8deacf13a05d9b886c",
+  "en": "%p016Good idea! Let's drink our fill!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.016",
+  "sig": "3be45072b74379bae7d7",
+  "en": "%p006I'm Takasugi Shinsaku. Let me through.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.017",
+  "sig": "40597ba5943ffb892586",
+  "en": "%p260What brings the commander of the Kiheitai here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.018",
+  "sig": "f69587e61ba0a2982e5f",
+  "en": "%p006You've made a mockery of my Kiheitai!\nGet your commander out here. I want an apology!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.019",
+  "sig": "f2753a1d51aaa98c9c71",
+  "en": "%p260Apologize? Why should we\nsamurai apologize to peasants?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.020",
+  "sig": "8210ea9ec392db4196b0",
+  "en": "%p006Who cares if they're peasants\nas long as they can fight?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.021",
+  "sig": "fa48b8d6a20f0892826b",
+  "en": "%p261They just can't stand the fact\nthat we're better than they are.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.022",
+  "sig": "84c2c5ba65f2a68a19c7",
+  "en": "%p006Hey! When did you lot get here?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.023",
+  "sig": "86c07f7fd6eb46af016f",
+  "en": "%p261You spineless samurai are all talk!\nYou bark because you're weak!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.024",
+  "sig": "ee498fb6c44a044adea6",
+  "en": "%p260Shut up! You're just a peasant!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.025",
+  "sig": "935c384bd436e4ddc332",
+  "en": "%p261You bastard! You'll pay for that! Get him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.026",
+  "sig": "ecf7de1513f5f805dadf",
+  "en": "%p006Did this get a little out of hand?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.027",
+  "sig": "b8c558ca007792e05fd7",
+  "en": "%p086Peasants can never take the place of samurai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.028",
+  "sig": "c1ed3b1ae065afe7ad26",
+  "en": "%p022Oh, Takasugi! How did it go?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.029",
+  "sig": "2a305ff9118d2114bcdc",
+  "en": "%p006They told me to step down as\ncommander of the Kiheitai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.030",
+  "sig": "544e964d553681540cb2",
+  "en": "%p022No...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.031",
+  "sig": "52421648beab8b2acd2a",
+  "en": "%p028What did you expect after all that commotion?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.032",
+  "sig": "14707a30b892961b3e09",
+  "en": "%p022But that wasn't Takasugi's fault!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.033",
+  "sig": "5dc919adcf784a340397",
+  "en": "%p006I don't mind. I'd have quit even\nif they hadn't told me to!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.034",
+  "sig": "9581f7156bab7a7248aa",
+  "en": "%p022What about the Kiheitai?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.035",
+  "sig": "6fddce484277c72ddfd0",
+  "en": "%p006I'm leaving it to you lot!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.036",
+  "sig": "0702c5365313b49087e1",
+  "en": "%p022You can't just leave it to us...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.037",
+  "sig": "c4d1c021d1b340059f13",
+  "en": "%p006You'll manage, won't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.038",
+  "sig": "0c9cfba956be22892a5d",
+  "en": "%p022Takasugi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.039",
+  "sig": "24935c525e634f283736",
+  "en": "%p006Men, the time has come for us to rise!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.040",
+  "sig": "cb25ec6722ff62ab327a",
+  "en": "%p006We'll raid the Shinchi office,\nthen seize the warships at Mitajiri!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.041",
+  "sig": "696df0a37ba302677007",
+  "en": "%p006Let's show them what the men\nof Choshu are made of!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.042",
+  "sig": "944dac1a157c73d90c7f",
+  "en": "%p016All right! Let's do it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.043",
+  "sig": "38d4b169b8d78f888c11",
+  "en": "%p006Yamagata, the Kiheitai will\nfight with us, won't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.044",
+  "sig": "9291f074a74500892f0a",
+  "en": "%p022...We can't.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.045",
+  "sig": "79877f3e67bbee31fac2",
+  "en": "%p006How the hell do you know if you don't try?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.046",
+  "sig": "e7af252edde09569f19b",
+  "en": "%p006Fine, then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.047",
+  "sig": "15d6fb3786a9b7b5cf49",
+  "en": "%p006I'm not like you lot.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.048",
+  "sig": "7c919855b1e0ee16cc70",
+  "en": "%p006One mile, one mile of loyalty. Two miles,\ntwo miles of duty. That's all I can give.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.049",
+  "sig": "401ce0bed0c9d8fa92df",
+  "en": "%p016Now that's a man! I'll follow you anywhere!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.050",
+  "sig": "947c2042d3fff3c655fc",
+  "en": "%p016Yamagata, come with us!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.051",
+  "sig": "99097cb1623af858e0d0",
+  "en": "%p022No, thanks. I'm done getting\ndragged into his schemes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.052",
+  "sig": "ac8fbb66abbb849e9101",
+  "en": "%p016I see...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.053",
+  "sig": "0bf95abdfc5f33c142e1",
+  "en": "%p016Well, then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.054",
+  "sig": "06cf8e9cb25c9ce18530",
+  "en": "%p102You think you can get away with this outrage?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.055",
+  "sig": "7737d2af05d3ada6312a",
+  "en": "%p006Ha ha ha! We've got the warships.\nNow we can raise as much hell as we like!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.056",
+  "sig": "5c805f2e78add99e6e67",
+  "en": "%p016Sounds good to me! Let's keep at it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.057",
+  "sig": "6466a05ba941708a709a",
+  "en": "%p006I'm not even afraid of the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.058",
+  "sig": "15733f9bf3a8da691402",
+  "en": "%p016Huh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.059",
+  "sig": "f392eeb1a837bc47120c",
+  "en": "%p016Oh, of course!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.060",
+  "sig": "f618d1aabb8dafbb5279",
+  "en": "%p006Now it's getting interesting!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.061",
+  "sig": "c12fdde9612ee6c2121c",
+  "en": "%p006What happened? Did you use up\nall your spirit at the start?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.062",
+  "sig": "217f76e3f1844a1db549",
+  "en": "%p022Takasugi, what are you doing here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.063",
+  "sig": "ad2f5f88acfc3d11a2ce",
+  "en": "%p006I did found the Kiheitai, you know.\nI was worried, so I came to check on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.064",
+  "sig": "996bef1a8b284e6198ee",
+  "en": "%p016Now that Takasugi's here,\nwe're sure to win a great victory!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.065",
+  "sig": "c30f151e1d6920d4d5ee",
+  "en": "%p006I'd have come sooner,\nbut someone didn't tell me a damn thing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.066",
+  "sig": "58716f119d9e0fbabe8d",
+  "en": "%p022I thought you might hold it against me\nthat I didn't join you when you rose up...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.067",
+  "sig": "426ac1f30b062cecbfdf",
+  "en": "%p006Come on, we're friends!\nHow could I hold that against you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.068",
+  "sig": "0c9cfba956be22892a5d",
+  "en": "%p022Takasugi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.069",
+  "sig": "9b3051d7958b73b4f7a7",
+  "en": "%p006Leave the rest to me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.070",
+  "sig": "d26139d69e190a32b01a",
+  "en": "%p099How dare you defy the domain! I'll cut you down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.071",
+  "sig": "80cc82663520129b2db1",
+  "en": "%p087What do we do? At this rate, we'll lose.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.072",
+  "sig": "6d9275f47086edd1b337",
+  "en": "%p080We'll have to manage on our own.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.073",
+  "sig": "b402cb9bec03cf11ee40",
+  "en": "%p080Defy the shogunate and we're done for.\nWe must win if our domain is to survive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.074",
+  "sig": "e166c8a188ba5e5e54ae",
+  "en": "%p006Right! Let's run them down\nand finish them off in one go!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.075",
+  "sig": "23ce73d3bc4a13cc3a91",
+  "en": "%p022Please wait.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.076",
+  "sig": "0b5491f04985a3f3c32d",
+  "en": "%p022Shouldn't we pull into\nYamaguchi first and regroup?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.077",
+  "sig": "0aab425a048827913644",
+  "en": "%p006But you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.078",
+  "sig": "3cf2034a4dbd0dba15af",
+  "en": "%p016Exactly! What are you talking about?\nWe've got Takasugi with us!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.079",
+  "sig": "9569b83a2ea7d6845fa0",
+  "en": "%p006All right. Either way, we've won.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.080",
+  "sig": "2e9635b3819a7da0c78c",
+  "en": "%p006We'll attack all at once\nwith the detachment near Tanoura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.081",
+  "sig": "318f6a2448f4254f04bf",
+  "en": "%p022Well...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.082",
+  "sig": "20e883f4cfeddc31edc4",
+  "en": "%p006Why the long face? This time we'll\ndrive off the shogunate's troops!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.083",
+  "sig": "e542be19e3ff66cc9a83",
+  "en": "%p035That last fleet attack really hit home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.084",
+  "sig": "16b5043f84292cc0ef31",
+  "en": "%p006I bet that scared the hell out of them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.085",
+  "sig": "a807a84fefa30a1a3bf6",
+  "en": "%p022I hope it goes as well this time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.086",
+  "sig": "4323e25da11674ee411e",
+  "en": "%p035It looks like they're ready at Tanoura, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.087",
+  "sig": "d331b8891b3731b098fc",
+  "en": "%p006Right, let's get started! We've got nothing\nto fear from that gutless shogunate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.088",
+  "sig": "1de633fbd8560e5dbbd5",
+  "en": "%p091Damn Choshu! They're getting cocky.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.089",
+  "sig": "8c4c18b91c01efcffc1a",
+  "en": "%p091This is bad. Join up with our men at Tanoura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.090",
+  "sig": "c83a19b8d9155ef8102a",
+  "en": "%p006Damn! They're making a run for it. After them!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.091",
+  "sig": "0f469c1f6aa45595cbf6",
+  "en": "%p091We should be safe now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.092",
+  "sig": "394aa8f6a6afb830e086",
+  "en": "%p091What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.093",
+  "sig": "2cb74f2875a7726d35ca",
+  "en": "%p006You're not getting away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.094",
+  "sig": "13d9d09f4c152fd72f2b",
+  "en": "%p091N-No...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.095",
+  "sig": "42d4b98fb2eb009a47da",
+  "en": "%p006Come on, face your fate like a samurai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.096",
+  "sig": "ea3d0261666b92d63c74",
+  "en": "%p022I can't believe we actually won...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.097",
+  "sig": "b06e42138fa532181941",
+  "en": "%p006Oh, we've got a long way to go.\nThe real fight starts now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.098",
+  "sig": "7d695a8d7125de854aca",
+  "en": "%p035Are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.099",
+  "sig": "7421a85207ad10f1b91d",
+  "en": "%p006Yeah. Like hell I'm dying here!\nIt's just getting interesting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.100",
+  "sig": "73121fd77e2739093e03",
+  "en": "%p022That's true.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.101",
+  "sig": "3db216b3cab41a581d9e",
+  "en": "%p006The whole world's about to turn upside down!\nWhat could be more fun?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1318.102",
+  "sig": "53b8d19bbb36e128afb1",
+  "en": "%p006Master Shoin, please wait just a little longer.",
+  "status": "reviewed"
+ }
+]

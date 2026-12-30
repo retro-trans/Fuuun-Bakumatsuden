@@ -1,0 +1,110 @@
+[
+ {
+  "id": "T1062.000",
+  "sig": "2aa03ff970bb036b3706",
+  "en": "Historical|Coming",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1062.001",
+  "sig": "5bf65dd5065603617066",
+  "en": "Action|Jan. 20, 2005",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1067.000",
+  "sig": "54234366f76bc96bd414",
+  "en": "you have equipped.|Move|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1067.001",
+  "sig": "564267194e56acf374a3",
+  "en": "Edit Arts|Edit Forms|Draw Skills|Learned Arts|Edit the two sword styles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1068.000",
+  "sig": "54234366f76bc96bd414",
+  "en": "you have equipped.|Move|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1068.001",
+  "sig": "564267194e56acf374a3",
+  "en": "Edit Arts|Edit Forms|Draw Skills|Learned Arts|Edit the two sword styles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1080.015",
+  "sig": "1b42018053428082ff6a",
+  "en": "Kyoto - Outside Hamaguri Gate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1080.018",
+  "sig": "8b301083433d5460d924",
+  "en": "Protect a VIP|Guard the Estate|Battle of Toba-Fushimi|Special|Attack the Shinsengumi|Teradaya Raid|Key|Assassinate a VIP|Standard Mission       Allies  3",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1081.016",
+  "sig": "1b42018053428082ff6a",
+  "en": "Kyoto - Outside Hamaguri Gate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1081.017",
+  "sig": "9f970ecfda526114321f",
+  "en": "Mission Briefing|Word is that Choshu radicals|plan to kill one of our men,|Yamada Gonzaemon.|Escort him safely to the|pleasure quarter.|Confirm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.020",
+  "sig": "0b19d441119508c880e9",
+  "en": "Player Name (8 max.)|Ono-ha Itto|Saigo Takamori|Jigen|Available|Deploy",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.022",
+  "sig": "9b48d70451e0f2ddc584",
+  "en": "Nakamura Hanjiro|Katsura Kogoro|Sakamoto Ryoma|Nakaoka Shintaro|Takasugi Shinsaku|Saigo Takamori",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.023",
+  "sig": "2f49b35ca333c5e022d0",
+  "en": "Fame",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1083.000",
+  "sig": "357495e8fa05f001cb2b",
+  "en": "Family    Given|Fame  +99|KOs  999|Harada Sanosuke|Bond  -99|KOs  999|Hijikata Toshizo|Bond  +99|KOs  999|Retreat|The latest portraits are missing.|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1083.004",
+  "sig": "7eff38032fd241d3ba0e",
+  "en": "Mission Aborted",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1083.005",
+  "sig": "cb7212efa778800e0b28",
+  "en": "Mission Clear",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1083.006",
+  "sig": "b57ee4b481959afae46e",
+  "en": "Mission Failed",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1083.007",
+  "sig": "6ba4e6e395171c718cef",
+  "en": "Results|Total KOs|999|Time|59m 59s|Defeated|Family    Given|Fighter 1|Fighter 2|Others|Sample mission report.",
+  "status": "reviewed"
+ }
+]

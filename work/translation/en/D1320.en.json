@@ -1,0 +1,722 @@
+[
+ {
+  "id": "D1320.000",
+  "sig": "82d231695c18c4f271c9",
+  "en": "%p250To drive out the foreigners in place of\nour timid shogunate, we need one thing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.001",
+  "sig": "343e90e95bdb4a240c85",
+  "en": "%p000What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.002",
+  "sig": "ce05a753c766c6333252",
+  "en": "%p250I hear you've offered to help us\nin the Tosa Loyalist Party.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.003",
+  "sig": "a8f47e9cbf85946537a1",
+  "en": "%p000Y-Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.004",
+  "sig": "34bcef3c3d0e95133e2c",
+  "en": "%p250What we need is the strength\nof young people like you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.005",
+  "sig": "5eb03241c37e197511d7",
+  "en": "%p000Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.006",
+  "sig": "d7f05233af50850c4930",
+  "en": "%p000I'll do all I can to honor the Emperor\nand drive out the foreigners!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.007",
+  "sig": "a2aa10356a94e2df859c",
+  "en": "%p003Now that's what I like to hear!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.008",
+  "sig": "b504c1a890b640155c2a",
+  "en": "%p250Aza! Where are your manners?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.009",
+  "sig": "987f76f75054eb10507c",
+  "en": "%p000Aza?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.010",
+  "sig": "a9f9c2306572581379a1",
+  "en": "%p003That's me. We call Master Takechi \"Agi.\"\nHe's got quite an agi on him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.011",
+  "sig": "84c933816111facddbcd",
+  "en": "%p000Agi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.012",
+  "sig": "8e9ec6227b142a93e3a2",
+  "en": "%p250It means \"chin\" in the Tosa dialect.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.013",
+  "sig": "161f5334ec8fb4771145",
+  "en": "%p003I wanted to come say hello to you, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.014",
+  "sig": "2a205ab797c72d00112e",
+  "en": "%p003I'm Sakamoto Ryoma. Good to meet you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.015",
+  "sig": "df710f13c97ffc55ec73",
+  "en": "%p000It's a pleasure to meet you, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.016",
+  "sig": "84919131c0fc9f6ab11c",
+  "en": "%p004Hey.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.017",
+  "sig": "1d098eeef9b9a9f4c454",
+  "en": "%p004You're the kid Master Takechi\nwas talking about.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.018",
+  "sig": "3776eb0077ed772a648d",
+  "en": "%p000Pardon?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.019",
+  "sig": "292c73888843de36870f",
+  "en": "%p018I'm Tanaka Shinbei.\nThis here's Okada Izo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.020",
+  "sig": "c3f442490abf2c7ae415",
+  "en": "%p000You're the Mans...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.021",
+  "sig": "7feea65abd3bcdd12db8",
+  "en": "%p018That's right! We're the Manslayers\nwho've got Kyoto in an uproar!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.022",
+  "sig": "36502a0ed10174f77cf3",
+  "en": "%p018You've got a look about you, lad.\nI'd say you've got guts.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.023",
+  "sig": "d63448e4fe392258370c",
+  "en": "%p004What's a kid like this good for?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.024",
+  "sig": "3deb0a9a7d73d99d8cc7",
+  "en": "%p000Wha...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.025",
+  "sig": "fba616561aa764d26739",
+  "en": "%p018You're a hard man, Okada!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.026",
+  "sig": "952f3c1ccb48cf7d1635",
+  "en": "%p018I reckon this lad knows his way\naround a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.027",
+  "sig": "099dfee22897815d7ee0",
+  "en": "%p018See you around!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.028",
+  "sig": "64ebad5ef51695c3f9d0",
+  "en": "%p250There's someone I'd like you to kill.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.029",
+  "sig": "94a2fd767c32b4dfe03d",
+  "en": "%p250Have you heard of Yoshida Toyo?\nHe's a senior councilor in Tosa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.030",
+  "sig": "c3e575959222be163ea9",
+  "en": "%p250He hinders our cause of honoring the Emperor\nand expelling foreigners. I want him dead.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.031",
+  "sig": "ffeb650d7f662dfe3928",
+  "en": "%p250If you fail, you'll pay dearly, of course.\nI'm counting on your skill.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.032",
+  "sig": "1bde8cced4c4f67d1397",
+  "en": "%p000You're sure Yoshida Toyo will come this way?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.033",
+  "sig": "9112811cc1784fa0ff31",
+  "en": "%p033No doubt about it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.034",
+  "sig": "04de84444a60e1e3294e",
+  "en": "%p000I'll cut him down. You have my word.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.035",
+  "sig": "8ff118b4097415a413a0",
+  "en": "%p038Here he comes!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.036",
+  "sig": "68a903c652360a2901d4",
+  "en": "%p100Thank you for your trouble.\nYou needn't see me any farther.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.037",
+  "sig": "43a53dbbd6d877cc38f9",
+  "en": "%p075Unused slot. If this appears in-game,\nplease notify Konno.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.038",
+  "sig": "6cdf2c8c4e4f8febaaa3",
+  "en": "%p003I hear you killed Yoshida Toyo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.039",
+  "sig": "d359186b96f4df426752",
+  "en": "%p000Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.040",
+  "sig": "cf0aa3a1dfad08a143e0",
+  "en": "%p003...I can't say I approve.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.041",
+  "sig": "2c48dbec5b412311b4d3",
+  "en": "%p000What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.042",
+  "sig": "cadc875a40a05a3ed42b",
+  "en": "%p003Isn't assassination a bit drastic?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.043",
+  "sig": "96038528caf9912e964b",
+  "en": "%p000We have no choice if we're to honor\nthe Emperor and expel the foreigners.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.044",
+  "sig": "a83cc7b7abe327a0cee8",
+  "en": "%p003Surely there's another way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.045",
+  "sig": "df00796de315d04e0754",
+  "en": "%p000That's a strange thing for a member\nof the Tosa Loyalist Party to say.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.046",
+  "sig": "e9ef8e4d302391c0801d",
+  "en": "%p003Now that's a fearsome look!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.047",
+  "sig": "3e0e607c1c0d5b767349",
+  "en": "%p000I can never get the better of you, Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.048",
+  "sig": "2b884813848fe462d735",
+  "en": "%p003Say, I hear you know Saigo of Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.049",
+  "sig": "37c93ac664fee048dd44",
+  "en": "%p000Well, I wouldn't say I know him...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.050",
+  "sig": "a81e4e7a228a0a497b85",
+  "en": "%p000I only met Saigo once as a child, because\nmy father studied under Fujita Toko.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.051",
+  "sig": "52377e34cb7f5427bfdf",
+  "en": "%p003Saigo's someone I'd love to meet.\nThink you could introduce me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.052",
+  "sig": "e480b8a5de81af282303",
+  "en": "%p000What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.053",
+  "sig": "e5f519523e9c9d60f59d",
+  "en": "%p253Have you heard? Something's got\nthe people of Satsuma all worked up.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.054",
+  "sig": "9c8de674b1c587e75a62",
+  "en": "%p253They say Lord Hisamitsu is coming\nto Kyoto from Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.055",
+  "sig": "12ba39fb0338a9de2520",
+  "en": "%p253Lord Hisamitsu... Isn't he the father\nof the lord of Satsuma?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.056",
+  "sig": "0a1f782a9c839af79e7e",
+  "en": "%p253I hear he's coming to crack down on ronin.\nOthers say he'll topple the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.057",
+  "sig": "10cb5e940f26ce2d9b1a",
+  "en": "%p253It's dreadful, isn't it? There's trouble\neverywhere you turn these days.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.058",
+  "sig": "da8fad2814b386855981",
+  "en": "%p003Saigo! I've been wanting to meet you\nfor the longest time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.059",
+  "sig": "78fad6a97d8675e02c13",
+  "en": "%p007Sakamoto of Tosa, was it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.060",
+  "sig": "ad34b28c430271285f35",
+  "en": "%p007I'm sure you know how things stand\nin Satsuma. I'm a busy man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.061",
+  "sig": "f42f791226cb68a2c17b",
+  "en": "%p007You were so insistent that I agreed\nto meet you, if only briefly.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.062",
+  "sig": "233fcd692781eebee177",
+  "en": "%p007But now, if you'll excuse me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.063",
+  "sig": "5195c787a9287d2767fe",
+  "en": "%p003Well, he sure shut me out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.064",
+  "sig": "2f4c0a2fe9f0eb704623",
+  "en": "%p000I told you, Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.065",
+  "sig": "42be2fd0f2be58804ee0",
+  "en": "%p000It was reckless to try to see Saigo\nat a time like this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.066",
+  "sig": "fad7f7aef63315192369",
+  "en": "%p000Still, I do wonder what's going on\nin Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.067",
+  "sig": "32d0ab78ddc986ee9d19",
+  "en": "%p003Word is, Lord Hisamitsu's trip to Kyoto\nhas stirred up quite a fuss.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.068",
+  "sig": "c3b52db59604e2b00907",
+  "en": "%p000Come to think of it, I hear some Satsuma\nsamurai are staying at the Teradaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.069",
+  "sig": "545dfe3a1cf26449bea3",
+  "en": "%p003Oh? Is that right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.070",
+  "sig": "003230d8e4d29a84acda",
+  "en": "%p003...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.071",
+  "sig": "5cda8b9cc5eaf49f9423",
+  "en": "%p003Would you go scout out the Teradaya for me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.072",
+  "sig": "e480b8a5de81af282303",
+  "en": "%p000What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.073",
+  "sig": "124f5931ef2fbce28d37",
+  "en": "%p003I'm counting on you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.074",
+  "sig": "3a4f238c0605a9dbb3c7",
+  "en": "%p000Nasu! Yasuoka!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.075",
+  "sig": "c64344cee73f171c47cb",
+  "en": "%p033Oh, it's you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.076",
+  "sig": "e3f4870703a2b2657a54",
+  "en": "%p033We're heading for Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.077",
+  "sig": "13fcfc7b1ab2eac07dcb",
+  "en": "%p000Choshu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.078",
+  "sig": "f584a7328ba91eb64b9a",
+  "en": "%p033It's about Yoshida Toyo. We need to\nthrow the domain's men off our trail.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.079",
+  "sig": "4de45e6adb7061dc2293",
+  "en": "%p000Nasu...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.080",
+  "sig": "16f08d8258b58d7e93ef",
+  "en": "%p033We can't die yet. We owe it to the Emperor\nto live and drive out the foreigners.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.081",
+  "sig": "d357c9ffe447c3c92cbd",
+  "en": "%p033I'm sure we'll meet again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.082",
+  "sig": "02d7807ef576c3c2fecc",
+  "en": "%p079What brings you here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.083",
+  "sig": "86aba70dcc36fead1b51",
+  "en": "%p000Well... How do you Satsuma men feel about\nhonoring the Emperor and expelling foreigners?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.084",
+  "sig": "9d66a7cebefc7b29d6be",
+  "en": "%p079Oh! You're a fellow Imperial loyalist!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.085",
+  "sig": "602eb9829c3f599126ba",
+  "en": "%p079Good! I'll tell you all about\nwhat I'm fighting for!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.086",
+  "sig": "a01cb0de3d3c867d27e6",
+  "en": "%p017You mean you still won't reconsider?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.087",
+  "sig": "8d6f687d70616191c907",
+  "en": "%p255Then we have no choice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.088",
+  "sig": "cc4913b31f5eb7d01f89",
+  "en": "%p255By our lord's command!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.089",
+  "sig": "6618b385bf113f5136a6",
+  "en": "%p008I won't let you through.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.090",
+  "sig": "33078987531fb81f807b",
+  "en": "%p017I didn't want any bloodshed...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.091",
+  "sig": "64b5ffc38bb408e9f707",
+  "en": "%p000They're cutting down their own comrades...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.092",
+  "sig": "00cc98f720ae67c89f07",
+  "en": "%p255Arima!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.093",
+  "sig": "a95348c57957a528fa5f",
+  "en": "%p079Run us both through!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.094",
+  "sig": "d1d96290058496240e1c",
+  "en": "%p255Aaaagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.095",
+  "sig": "952f0f838ae00c132193",
+  "en": "%p250You've put us in a difficult position.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.096",
+  "sig": "a38cbc4569121bc397da",
+  "en": "%p250I hear the recent incident at the Teradaya\nwas meant to rein in Satsuma's radicals.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.097",
+  "sig": "9828ab6f6379897d0f60",
+  "en": "%p250Lord Hisamitsu gave the order.\nThat makes it an internal Satsuma affair.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.098",
+  "sig": "22650503a06a1a023a39",
+  "en": "%p250It would be disastrous if word got out\nthat we'd meddled in their affairs.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.099",
+  "sig": "2298297108c58a2b562e",
+  "en": "%p003I asked him to scout the Teradaya.\nI'm the one who should answer for it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.100",
+  "sig": "e9dce9d305afcca78911",
+  "en": "%p250You may just have been caught up in it,\nbut I must insist you act with more care.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.101",
+  "sig": "6b8e90bfb4973306d2c3",
+  "en": "%p250Do I make myself clear?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.102",
+  "sig": "1318a627d13e330e271b",
+  "en": "%p000Yes, sir. I'm sorry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.103",
+  "sig": "86684cdf6f05275f4255",
+  "en": "%p003Sorry I got you into this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.104",
+  "sig": "51384bb39b9d939f4fa0",
+  "en": "%p000I'm the one who went ahead and did it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.105",
+  "sig": "7d60ab1d09baa997d65e",
+  "en": "%p004I hear you ran away from the Teradaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.106",
+  "sig": "724da4a4123055cdcef0",
+  "en": "%p004I'd have cut down every last one\nof those Satsuma men.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.107",
+  "sig": "15e5a6c7a2f8374f22a9",
+  "en": "%p000But if you'd done that...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.108",
+  "sig": "d60a4a257cfe35bb146e",
+  "en": "%p003Knowing you, I bet you would.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.109",
+  "sig": "528f04fda1072306252c",
+  "en": "%p003Izo's a fine swordsman, no question.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.110",
+  "sig": "960b42e5a0bf60192f1d",
+  "en": "%p003But for Izo, everything comes down\nto whether to kill or not.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.111",
+  "sig": "9201869f485d9f747e10",
+  "en": "%p003You're different. Aren't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.112",
+  "sig": "81ea69dabc3f5eaab211",
+  "en": "%p000I...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.113",
+  "sig": "bf4248b903360ab7fbd2",
+  "en": "%p253Is this your first time here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.114",
+  "sig": "60cff628880fd5ac05a9",
+  "en": "%p253It's a pleasure to meet you.\nMy name is Tsuyukusa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.115",
+  "sig": "eaccecaa9e5bb1ba696c",
+  "en": "%p253All sorts come to Kyoto these days,\nand some look quite frightening...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.116",
+  "sig": "2e4497cd0f2ddc27b8a6",
+  "en": "%p253But you look like a kind soul.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.117",
+  "sig": "ff60ce8a7562054d1165",
+  "en": "%p253I hope you'll come see me again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.118",
+  "sig": "15ee94b2ea514c2f7ae7",
+  "en": "%p253When missions or training wear you out,\nI'd suggest you take a rest.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1320.119",
+  "sig": "d20661230c1b4b6fb70a",
+  "en": "%p253Time will pass, but you'll recover\nsome health.",
+  "status": "reviewed"
+ }
+]

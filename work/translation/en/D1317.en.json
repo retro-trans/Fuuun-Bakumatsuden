@@ -1,0 +1,422 @@
+[
+ {
+  "id": "D1317.000",
+  "sig": "ca73974603daf49f277c",
+  "en": "%p014So that's Kunitomo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.010",
+  "sig": "e34a1b7e18cf92278891",
+  "en": "%p051Master, what happened?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.011",
+  "sig": "8bbebe982c9e5f46c6d5",
+  "en": "%p014Ha ha ha! Guess what! I cut down Kunitomo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.012",
+  "sig": "953aa35e0ff33847a6e4",
+  "en": "%p051K-Kunitomo Tadanosuke?!\nThey'll arrest you if they find out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.013",
+  "sig": "df114668bc1604fad932",
+  "en": "%p014I know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.014",
+  "sig": "62a4a3ac35ac2202921a",
+  "en": "%p051Change your name and lie low for now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.015",
+  "sig": "d0fd7b233b9327246b4e",
+  "en": "%p014Right! From now on, I'm Serizawa Kamo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.016",
+  "sig": "84a236975010f4a126fc",
+  "en": "%p051Kamo... Duck?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.017",
+  "sig": "9d95b128f089582d9c5d",
+  "en": "%p013Duck hunting was popular back home in Serizawa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.018",
+  "sig": "1296e0f683964c7185db",
+  "en": "%p051...What a weird name.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.019",
+  "sig": "c555c81f3d67c146fccd",
+  "en": "%p013Did you say something?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.020",
+  "sig": "5de29ba4d880fe01dfd9",
+  "en": "%p051Oh, no, no... What will you do now?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.021",
+  "sig": "46bff9b3b7f76fec3874",
+  "en": "%p013I'm ready to desert.\nI won't stay in Mito forever.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.022",
+  "sig": "7d07b68464339f80326c",
+  "en": "%p051Why not go to Edo and kill\nthe Great Elder, Ii Naosuke?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.023",
+  "sig": "d3ca2f1661586ae1f596",
+  "en": "%p013I like that! Let's do it.\nI'll be a true patriot, loyal to the last!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.024",
+  "sig": "de1ed6f5f95fd53a00e0",
+  "en": "%p010Master Serizawa, please put out\nthe fire. People are scared.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.025",
+  "sig": "ad007f4ee3ffdb8c20d5",
+  "en": "%p013Are you telling me to freeze to death, Kondo?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.026",
+  "sig": "36d7fb0967091703bc81",
+  "en": "%p010No, as I was saying, your lodgings...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.027",
+  "sig": "91d30d27cb51d1e88824",
+  "en": "%p015What's all this racket?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.028",
+  "sig": "95e372e41e413ce7d727",
+  "en": "%p013Can't you see? Master Kondo forgot\nto book me a room, so I'm camping out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.029",
+  "sig": "eaadb2253f5c6fea7a7f",
+  "en": "%p070Stop acting like a child!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.030",
+  "sig": "1794651ea52f1aab527c",
+  "en": "%p013What did you say?! I won't stand for that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.031",
+  "sig": "461f1ec33536631bf6a6",
+  "en": "%p010Please, let that be enough.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.032",
+  "sig": "41857cb70be77510f477",
+  "en": "%p013How dull. You make me look like a bully.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.033",
+  "sig": "ee796ede9ea60f5320ed",
+  "en": "%p013Let's go drink at that\ninn they finally found me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.034",
+  "sig": "3e76e6cbf6a303f88d77",
+  "en": "%p050Oh, that sounds good!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.035",
+  "sig": "57e0e163d4362f463c77",
+  "en": "%p013Who are those men?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.036",
+  "sig": "32ed28123b9297a64e83",
+  "en": "%p012They came after all, Master Serizawa.\nThey're upset you cut down their friends.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.037",
+  "sig": "a94df1a58d9e54346306",
+  "en": "%p013I'm the one who's upset!\nAll that damn noise outside our inn!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.038",
+  "sig": "503d3653ad79670ec713",
+  "en": "%p013That's it! Cut them down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.039",
+  "sig": "1eb4d47c42ffa2e94648",
+  "en": "%p045You're as bad as each other.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.040",
+  "sig": "049341567df2d4672f35",
+  "en": "%p203There! That's them!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.041",
+  "sig": "5a7ad4c4946d19f6fe85",
+  "en": "%p012I suppose we have no choice. Shall we?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.042",
+  "sig": "95c7e102220a4b51a404",
+  "en": "%p061Don't underestimate Osaka's sumo wrestlers!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.043",
+  "sig": "6cbce70ecc00b04256dd",
+  "en": "%p013Gwah ha ha! See what you get\nfor underestimating us?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.044",
+  "sig": "87c5080aaff58d6bbdf3",
+  "en": "%p012He's such a child.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.045",
+  "sig": "337973b6243cdaa86427",
+  "en": "%p045You like children, don't you, Soji?\nWhy don't you look after him?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.046",
+  "sig": "cc3f40b79ebe6bb76f93",
+  "en": "%p012A child that big isn't cute at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.047",
+  "sig": "e84ac01d0d793073a80b",
+  "en": "%p013Gwah ha ha! Back to drinking!\nA toast to our victory!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.048",
+  "sig": "75361aac9e0d5b60c0da",
+  "en": "%p045I dread what's to come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.049",
+  "sig": "3bbf9cfdfe8b002afb74",
+  "en": "%p013So you won't lend me the money, no matter what?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.050",
+  "sig": "263f05f7ac5b9f4ba7f7",
+  "en": "%p257I can't.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.051",
+  "sig": "2d7e3a4f3bc5eda7f2df",
+  "en": "%p013Such insolence from a mere merchant!\nVery well. Hirayama, burn the storehouse!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.052",
+  "sig": "ba6c40daa59aa0b33357",
+  "en": "%p051Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.053",
+  "sig": "3a15e239f6351982bd4d",
+  "en": "%p257Wh-What are you doing?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.054",
+  "sig": "d15366baebe8eab3c5fc",
+  "en": "%p200What's wrong?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.055",
+  "sig": "c8500bdb48905286a188",
+  "en": "%p257Th-They're causing trouble.\nCould you chase them off?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.056",
+  "sig": "2639b33191bca5a5d5e4",
+  "en": "%p200Oh, the famous Roshigumi, eh?\nLet's teach them a lesson.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.057",
+  "sig": "040cf35eadd204cc14af",
+  "en": "%p108Damn Wolves of Mibu!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.058",
+  "sig": "c73167a2ec19133465e5",
+  "en": "%p013You don't amount to much for all your big talk.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.059",
+  "sig": "dac68a477ce394150408",
+  "en": "%p257E-Eek!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.060",
+  "sig": "3008c70cc9eb60879a30",
+  "en": "%p013Time to teach those upstarts\nat the Yamatoya a lesson!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.061",
+  "sig": "621ec88090ac69299cbf",
+  "en": "%p013Hirayama, get ready to set the fire!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.062",
+  "sig": "2706ec87caf950eb810d",
+  "en": "%p051Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.063",
+  "sig": "a06049ee37d7e87dafe4",
+  "en": "%p013Heh heh... I'll show you what\nit means to cross Serizawa!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.064",
+  "sig": "922366ff2e559fbfb1c6",
+  "en": "%p013What do you want at this hour?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.065",
+  "sig": "17d04af2fd3af1d58065",
+  "en": "%p011Tch. You're awake.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.066",
+  "sig": "5cc4133fa672a4f80f1e",
+  "en": "%p051Master Serizawa! What's wrong?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.067",
+  "sig": "e97f60c6e43e59cf8360",
+  "en": "%p012So much for your hunch, Hijikata! I felt\nsafe when you said he'd be dead drunk in bed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.068",
+  "sig": "75df7e368577f7c318b5",
+  "en": "%p051Y-You bastards...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.069",
+  "sig": "06b8d4fe814db9581b7b",
+  "en": "%p013Attacking me in the dark? Just the sort\nof barbaric trick I'd expect from peasants!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.070",
+  "sig": "60c168562c7205706579",
+  "en": "%p011Too bad. I meant to send you\nto the next world in a pleasant dream.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.071",
+  "sig": "92bc481995dee8afba2b",
+  "en": "%p013You're the ones going to the next world!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.072",
+  "sig": "7423d31afa00346da1d7",
+  "en": "%p013Shortsighted fools! Know your place,\nyou jumped-up peasants!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.073",
+  "sig": "e11b79f47ec136f4eea2",
+  "en": "%p051What do we do now?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.074",
+  "sig": "275671e14eee561a44c2",
+  "en": "%p013Isn't it obvious? We kill Kondo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.075",
+  "sig": "14c5780925222fd2496e",
+  "en": "%p051The Shinsengumi will be yours, Master Serizawa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.076",
+  "sig": "ebd23b67722a72c0644b",
+  "en": "%p013Let's go!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.077",
+  "sig": "f4e6f006e60243fe9088",
+  "en": "%p013Aaargh! Damn you, Hijikata...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1317.078",
+  "sig": "2530c3ba29d32f5663a0",
+  "en": "%p011Hmph. You ought to regret what you've done.",
+  "status": "reviewed"
+ }
+]

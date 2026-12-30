@@ -1,0 +1,398 @@
+[
+ {
+  "id": "D1314.000",
+  "sig": "1f23e99f5025d1e026af",
+  "en": "%p007Choshu's going too far. Do they mean\nto set the whole palace ablaze?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.001",
+  "sig": "f55bf62ffb8f02cb5124",
+  "en": "%p007I understand how they feel,\nbut we can't let them run wild.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.002",
+  "sig": "bd5c47e1fed85a3bee8f",
+  "en": "%p008Then we have no choice but to fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.003",
+  "sig": "9f0fb557da5083710810",
+  "en": "%p007Indeed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.004",
+  "sig": "5bcd3127f66205ccc19b",
+  "en": "%p262They're here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.005",
+  "sig": "55400ee8c66690a8c6b4",
+  "en": "%p007Shall we go?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.006",
+  "sig": "adef1b417f151472f432",
+  "en": "%p008Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.007",
+  "sig": "ea2bd689e9670a3818a1",
+  "en": "%p021I am Kijima Matabei of Choshu! Have at you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.008",
+  "sig": "d371e45ed4eb5f501a73",
+  "en": "%p008Choshu's pulling back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.009",
+  "sig": "d0649821a09c5e5eeedc",
+  "en": "%p007We can breathe easy for now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.010",
+  "sig": "aedb7e2785202b2dd82e",
+  "en": "%p008Saigo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.011",
+  "sig": "f9eb58e55840d008353c",
+  "en": "%p007I'm all right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.012",
+  "sig": "88038426667c3e8cb30a",
+  "en": "%p007It's the other units I'm worried about.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.013",
+  "sig": "bbe8329e88019efc67e2",
+  "en": "%p007Would you go and check on them?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.014",
+  "sig": "adef1b417f151472f432",
+  "en": "%p008Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.015",
+  "sig": "6c93cd6d0217dc012e44",
+  "en": "%p007Kijima died an honorable death.\nHe was a true samurai of Japan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.016",
+  "sig": "31ef55516f7c72602cbd",
+  "en": "%p263You're Saigo of Satsuma, aren't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.017",
+  "sig": "c4b7c153f8f82c350be3",
+  "en": "%p007Indeed. What do you want with me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.018",
+  "sig": "acdcaab1fb913ba1826b",
+  "en": "%p263Your life!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.019",
+  "sig": "815ffa3d3292a131317c",
+  "en": "%p007Stop this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.020",
+  "sig": "995b6f6ea75b39d9ff87",
+  "en": "%p007I didn't come to fight! I'm here\nto see Nakaoka and Yamagata.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.021",
+  "sig": "3808da4f1abeb50985c0",
+  "en": "%p263What?! How dare a traitor\nfrom Satsuma say that!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.022",
+  "sig": "32c929b37baf88acb9a0",
+  "en": "%p007I can't cut you down. Please let me through.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.023",
+  "sig": "400c36edd8fbad948bbb",
+  "en": "%p019What do you think you're doing?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.024",
+  "sig": "a0f33beafe32b2599b7c",
+  "en": "%p263Oh, well...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.025",
+  "sig": "a6ede989d5e70d6e3126",
+  "en": "%p022I'm sorry. Are you hurt?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.026",
+  "sig": "00e47802e8ff9d929ac6",
+  "en": "%p007I'm fine. There's something I'd\nlike to discuss with you today.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.027",
+  "sig": "1e93f5a5c714ab819100",
+  "en": "%p019What is it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.028",
+  "sig": "751a0ab61dd50bc341e6",
+  "en": "%p007Would you agree to let us\nmove the five court nobles?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.029",
+  "sig": "6465bf74c0553fbca071",
+  "en": "%p022Well, that would be...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.030",
+  "sig": "f5dd5382fe1f800e9d1a",
+  "en": "%p007As things stand, the shogunate will crush you.\nIt's the only way Choshu can survive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.031",
+  "sig": "76c2e16020afdee33ab7",
+  "en": "%p007For now, you must endure. In time, the tide\nwill turn toward overthrowing the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.032",
+  "sig": "c400f45e65a5207bab26",
+  "en": "%p019Agreed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.033",
+  "sig": "c213f1cc3ae5946f822b",
+  "en": "%p022Hmm... I suppose we have no choice after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.034",
+  "sig": "2406b0b530fcf444053d",
+  "en": "%p088Saigo, we have trouble!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.035",
+  "sig": "6570afb618536dfd88ad",
+  "en": "%p088Sakamoto's under attack!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.036",
+  "sig": "ad014a38f8868058b268",
+  "en": "%p007What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.037",
+  "sig": "6d6edacdf5fc9892d630",
+  "en": "%p007I can't just stand here. I'm going, Katsura.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.038",
+  "sig": "d0dbc83bddbb75115f5e",
+  "en": "%p005I'll come, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.039",
+  "sig": "16543a1df3350a3bd680",
+  "en": "%p007But you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.040",
+  "sig": "2dfa24934e92584d12f2",
+  "en": "%p005Even Kogoro the Runaway fights sometimes.\nI'd lose sleep over it if Sakamoto died here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.041",
+  "sig": "5421e92a045d54dd3d02",
+  "en": "%p007Then let's go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.042",
+  "sig": "d20e22f51c465860a836",
+  "en": "%p003Well, you two saved my hide!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.043",
+  "sig": "6ed0cd9eae7bf9e2533a",
+  "en": "%p003I'd never rest in peace if I got cut\ndown before I saw the alliance through.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.044",
+  "sig": "24ff37b71e43566fbd11",
+  "en": "%p005About that, I think Choshu\nshould join forces with Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.045",
+  "sig": "dd8584c63c922a9d2dca",
+  "en": "%p007Katsura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.046",
+  "sig": "2b9e3b5e66e5dbc1ffc4",
+  "en": "%p005I'd hate to have a man\nof such caliber for an enemy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.047",
+  "sig": "03048ab101611f70368a",
+  "en": "%p003Katsura!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.048",
+  "sig": "3fcfc974b874465efeb0",
+  "en": "%p007I have no objections. Let's join hands\nand overthrow the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.049",
+  "sig": "39fd29d994a114459dfc",
+  "en": "%p003Really?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.050",
+  "sig": "d6e3abc5c92b17203749",
+  "en": "%p003Wonderful, wonderful! Well, this\nreally is something to celebrate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.051",
+  "sig": "2d927fb158ccac71401f",
+  "en": "%p008It seems the former shogunate's troops fell\nback to the Fushimi magistrate's office.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.052",
+  "sig": "8611beb3b73efe6d9bb2",
+  "en": "%p007Good. Let's press the attack.\nBut don't let your guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.053",
+  "sig": "d1b0cf7ab829942a4671",
+  "en": "%p007We're up against the Shinsengumi,\nafter all. Take care.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.054",
+  "sig": "f80efd15d722dd4e0820",
+  "en": "%p008Abe and Shinohara in my unit\nhave told me how strong they are.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.055",
+  "sig": "b197eaf2f4526d7db81e",
+  "en": "%p007To think old comrades are\nfighting on opposite sides...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.056",
+  "sig": "1e926aae108cdcc7341b",
+  "en": "%p008And we of Satsuma now fight\nalongside our old enemy Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.057",
+  "sig": "bcb0948e438e383575ad",
+  "en": "%p007Ha ha ha! Quite right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.058",
+  "sig": "88b00e17d83bd7aaa33e",
+  "en": "%p011Stand your ground!\nI'll cut down anyone who runs!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.059",
+  "sig": "f41146386c056c6deb21",
+  "en": "%p011Damn it! Is this as far as we go? Fall back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.060",
+  "sig": "29addf564ef3f2a7e8af",
+  "en": "%p008We did it!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.061",
+  "sig": "57c2405ed807b232e218",
+  "en": "%p007He knew just when to pull back.\nHe's a man we can't afford to underestimate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.062",
+  "sig": "3a8232b6d24ac5f053f8",
+  "en": "%p007The real fight starts now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.063",
+  "sig": "623ff3bd3eb48214643a",
+  "en": "%p008Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.064",
+  "sig": "0257230039bd66a464e4",
+  "en": "%p007We have to press on for the sake\nof all those who've fallen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1314.065",
+  "sig": "e69001c25a4ca657cd9c",
+  "en": "%p003I'm so glad to hear you both say that!",
+  "status": "reviewed"
+ }
+]

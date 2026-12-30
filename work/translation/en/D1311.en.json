@@ -1,0 +1,362 @@
+[
+ {
+  "id": "D1311.000",
+  "sig": "9593f4706468b135d642",
+  "en": "%p017Lord Hisamitsu orders you to call off the plan\nand return to the Satsuma residence.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.001",
+  "sig": "1412acccf4c156b403a4",
+  "en": "%p079I refuse. This concerns\nmore than just our domain.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.002",
+  "sig": "c43e1a6b94182e77f52b",
+  "en": "%p079It concerns all of Japan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.003",
+  "sig": "98ab5d8d33b169f4499a",
+  "en": "%p017I know that. But the time isn't right yet.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.004",
+  "sig": "d9bd197437b71160df5c",
+  "en": "%p079It's up to us to make the time right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.005",
+  "sig": "03988cae06b6fb6c21a2",
+  "en": "%p255It seems there's no point\nin talking any further.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.006",
+  "sig": "e3178b0822d0b9f10063",
+  "en": "%p017No! Don't be hasty!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.007",
+  "sig": "f32733002278a783ca2d",
+  "en": "%p255Lord Hisamitsu gave us leave to cut them down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.008",
+  "sig": "2a164cdb61c5e9d9a3d7",
+  "en": "%p017That's a last resort. Let's try talking first...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.009",
+  "sig": "5ec1580850a42e0b3d8b",
+  "en": "%p079Cut us down? I won't stand for such tyranny!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.010",
+  "sig": "ae94b5542662070a5d44",
+  "en": "%p255By order of our lord!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.011",
+  "sig": "94ef62953a6283b02a6f",
+  "en": "%p079Chesto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.012",
+  "sig": "07c226a31441be1e1cc7",
+  "en": "%p079Run us both through!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.013",
+  "sig": "33bb32ea4310b998950c",
+  "en": "%p017How...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.014",
+  "sig": "2822fbc770c437ee6ffe",
+  "en": "%p017How could this happen? Even now...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.015",
+  "sig": "f7e12e89e833a77fac1e",
+  "en": "%p017Even now, you still mean to go through with it?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.016",
+  "sig": "1a7b75565837b7cb239d",
+  "en": "%p017We've shed enough blood in vain.\nPlease go back to the residence peacefully.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.017",
+  "sig": "2120f27b232bd41c43da",
+  "en": "%p008I've received it safely.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.018",
+  "sig": "8964b574245121da5d8e",
+  "en": "%p264There he is!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.019",
+  "sig": "08e0e02b26c8469b44bf",
+  "en": "%p017Thanks to you, Nakamura, it looks\nlike we can stop Choshu in its tracks.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.020",
+  "sig": "ddc4b3f57a0996ba385c",
+  "en": "%p017I'm sure Saigo will be pleased.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.021",
+  "sig": "9abed529d1a334ea04a0",
+  "en": "%p008Saigo will?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.022",
+  "sig": "d02fcc93f6ff71a2db99",
+  "en": "%p017Yes. You're going to be busier than ever.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.023",
+  "sig": "1f23e99f5025d1e026af",
+  "en": "%p007Choshu's going too far. Do they mean\nto set the whole palace ablaze?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.024",
+  "sig": "f55bf62ffb8f02cb5124",
+  "en": "%p007I understand how they feel,\nbut we can't let them run wild.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.025",
+  "sig": "3909294746284cfbdc1d",
+  "en": "%p008Then we have no choice but to fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.026",
+  "sig": "9f0fb557da5083710810",
+  "en": "%p007Indeed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.027",
+  "sig": "5bcd3127f66205ccc19b",
+  "en": "%p262They're here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.028",
+  "sig": "55400ee8c66690a8c6b4",
+  "en": "%p007Shall we go?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.029",
+  "sig": "adef1b417f151472f432",
+  "en": "%p008Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.030",
+  "sig": "ea2bd689e9670a3818a1",
+  "en": "%p021I am Kijima Matabei of Choshu! Have at you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.031",
+  "sig": "57ebe0da7fe1b91b94c4",
+  "en": "%p008Choshu's pulling back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.032",
+  "sig": "fce273481853832ef3d2",
+  "en": "%p007We can breathe easy for now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.033",
+  "sig": "aedb7e2785202b2dd82e",
+  "en": "%p008Saigo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.034",
+  "sig": "f9eb58e55840d008353c",
+  "en": "%p007I'm all right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.035",
+  "sig": "88038426667c3e8cb30a",
+  "en": "%p007It's the other units I'm worried about.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.036",
+  "sig": "bbe8329e88019efc67e2",
+  "en": "%p007Would you go and check on them?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.037",
+  "sig": "adef1b417f151472f432",
+  "en": "%p008Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.038",
+  "sig": "4224f3d013e84f8d6544",
+  "en": "%p023Satsuma will never understand our anguish!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.039",
+  "sig": "7a4398222e50ab4f7fdb",
+  "en": "%p008Are you all right, sir?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.040",
+  "sig": "293576f2979536ccfe85",
+  "en": "%p007Yes, don't worry. Has Choshu pulled back?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.041",
+  "sig": "623ff3bd3eb48214643a",
+  "en": "%p008Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.042",
+  "sig": "262e32804d21b2bc233c",
+  "en": "%p007The shogunate will likely try to crush Choshu.\nWe've given them the perfect excuse.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.043",
+  "sig": "d88cbe171f5fc234eeb6",
+  "en": "%p008I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.044",
+  "sig": "83803e9f17b662603edf",
+  "en": "%p007Choshu will hate Satsuma all the more now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.045",
+  "sig": "6eda4e76f0e129dc8eab",
+  "en": "%p008I hear you men were with the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.046",
+  "sig": "df164de0555c2eda531b",
+  "en": "%p066Yes, but we've left. We see them as sworn\nenemies now, more than old comrades.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.047",
+  "sig": "09d8b3529105cc97ed72",
+  "en": "%p008Sworn enemies?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.048",
+  "sig": "72058d1dc83c9e870cee",
+  "en": "%p067Kondo and his men killed Master Ito.\nThey tried to trap and kill us, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.049",
+  "sig": "d5724835cd58f6d3a165",
+  "en": "%p066I hear the Shinsengumi are in this battle.\nPlease let us take them down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.050",
+  "sig": "c0f368d4bf9a0f577bef",
+  "en": "%p008Very well. But don't let a personal\ngrudge cloud your judgment.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.051",
+  "sig": "d1fe1d13c576e930e97c",
+  "en": "%p015Sasaki Tadasaburo of the Kyoto\nMimawarigumi! Have at you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.052",
+  "sig": "7ebffc89ffb5fce8acf3",
+  "en": "%p042I'm a member of the Shinsengumi,\ntoo! I can't lose!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.053",
+  "sig": "52407c76db40565af380",
+  "en": "%p008We've won, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.054",
+  "sig": "488ef839118ec2a45d6a",
+  "en": "%p007Yes, we've won.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.055",
+  "sig": "0aeec53cf9d5ca961c08",
+  "en": "%p007You fought well, too, Hanjiro.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.056",
+  "sig": "89962238abcdea9f792a",
+  "en": "%p008Oh, I hardly...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.057",
+  "sig": "ef13ea074c59b1d4929f",
+  "en": "%p007I'll be counting on you in the days ahead.\nKeep up the good work.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.058",
+  "sig": "f70171358ca8dfe6972b",
+  "en": "%p008Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1311.059",
+  "sig": "2c927e8aea091b18a7a0",
+  "en": "%p007Let's bring down the shogunate\nin one fell swoop!",
+  "status": "reviewed"
+ }
+]

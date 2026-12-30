@@ -1,0 +1,290 @@
+[
+ {
+  "id": "D1326.000",
+  "sig": "643acd3dd99a14ed3afa",
+  "en": "%p012Master Kondo! Hijikata!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.001",
+  "sig": "ac88ea1eb7e1deecf0a7",
+  "en": "%p010What is it, Soji?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.002",
+  "sig": "2a02a1c4039e86ba2116",
+  "en": "%p012I get so excited just thinking\nabout how soon we'll be in Kyoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.003",
+  "sig": "da65c68e51ff9497d73d",
+  "en": "%p010I imagine everyone here feels the same way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.004",
+  "sig": "5883951aaf3bbf67163b",
+  "en": "%p012Ha ha, I suppose you're right!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.005",
+  "sig": "839ca8be5068e13f8ef1",
+  "en": "%p011Some seem a little too excited.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.006",
+  "sig": "754e3e3f3200f08a8935",
+  "en": "%p013We're all men who pride ourselves on our skill!\nI only suggested we put it to the test!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.007",
+  "sig": "c2cc85c01ba65b1a9cc1",
+  "en": "%p000I must decline.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.008",
+  "sig": "274727991d343549ad35",
+  "en": "%p051How rude! Master Serizawa himself\nis offering to spar with you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.009",
+  "sig": "9867e8be58ea57945bf1",
+  "en": "%p013You spineless whelp!\nIs that sword at your hip just for show?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.010",
+  "sig": "281a4f0f6bf5e27bb601",
+  "en": "%p013Or don't you trust your sword arm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.011",
+  "sig": "bf6ae67418dfad284e03",
+  "en": "%p050At this rate, those lawless ronin\nin Kyoto will cut you to pieces!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.012",
+  "sig": "3283ec6375ccf6beee54",
+  "en": "%p013And you have the nerve to call\nyourself a samurai? What a joke!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.013",
+  "sig": "208aaecfb3dde6d1eecb",
+  "en": "%p000As a samurai, I simply don't\ndraw my sword on a whim.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.014",
+  "sig": "eb4c5689f1e5329ac5d4",
+  "en": "%p013Bold words, boy!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.015",
+  "sig": "f1e2f1479417aa3cb5f4",
+  "en": "%p051Master Serizawa, leave this to me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.016",
+  "sig": "fcf4abbac0ff07895478",
+  "en": "%p051I hope you won't regret that big talk, boy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.017",
+  "sig": "1c7ccc3a1885beb7379f",
+  "en": "%p051Gaaagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.018",
+  "sig": "a1b3d529068a9ee489f9",
+  "en": "%p013Not bad, boy! But can you take us on, too?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.019",
+  "sig": "695e6d665a970a4f6dfe",
+  "en": "%p010Master Serizawa, please wait.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.020",
+  "sig": "24caaa617b471d40f349",
+  "en": "%p013You'd stand in my way?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.021",
+  "sig": "a9d0bc5199e36451c2f2",
+  "en": "%p012Well, three against one seemed a little unfair.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.022",
+  "sig": "cc411069d84984779e9c",
+  "en": "%p011We thought we'd take the lad's side.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.023",
+  "sig": "7565ef63599f531c2b49",
+  "en": "%p013Hmph! Suit yourselves!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.024",
+  "sig": "121c2f76605d81d93241",
+  "en": "%p000I don't need your help.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.025",
+  "sig": "6f8ff4052a302ef316a2",
+  "en": "%p012Come on, let us help.\nWe'll be fighting side by side soon enough.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.026",
+  "sig": "c3055d81154d85f842e1",
+  "en": "%p058What are you doing?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.027",
+  "sig": "abce5971e6cd3f6824e4",
+  "en": "%p058We can't have you causing trouble on\nthe eve of our departure for Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.028",
+  "sig": "e87fab3a7a55ce50f86a",
+  "en": "%p013Why, we were just testing our skills.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.029",
+  "sig": "19dfad57970aaacf4a50",
+  "en": "%p050Exactly. And I must say, you have\nevery reason to be proud of yours.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.030",
+  "sig": "d8ddbf056a29cbf9b302",
+  "en": "%p010I apologize for the disturbance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.031",
+  "sig": "f19c2a8b0bea392befbe",
+  "en": "%p058I'll ask you to refrain\nfrom any more rash behavior!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.032",
+  "sig": "ab23700297ac15fc8013",
+  "en": "%p000...Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.033",
+  "sig": "6585c7b3edcba2cbe5c6",
+  "en": "%p058Now then, gentlemen!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.034",
+  "sig": "32187782d40397804031",
+  "en": "%p058The Roshigumi is finally setting out for Kyoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.035",
+  "sig": "fa5ce50371f7d16d9dcd",
+  "en": "%p058Our duty is to guard Lord Iemochi, but Kyoto\ntoday will offer us many chances to serve.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.036",
+  "sig": "bf4142c3cea8389f2d62",
+  "en": "%p058Make full use of your skills, all of you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.037",
+  "sig": "5b387cb10be0f4893e7e",
+  "en": "%p012Doesn't that Kiyokawa fellow\nseem a little shifty to you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.038",
+  "sig": "449cc07d2caa90dbeab5",
+  "en": "%p012I bet he's plotting something.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.039",
+  "sig": "aeab9903f5fe513c32e4",
+  "en": "%p011All educated men are shifty.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.040",
+  "sig": "a49332363ba816fd7a86",
+  "en": "%p012You don't mince words, do you, Hijikata?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.041",
+  "sig": "da720cb82722299955e5",
+  "en": "%p012Oh, I almost forgot!\nWe haven't introduced ourselves.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.042",
+  "sig": "9c22e4158b0b95bbbf58",
+  "en": "%p012This is Master Kondo Isami.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.043",
+  "sig": "4582ffdae3d74c402a28",
+  "en": "%p012And this is Hijikata Toshizo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.044",
+  "sig": "70d45d0f3c22c8886aff",
+  "en": "%p012I'm Okita Soji.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.045",
+  "sig": "18583337baa933e8dede",
+  "en": "%p012Hijikata and I train at the Shieikan under\nKondo, fourth head of Tennen Rishin.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.046",
+  "sig": "6391590cc591eaf0df5b",
+  "en": "%p000The Shieikan in Ichigaya... I know of it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1326.047",
+  "sig": "2b0deeb8cdc23c235a93",
+  "en": "%p012Well, here's to working together!",
+  "status": "reviewed"
+ }
+]

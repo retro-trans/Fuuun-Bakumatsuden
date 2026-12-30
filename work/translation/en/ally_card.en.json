@@ -1,0 +1,56 @@
+[
+ {
+  "id": "T963.010",
+  "sig": "623a17df7f651036296d",
+  "en": "HP|STR|Bond|AGI|Style|I|II|III|Rk",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.011",
+  "sig": "fd82f72629e778bcff20",
+  "en": "Invite|Drop|Back|OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.019",
+  "sig": "cfea345706dde9e27983",
+  "en": "Great|Good|Fair|Poor|Awful",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.035",
+  "sig": "c38e2f825b657bdf0c03",
+  "en": "Chosen",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.036",
+  "sig": "2365c0c93d933d14cc0d",
+  "en": "Available",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.037",
+  "sig": "fbc807ce859467651271",
+  "en": "Low Fame",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.038",
+  "sig": "3f1409c9996fc764ff61",
+  "en": "Fame left",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.058",
+  "sig": "78966d167d6212074062",
+  "en": "Open",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.063",
+  "sig": "78966d167d6212074062",
+  "en": "Open",
+  "status": "reviewed"
+ }
+]

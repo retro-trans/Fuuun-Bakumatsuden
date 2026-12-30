@@ -1,0 +1,1220 @@
+[
+ {
+  "id": "D1327.000",
+  "sig": "02fc3912a8e63bb7a28c",
+  "en": "%p012Well, aren't you dedicated!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.001",
+  "sig": "2f1823b2c40c92b0d2e1",
+  "en": "%p000It's only natural.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.002",
+  "sig": "7d2d0f964807786b6f0a",
+  "en": "%p012This is Yamanami Keisuke.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.003",
+  "sig": "40d44cef6210e23e6646",
+  "en": "%p012He practices Hokushin Itto,\nbut he's also a student at the Shieikan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.004",
+  "sig": "547b99b97b8a1b922a39",
+  "en": "%p012He's one of the men who joined\nthe Roshigumi with Master Kondo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.005",
+  "sig": "7e0495c68a4e9811b450",
+  "en": "%p047Soji's told me about you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.006",
+  "sig": "efe090321bd5fe28a8ba",
+  "en": "%p047I was surprised when Kiyokawa said guarding\nKyoto was just a pretext for the Roshigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.007",
+  "sig": "a9956541bec40a4d103d",
+  "en": "%p047True, our aim is to honor the Emperor\nand drive out the foreigners.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.008",
+  "sig": "08a391233e9458f5fd11",
+  "en": "%p047But to say we should serve the court since\nthe shogunate summoned us without pay...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.009",
+  "sig": "c32c4544fb97cfb5eb24",
+  "en": "%p000I felt as if he was twisting the argument.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.010",
+  "sig": "883761aa9bd750c35701",
+  "en": "%p012Still, most of the men\nfollowed Kiyokawa back to Edo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.011",
+  "sig": "9ddda705b4137ba8ff0e",
+  "en": "%p050What's this? A secret meeting?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.012",
+  "sig": "372cdece24ce4db82d61",
+  "en": "%p000We're not discussing anything in secret.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.013",
+  "sig": "22be155987eb96f70c47",
+  "en": "%p050Well, no one would admit to that, would they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.014",
+  "sig": "b0439099772caf87c865",
+  "en": "%p012Did you need something, Niimi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.015",
+  "sig": "31debba3b2cdc16acaaa",
+  "en": "%p050No. Just wondering if you lot were\nup to something like Tonouchi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.016",
+  "sig": "c7e11ba97ca24b45d908",
+  "en": "%p000Up to something?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.017",
+  "sig": "33c62d1511c65f24be59",
+  "en": "%p050Yes. Tonouchi seems bent on taking control\nof the Roshigumi who stayed in Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.018",
+  "sig": "ca8b779f25fad1115f68",
+  "en": "%p050To think he could head the Roshigumi\nover Master Serizawa and me! Ridiculous!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.019",
+  "sig": "ef1d0918e7dfbf95243c",
+  "en": "%p050The fool.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.020",
+  "sig": "50d25a8af33b143c33ae",
+  "en": "%p012Oh, just in time!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.021",
+  "sig": "5c8269ec9a5a28e3aba2",
+  "en": "%p012We were just saying I still hadn't\nintroduced you to these fellows.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.022",
+  "sig": "cbfdd936e4a72fd02837",
+  "en": "%p045So you're the kid Soji was telling us about.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.023",
+  "sig": "6eb2059fff28e1162a62",
+  "en": "%p012I never called you a kid, you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.024",
+  "sig": "3258c925afd7758b9455",
+  "en": "%p012This is Nagakura Shinpachi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.025",
+  "sig": "fceb7d6abc5d40c90d15",
+  "en": "%p045Well, let's take it easy, eh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.026",
+  "sig": "c625ea62620f1a828ed0",
+  "en": "%p044I'm Todo Heisuke. And this is Harada Sanosuke.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.027",
+  "sig": "3183954f4d43c9252afb",
+  "en": "%p046Hey! I hear you're pretty good with a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.028",
+  "sig": "7eb63b10e7d94c4af83d",
+  "en": "%p012Those three are... well, guests\nof the Shieikan, you might say.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.029",
+  "sig": "d0cbc73cd451bcc2ef0d",
+  "en": "%p012This is Inoue Genzaburo.\nHe's a student at the Shieikan, just like me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.030",
+  "sig": "828917d8dab670a45c5d",
+  "en": "%p042Go easy on me when we spar, young man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.031",
+  "sig": "eee4b2952935ce2bd29c",
+  "en": "%p012And then there's...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.032",
+  "sig": "97c57572d445a3e83be7",
+  "en": "%p012Oh, Saito!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.033",
+  "sig": "ccebe6c9cc80ad7d7737",
+  "en": "%p012That's Saito Hajime. He joined\nwhen we were recruiting here in Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.034",
+  "sig": "09c6c5c35dbadfa9138d",
+  "en": "%p012As you can see, he's a man of few words.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.035",
+  "sig": "8728843c09f0a93e7bfe",
+  "en": "%p013Listen to me, Kondo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.036",
+  "sig": "aac677acf1d5b8795634",
+  "en": "%p013Tonouchi is sowing discord in the Roshigumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.037",
+  "sig": "ca2eebc9afd8b53258c9",
+  "en": "%p013He means to put himself at\nthe very head of the Roshigumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.038",
+  "sig": "6c32c324586d1d22fc3f",
+  "en": "%p013They asked him to organize the men staying\nin Kyoto. They never gave him command!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.039",
+  "sig": "52cd36d90fffa7860313",
+  "en": "%p013And yet he looks down his nose at us!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.040",
+  "sig": "8d009570beb4c3ab3b0f",
+  "en": "%p013At this rate, a rift will open between\nTonouchi's supporters and the rest of us!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.041",
+  "sig": "d2993a199be45c3245f5",
+  "en": "%p013It'll tear the Mibu Roshigumi apart!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.042",
+  "sig": "23a13f4ccbb24e057c6f",
+  "en": "%p013Do you understand, Kondo?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.043",
+  "sig": "cd08dbbbd1c1b977cbf8",
+  "en": "%p010Well...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.044",
+  "sig": "6c570da655e65c9662bf",
+  "en": "%p013We must nip this trouble in the bud!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.045",
+  "sig": "10dfbfbde1097d28a74d",
+  "en": "%p051Master Serizawa is absolutely right!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.046",
+  "sig": "09b1ba2435afed5d1de3",
+  "en": "%p013In other words, Tonouchi must die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.047",
+  "sig": "096dc9a47462e58527db",
+  "en": "%p013You have no objections, Kondo?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.048",
+  "sig": "e49b536695238aa08efd",
+  "en": "%p010If you're going to insist,\nI suppose I have no choice...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.049",
+  "sig": "40030d0910e1a1dedc67",
+  "en": "%p013The future of the Mibu\nRoshigumi hangs in the balance!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.050",
+  "sig": "b60408055b02786a2154",
+  "en": "%p013I'll leave it to you, then!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.051",
+  "sig": "7097d009ff5c28aec3e9",
+  "en": "%p050We're counting on you, Master Kondo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.052",
+  "sig": "6bd36f89412b1e64cabf",
+  "en": "%p050Well, Master Serizawa,\nshall we go to our usual place?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.053",
+  "sig": "004d9f0d04bdca729e91",
+  "en": "%p013Oh, splendid idea!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.054",
+  "sig": "cf058c9138f38ef1cc0c",
+  "en": "%p010So now we have to kill Tonouchi...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.055",
+  "sig": "1089f5f5f7870c3a99b7",
+  "en": "%p010I suppose Soji and I should go...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.056",
+  "sig": "bf8f98862174d317ae41",
+  "en": "%p010...Will you come with us?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.057",
+  "sig": "10630773b5666e954887",
+  "en": "%p012Serizawa certainly knows how to get his way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.058",
+  "sig": "95ce3ba7ba0898d76eee",
+  "en": "%p012Nervous? Me, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.059",
+  "sig": "53162ad2b23535adcd2c",
+  "en": "%p000You don't look it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.060",
+  "sig": "226135cac0bd8d772ad5",
+  "en": "%p010Soji's always been like that.\nHe just can't seem to stay serious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.061",
+  "sig": "fcf448290c7d9ca6628e",
+  "en": "%p012Oh, here he comes!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.062",
+  "sig": "a6294ac13687c78e2d3e",
+  "en": "%p010Right. Stay sharp.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.063",
+  "sig": "7b1f71a9e93d61b55c6f",
+  "en": "%p093Wh-What's the meaning of this...?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.064",
+  "sig": "973669b08fd3791a863f",
+  "en": "%p010I expect Tonouchi's followers\nwill leave Kyoto now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.065",
+  "sig": "e9de9c9f1e20d80f9fd2",
+  "en": "%p012It'll be lonely in the Mibu Roshigumi.\nAnd we've only just formed it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.066",
+  "sig": "b6b06715e1e9893dddda",
+  "en": "%p010Oh, we're just getting started.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.067",
+  "sig": "ac3b1efb01e880cbf4ec",
+  "en": "%p000...I'll take my leave.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.068",
+  "sig": "d1757e7b0ad61c4f889c",
+  "en": "%p012He's awfully cold.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.069",
+  "sig": "2ef49cd04fc8061d6c78",
+  "en": "%p010You seem rather happy about it, Soji.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.070",
+  "sig": "40a09bddc0de403847cd",
+  "en": "%p012I like him. I get the feeling\nhe'd rather I didn't, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.071",
+  "sig": "684f92dbab124cae2f1e",
+  "en": "%p011I hear some lawless ronin\nare running wild in Osaka.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.072",
+  "sig": "2478b65df131ac698d8c",
+  "en": "%p011I want you to go to Osaka\nand bring them to heel.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.073",
+  "sig": "df4560112dadc6cb1f58",
+  "en": "%p011Commander Serizawa and Soji are going, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.074",
+  "sig": "ca334d53dc78b3451e18",
+  "en": "%p011Make sure they know the name\nof the Mibu Roshigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.075",
+  "sig": "bb16c990b5956effbb2e",
+  "en": "%p012It's hot, isn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.076",
+  "sig": "dd30c1b658dbc23f2892",
+  "en": "%p012I thought it'd be a little cooler in Osaka...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.077",
+  "sig": "6470fbd83de6d150f7fc",
+  "en": "%p000So did I.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.078",
+  "sig": "f393e4e041fbe9d473b4",
+  "en": "%p013Ha ha ha ha!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.079",
+  "sig": "98b23c1bffd8c9f83099",
+  "en": "%p012Commander Serizawa's in a good mood.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.080",
+  "sig": "1e29f58b715ad01d075b",
+  "en": "%p000Did something happen?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.081",
+  "sig": "b2f601b23de1314c460a",
+  "en": "%p045Well, we were on patrol when\na sumo wrestler blocked our way...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.082",
+  "sig": "73352fa902ec9292065b",
+  "en": "%p013He was such a nuisance I cut him down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.083",
+  "sig": "49daf3891f571fdc04d8",
+  "en": "%p012Oh.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.084",
+  "sig": "cdaad6238f11a0a39fbb",
+  "en": "%p203Come out here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.085",
+  "sig": "82ac42d754421be4eb1c",
+  "en": "%p203You'll pay for what you did!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.086",
+  "sig": "57ed9cab2cfc5ac1e6c7",
+  "en": "%p000Revenge, is it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.087",
+  "sig": "264b39e23ab20bdad782",
+  "en": "%p013Mere wrestlers, out for revenge?\nLaughable! I'll cut them down, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.088",
+  "sig": "8817ce7625b19fad1a8e",
+  "en": "%p013You lot, follow me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.089",
+  "sig": "73d4a692a15930ffc610",
+  "en": "%p045Ah...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.090",
+  "sig": "c8b6aa7a4599c7cc4b3a",
+  "en": "%p012I suppose we have no choice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.091",
+  "sig": "5819ee4eabe064e96084",
+  "en": "%p061We're done letting you walk all over us!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.092",
+  "sig": "da8be7d42804ae1cef7b",
+  "en": "%p013All talk, every last one!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.093",
+  "sig": "eed373fb3a7e5ff8cfe0",
+  "en": "%p013Even a sumo wrestler's\na babe in arms against me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.094",
+  "sig": "03fbe2dadeb5418e0d27",
+  "en": "%p013Now we've a fine tale to tell\nthe men we left back home!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.095",
+  "sig": "d5202e6cf077cbd1a32d",
+  "en": "%p012I... suppose so.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.096",
+  "sig": "073709766e7649699a2b",
+  "en": "%p013Ah, nothing like a good\nrampage to lift the spirits!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.097",
+  "sig": "1a38d45a7a668db667ca",
+  "en": "%p045He's in an even better mood now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.098",
+  "sig": "6005908821c40a613bbe",
+  "en": "%p000I knew he went on a rampage when he was angry.\nHe does it when he's happy, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.099",
+  "sig": "e830d177620595fe82f4",
+  "en": "%p045You've got quite a tongue on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.100",
+  "sig": "cdc1f7e26ac6dc0064cf",
+  "en": "%p253You're with the Mibu Roshigumi, aren't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.101",
+  "sig": "b9afa95ca362221b9fde",
+  "en": "%p253Have you heard about a place called\nthe Yamatoya being set on fire?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.102",
+  "sig": "0b417f87dc5ae067eb62",
+  "en": "%p253I hear it was the work of a man\nin the Roshigumi called Serizawa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.103",
+  "sig": "a268aeb33d8cf1624620",
+  "en": "%p253They say he was getting back\nat them for refusing him a loan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.104",
+  "sig": "6acc183c89163a2812ca",
+  "en": "%p253Looking at you, I can't imagine anyone\nin the Roshigumi doing such a thing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.105",
+  "sig": "0b4b37cb95ea6ed7005b",
+  "en": "%p042Oh, perfect timing!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.106",
+  "sig": "100cc4ec7b7b5317e295",
+  "en": "%p042Let me introduce you to Yamazaki.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.107",
+  "sig": "f778c1a1ade558652829",
+  "en": "%p052Yamazaki Susumu. It's a pleasure to meet you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.108",
+  "sig": "922ff91303c1d2e2e321",
+  "en": "%p042By the way, have you heard about Niimi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.109",
+  "sig": "9a1fdfddbc28dd3e81ce",
+  "en": "%p052You mean how he committed seppuku?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.110",
+  "sig": "7cd0d322a9b8b9080ffa",
+  "en": "%p052They say he hid behind Serizawa and ran up\ndebts on wild nights in the pleasure district.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.111",
+  "sig": "6a5010725f3a71559444",
+  "en": "%p052I suppose the Roshigumi couldn't very\nwell turn a blind eye much longer...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.112",
+  "sig": "a952f7b0ab2365467adf",
+  "en": "%p042I hate to say it, but taking his life over\nthat seems out of character for Niimi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.113",
+  "sig": "cadbd2fb17b41c6bcf07",
+  "en": "%p042You seem well informed, Yamazaki. Was there\nmore to his death than meets the eye?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.114",
+  "sig": "0cbc8174e853d75c54de",
+  "en": "%p052Oh, no. I'm just repeating what I've heard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.115",
+  "sig": "0cca59a3e773ea9195fb",
+  "en": "%p042It must be hard on Commander Serizawa\nto lose his right-hand man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.116",
+  "sig": "8fb7a24c03884224ec4f",
+  "en": "%p052He does have a way of stirring up trouble.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.117",
+  "sig": "e25c6677412125152042",
+  "en": "%p052I doubt he'll be able to carry on as before.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.118",
+  "sig": "bbfbc6136bc1fd87d6cd",
+  "en": "%p047I wonder if the Mibu Roshigumi\nis making a name for itself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.119",
+  "sig": "811ffaf0fdebcb135a83",
+  "en": "%p047Apparently someone's been borrowing\nmoney by passing himself off as one of us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.120",
+  "sig": "c86afd76353977bd2594",
+  "en": "%p047It makes my blood boil.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.121",
+  "sig": "f72f270b4ec43a00691f",
+  "en": "%p047We can't just let him get away with it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.122",
+  "sig": "850021ac75f6dac57aee",
+  "en": "%p011Heard about the man posing as one\nof the Mibu Roshigumi to borrow money?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.123",
+  "sig": "166cc6dcc99670b16081",
+  "en": "%p000Yes. It's unforgivable.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.124",
+  "sig": "71901fe6aa6970b932dd",
+  "en": "%p011I thought you'd say that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.125",
+  "sig": "920ceb783b3a7aacb05b",
+  "en": "%p011Find him and cut him down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.126",
+  "sig": "a4a5c277e62b9740aa7f",
+  "en": "%p011I'm counting on you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.127",
+  "sig": "d359186b96f4df426752",
+  "en": "%p000Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.128",
+  "sig": "ca3ff63afd293290d87d",
+  "en": "%p081Damn it! How did you find out?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.129",
+  "sig": "548ef00af1d71f8e1eb9",
+  "en": "%p010Men!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.130",
+  "sig": "8e406ede02cb296076d3",
+  "en": "%p010Aizu and Satsuma have swept the Choshu\nfaction out of the imperial court!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.131",
+  "sig": "0e1e45e0c67fc162deda",
+  "en": "%p010The hammer of justice has fallen on those who\nmanipulated the Emperor for their own gain!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.132",
+  "sig": "fa349f558f2287277ef7",
+  "en": "%p013What's become of the Choshu men?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.133",
+  "sig": "755894b0e3f20e1fcea3",
+  "en": "%p010They've lost their post at Sakaimachi Gate.\nIt's safe to say their power in Kyoto is gone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.134",
+  "sig": "dbeb57cfaafe2becd441",
+  "en": "%p013Looks like they pushed too hard!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.135",
+  "sig": "117bdd0668b5df65bdbe",
+  "en": "%p013Serves them right!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.136",
+  "sig": "051b13f126c125951149",
+  "en": "%p010Lord Matsudaira Katamori of Aizu has\nrecognized our service during the coup",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.137",
+  "sig": "ae9ffec6f585e1267738",
+  "en": "%p010and entrusted us with guarding Kyoto\nunder a new name, the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.138",
+  "sig": "476c7233e69e761e93a2",
+  "en": "%p010I expect you to work harder than ever\nfor the shogunate and Lord Katamori!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.139",
+  "sig": "91edf05a8807906d97aa",
+  "en": "%p013Well, of course!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.140",
+  "sig": "2f9068419979816a6623",
+  "en": "%p051Indeed, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.141",
+  "sig": "425b50d1534b54f5aaca",
+  "en": "%p012Our service? All we did was\nguard the Ohanabatake Gate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.142",
+  "sig": "13b365fac2f7975af92d",
+  "en": "%p047I suppose they saw\nthe importance of guard duty.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.143",
+  "sig": "30075935150b1b448302",
+  "en": "%p047Of course, a new post means\nmore headaches, too...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.144",
+  "sig": "5ae2444f05b856580c1a",
+  "en": "%p011The Shinsengumi, eh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.145",
+  "sig": "0abddd59428d24023765",
+  "en": "%p042A fine name, isn't it, Hijikata?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.146",
+  "sig": "d51dd444513d7b9d584a",
+  "en": "%p011Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.147",
+  "sig": "5feec54cf496acd2306a",
+  "en": "%p012Well, it does feel good to be recognized.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.148",
+  "sig": "7818ec113e3ef115bc63",
+  "en": "%p000It does.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.149",
+  "sig": "bc2ddae5b5edc124a554",
+  "en": "%p012That's rare. You actually look happy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.150",
+  "sig": "a4bab562cbd0858fd9ef",
+  "en": "%p000It means more chances to put my skills to use.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.151",
+  "sig": "21fd95e94fb0eaaf4173",
+  "en": "%p012I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.152",
+  "sig": "b52e2c48584179f9d33d",
+  "en": "%p010...Serizawa's behavior has been\nintolerable for some time now...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.153",
+  "sig": "82992a23ea68dae758c0",
+  "en": "%p010We've received secret orders\nfrom Aizu to kill him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.154",
+  "sig": "13a9b312d7e8ca0b861b",
+  "en": "%p011So it's finally come to this.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.155",
+  "sig": "42b385753c629124a7f8",
+  "en": "%p012Serizawa isn't a bad man.\nI don't like this assignment.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.156",
+  "sig": "94302ca5d43f4efe7847",
+  "en": "%p010Time and again, he's pocketed money borrowed\nfrom merchants and even the domain itself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.157",
+  "sig": "db5097c011e3fc7e18a9",
+  "en": "%p010The domain can hardly overlook it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.158",
+  "sig": "802b3391c30dc144a025",
+  "en": "%p000So he went too far...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.159",
+  "sig": "5951c5441435dbb858e6",
+  "en": "%p010Toshi, I'm sorry, but I want you\nand the others to carry out the killing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.160",
+  "sig": "36a58b356151a76a94b0",
+  "en": "%p011Leave the dirty work to me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.161",
+  "sig": "705c55d81d27841dfc1e",
+  "en": "%p012It's for Master Kondo's Shinsengumi, after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.162",
+  "sig": "1d8381e39781f7611709",
+  "en": "%p000Understood, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.163",
+  "sig": "f54919759faccd920b5d",
+  "en": "%p010I'm counting on you...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.164",
+  "sig": "4554c64dbf5518747cf3",
+  "en": "%p011Serizawa's drunk and asleep. Now's our chance.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.165",
+  "sig": "87947fb7c9a265f8688f",
+  "en": "%p012I don't think there's a day\nhe doesn't smell of sake.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.166",
+  "sig": "233aa58af51b25dcb968",
+  "en": "%p011Even so, don't let your guard down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.167",
+  "sig": "7f1b76949aaefcef0ebf",
+  "en": "%p000Hirayama will probably come out, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.168",
+  "sig": "e0fdc7912a6144bfb0db",
+  "en": "%p012Serizawa's a tough one, even when he's drunk.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.169",
+  "sig": "47d66ead805b8dedf154",
+  "en": "%p000That's true.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.170",
+  "sig": "c22e6d20efa9907437c5",
+  "en": "%p011...Don't want to kill him?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.171",
+  "sig": "39e513cfd65eb41c9ea1",
+  "en": "%p012Well, he's one of us, after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.172",
+  "sig": "5a830b9b9a885cd91333",
+  "en": "%p012But we're doing this for the Shinsengumi\nyou and Master Kondo are building.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.173",
+  "sig": "6134650799bb19acb264",
+  "en": "%p011...See that you don't raise the alarm.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.174",
+  "sig": "043431876f9e6f91bf95",
+  "en": "%p013Gaaah?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.175",
+  "sig": "e7fa176cd2d855ae3e67",
+  "en": "%p013Attacking me in my sleep...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.176",
+  "sig": "8da8312ddcc1de8ed9a2",
+  "en": "%p013You must think very little of me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.177",
+  "sig": "0fc13f5163e50f30d89c",
+  "en": "%p051Master Serizawa! What's wrong?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.178",
+  "sig": "7aebd826677169583bcf",
+  "en": "%p011In here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.179",
+  "sig": "085f435e7b5495dab355",
+  "en": "%p051What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.180",
+  "sig": "35fc4eedd61182c2f32f",
+  "en": "%p051Y-You bastards!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.181",
+  "sig": "e49212c84699cfa46515",
+  "en": "%p013Don't think you can kill me that easily!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.182",
+  "sig": "c3f1b43924032b9b2057",
+  "en": "%p000This room suddenly seems a lot bigger.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.183",
+  "sig": "0e061d9021f246935f7d",
+  "en": "%p012I suppose Serizawa really did fill the room.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.184",
+  "sig": "3c06dcbc3e088108b5ea",
+  "en": "%p000I thought I was angry with them\nfor the way they did things.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.185",
+  "sig": "bbf817446c5bd63d7ba8",
+  "en": "%p012I feel a little lonely, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.186",
+  "sig": "50a2a6ba119729110c65",
+  "en": "%p011Some of what Serizawa did,\nhe did for the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.187",
+  "sig": "7f2d761bf6e813dc4294",
+  "en": "%p011But if we want to grow, we can't keep\ndoing things the same way forever.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.188",
+  "sig": "108355ef8a892e919c43",
+  "en": "%p011That means there are things\nwe have to cut loose.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.189",
+  "sig": "9f855dd61e31d3fc5172",
+  "en": "%p011The Shinsengumi will be stronger for it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.190",
+  "sig": "eec35a92bc5a4620c6a8",
+  "en": "%p011...Why did you join the Shinsengumi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.191",
+  "sig": "ff5d64990568f28264f4",
+  "en": "%p000...To put my sword at\nthe service of the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.192",
+  "sig": "dd21125d2f29475e974d",
+  "en": "%p011Don't forget that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.193",
+  "sig": "bde0a4240efab17d1475",
+  "en": "%p012I'll just follow you and Master\nKondo, wherever you go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.194",
+  "sig": "bf4248b903360ab7fbd2",
+  "en": "%p253Is this your first time here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.195",
+  "sig": "d3bb636a57c079091b32",
+  "en": "%p253It's a pleasure to meet you.\nMy name is Tsuyukusa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.196",
+  "sig": "5a627380c6f3c9d8516a",
+  "en": "%p253Are you with the Roshigumi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.197",
+  "sig": "b4138e2d71c097e638e7",
+  "en": "%p253I thought all the men in the Roshigumi\nwould look much fiercer.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.198",
+  "sig": "e09419ef1f34bc7ab9b7",
+  "en": "%p253I see I was wrong.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.199",
+  "sig": "5e740a23cd019061a776",
+  "en": "%p253I hope you'll come see me again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.200",
+  "sig": "15ee94b2ea514c2f7ae7",
+  "en": "%p253When missions or training wear you\nout, I'd suggest you take a rest.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.201",
+  "sig": "d20661230c1b4b6fb70a",
+  "en": "%p253Time will pass, but you'll recover some health.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1327.202",
+  "sig": "7d60f535ba843a20cb75",
+  "en": "%p011We'll split up.",
+  "status": "reviewed"
+ }
+]

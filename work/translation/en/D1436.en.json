@@ -1,0 +1,1880 @@
+[
+ {
+  "id": "D1436.000",
+  "sig": "126b726a60f7b299cca8",
+  "en": "Kill Great Elder\nIi Naosuke.\nHe controls\nthe shogunate\nand persecutes our\nallies for urging\nJapan to expel\nforeigners.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.002",
+  "sig": "072261737e7623cf8f1d",
+  "en": "Tosa samurai are\nfighting to crush\nthe Tosa Loyalist\nParty. Drive them\noff at once and\ndefeat the target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.004",
+  "sig": "020a8e7f7bb6888f218e",
+  "en": "A senior shogunate\nofficial has come\nto Kyoto in secret.\nAssassinate\nthe official. Do\nnot let the target\nescape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.006",
+  "sig": "79465db7e7987f9cc8c8",
+  "en": "Kill the shogunate\nofficial opposing\nour efforts\nto honor the\nEmperor and expel\nforeigners.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.008",
+  "sig": "a1383c184e89056e5ec6",
+  "en": "Ronin in league\nwith the shogunate\nare gathering\nat an inn. Lure\nout their leader\nand kill him.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.010",
+  "sig": "32338399742d75da7647",
+  "en": "A supporter\nof opening Japan to\nthe world is hiding\nin Kyoto. Find and\nkill the target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.012",
+  "sig": "46dbe1b0ec0f6dc108da",
+  "en": "A Briton bent\non trampling Japan\nunderfoot has\nbeen seen in town.\nFind and kill\nthe target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.014",
+  "sig": "f72c8353741fbfac4818",
+  "en": "Ronin opposed\nto our party have\nappeared in town.\nDrive them off.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.016",
+  "sig": "374d91ec1c23f99cbea9",
+  "en": "Ronin opposed\nto our party\nare cutting down\nour comrades\non the mountain\nroad. Hurry there\nand wipe them out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.018",
+  "sig": "1088008a0e42957e4da7",
+  "en": "A gang of ronin\nis on the rampage.\nSome deserted\nour domain. Letting\nthem run wild would\ndisgrace us. Hurry\nthere and wipe\nthem out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.020",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.022",
+  "sig": "82c9a1e528d4537769b2",
+  "en": "Defeat Mochizuki\nKameyata in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.024",
+  "sig": "5b25f87b1be0df308f50",
+  "en": "Defeat Tanaka\nShinbei in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.026",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.028",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.030",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.032",
+  "sig": "6a90b7ee59756eec06ae",
+  "en": "Kill Yoshida Toyo,\nthe Tosa councilor\nobstructing\nthe Tosa Loyalist\nParty. Listen\nto Nasu and follow\nhis orders on this\nmission.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.034",
+  "sig": "1c8fb07d6e82d784453c",
+  "en": "Satsuma men who\nwant foreigners\nexpelled are\nat the Teradaya.\nGo there to learn\ntheir plans. If\ntrouble breaks out,\nescape alive.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.036",
+  "sig": "874f08d5f6722e57a228",
+  "en": "Tail the spy. Once\nyou see the spy\nmeet the target,\nkill the target.\nIf you get too\nclose, fall too far\nback or make noise,\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.037",
+  "sig": "64062a1b5c5b2fd2f412",
+  "en": "the spy may spot\nyou. Stay behind\ncover and follow\nwith great care.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.038",
+  "sig": "e3b25ba04192e248ad13",
+  "en": "A ronin attacks\nloyalists\nregardless of their\nbeliefs. Protect\nyour ally on the\nway to the marked\nspot.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.040",
+  "sig": "42d33482e878de93d48f",
+  "en": "We've located\na shogunate spy\nwatching Kyoto\nloyalists who want\nforeigners out.\nFind and kill\nthe spy. Do not let\nthe spy escape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.042",
+  "sig": "136284305053ffb03697",
+  "en": "Deserters from our\ndomain are running\nwild at a temple.\nWe risk disgrace\nif we do nothing.\nFind and kill their\nleader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.044",
+  "sig": "be4129090f2bb7680132",
+  "en": "A Satsuma spy hides\nin Kyoto. Watch\nor attack suspects\nto expose the spy.\nDraw your sword too\nsoon and the spy\nmay flee into\nthe crowd.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.045",
+  "sig": "45e238f4b6f2a6a9a006",
+  "en": "Avoid combat as\nmuch as possible as\nyou search for and\nexpose the target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.046",
+  "sig": "12d97984c1ce4aca2eae",
+  "en": "Our allies are in a\npitched battle with\nthe enemy. Rush to\ntheir aid and wipe\nout the enemy.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.048",
+  "sig": "9facf2f72d8a2e514602",
+  "en": "Escort a dignitary\nfrom our domain\nsafely to the\nmarked spot.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.050",
+  "sig": "1088008a0e42957e4da7",
+  "en": "A gang of ronin\nis on the rampage.\nSome deserted\nour domain. Letting\nthem run wild would\ndisgrace us. Hurry\nthere and wipe\nthem out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.052",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.054",
+  "sig": "a309673203faafd9b926",
+  "en": "Defeat Sakamoto\nRyoma in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.056",
+  "sig": "55801bd8a3ea5bcf6400",
+  "en": "Defeat Okada Izo\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.058",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.060",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.062",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.064",
+  "sig": "c06cf0a2838f6c2defbc",
+  "en": "Kill Tosa's Inoue\nSaichiro, who is\nprobing Yoshida\nToyo's murder,\nbefore he links\nit to Takechi.\nHis hideout is\na crowded merchant\nhouse.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.065",
+  "sig": "1a1e300e788531c1e96e",
+  "en": "Keep civilian\ncasualties to a\nminimum.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.066",
+  "sig": "882d4e151d582c6a0b3a",
+  "en": "Kill Honma\nSeiichiro. He backs\nthe Emperor and\nwants foreigners\nout but hinders\nthe Tosa Loyalist\nParty. He's fast.\nDon't let him\nescape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.068",
+  "sig": "d08cf78ac908493e66ae",
+  "en": "Sneak into Katsu\nKaishu's home to\nmeet him. He serves\nthe shogunate\nand favors\nopening Japan.\nMany students live\nthere. If you pick\na fight,\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.069",
+  "sig": "603e13c103fcee0b3936",
+  "en": "they'll surround\nyou and you'll\nfail. Proceed\nwith care.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.070",
+  "sig": "669eeedddbfad113e1f3",
+  "en": "Meet Takasugi\nShinsaku, head\nof the Kiheitai\nin Choshu. Tell him\nyou want to join\nthe corps.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.072",
+  "sig": "63b94483d7826b99157a",
+  "en": "A shogunate spy\nis tailing you.\nAct unaware\nand lead the spy\nto the marked spot.\nEye contact,\ngetting too far\nahead, running or\nabrupt stops\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.073",
+  "sig": "db3d0e3f6527a1bd67d9",
+  "en": "will likely scare\nthe spy off. Even\ncarrying a spear\nor bayonet will\nmake the spy flee.\nBe careful and\nfollow your allies'\nadvice.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.074",
+  "sig": "954d0b16fcfcebfc74b1",
+  "en": "We've learned\nthe Shinsengumi\nare after one\nof our comrades.\nRepel them when\nthey storm in.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.076",
+  "sig": "7fbc2b00792e8cf126ff",
+  "en": "Two loyalists\nplan to defect\nto the shogunate.\nKill them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.078",
+  "sig": "d5e3daf4b6c23acea4fb",
+  "en": "The Shinsengumi are\nchasing one of our\ncomrades. Ambush\nthem at Shijo\nBridge and turn\nthe tables on them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.080",
+  "sig": "c61a47d81d1677f21ab0",
+  "en": "Find and kill the\nSatsuma spy hiding\nin Kyoto.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.082",
+  "sig": "2d47f29c44e2fa9f4086",
+  "en": "One of our samurai\nis drunk and on\na rampage in the\npleasure quarter.\nAvoid a scandal.\nEndure his blows\nwithout hitting\nback.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.084",
+  "sig": "45d637c6e4e00e894b5b",
+  "en": "Outlaws are posing\nas Choshu men.\nFind them and cut\nthem all down.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.086",
+  "sig": "1088008a0e42957e4da7",
+  "en": "A gang of ronin\nis on the rampage.\nSome deserted\nour domain. Letting\nthem run wild would\ndisgrace us. Hurry\nthere and wipe\nthem out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.088",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.090",
+  "sig": "2ebcd50f326891455c3d",
+  "en": "Defeat Shinagawa\nYajiro in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.092",
+  "sig": "d5f99f74b256ffd78ca7",
+  "en": "Defeat Kusaka\nGenzui in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.094",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.096",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.098",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.100",
+  "sig": "73ade11faf6dbdf459b8",
+  "en": "Guard Katsura\nKogoro on his visit\nto the Ikedaya.\nLoyalists who\nwant foreigners\nout meet there.\nThe Shinsengumi may\nbe watching.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.101",
+  "sig": "452146c88bc3c47d78b8",
+  "en": "If trouble breaks\nout, protect\nKatsura and get\nout of the Ikedaya\nalive.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.104",
+  "sig": "695570fc94ae97a22f9f",
+  "en": "Defeat Busshoji\nYasuke.\nHe squandered\nthe money Choshu\ngave him for\npreparations.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.106",
+  "sig": "1cb3615919b682028af6",
+  "en": "Choshu marches\non Kyoto to seek\npardons for its\nlord, his son and\nseven nobles ousted\non August 18. Hurry\nto join the fight.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.108",
+  "sig": "7b58d5e8222928fff885",
+  "en": "The conservatives\nare advancing on\nus. Hold the line.\nDo not let a single\nenemy soldier\nthrough.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.110",
+  "sig": "6ca872dcc6e12bb0adda",
+  "en": "A man siding with\nneither reformers\nnor conservatives\nchallenges\nworthy opponents.\nSettle it in single\ncombat.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.112",
+  "sig": "193fa4ae2fa8c6ea7fc7",
+  "en": "Break through\nthe enemy defenses\nand clear a path\nfor our army.\nIf the enemy\ncommander appears,\ndefeat them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.114",
+  "sig": "8a03b6da1fdc11b93fd3",
+  "en": "Bandits haunt\nthe mountain road.\nEscort Yamagata,\ncommander of the\nKiheitai, to the\nmarked spot.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.116",
+  "sig": "73ddfa05d20f93ffaadd",
+  "en": "The conservative\nunit led\nby Higashiya\nAkisada is resting\nat an inn. Storm\nthe merchant house\nand take his head.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.118",
+  "sig": "2867d6e37d164d83de0d",
+  "en": "Our defenses are\nunder attack.\nRepel the enemy\nbefore they destroy\nour barricade.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.120",
+  "sig": "7d1197eb0d91b3937492",
+  "en": "Break through\nthe enemy defenses\nand clear a path\nfor our army.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.122",
+  "sig": "b81b1e6599f83a888f87",
+  "en": "Give the recruits\ncombat experience.\nLet them defeat\nas many enemies\nas possible to get\nused to battle.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.124",
+  "sig": "25516d7fe5b901bf4c45",
+  "en": "Defeat Kawakami\nGensai in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.126",
+  "sig": "a7afe15074d3470780e3",
+  "en": "Defeat Takasugi\nShinsaku in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.128",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.130",
+  "sig": "522eeea13e6339b413be",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Choshu\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.132",
+  "sig": "cb6c56f0ace3899ac1c7",
+  "en": "Takasugi Shinsaku\nhas risen against\nthe conservatives\nwho now run\nthe domain and bow\nto the shogunate.\nFight at his side.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.134",
+  "sig": "9a685b314390174223d6",
+  "en": "The conservatives\nare closing\nin under Kodama\nWakasa. Defeat\nthem.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.136",
+  "sig": "fdecfe130e846bd544ff",
+  "en": "The conservatives\nare closing in.\nHold out until\nTakasugi Shinsaku\narrives with\nreinforcements.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.138",
+  "sig": "ebd6c9a5f0aaa9162e6f",
+  "en": "The conservatives\nhave fallen back to\nAka village and set\nup camp. Scout the\nvillage to prepare\nfor our night raid.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.142",
+  "sig": "75124ec2a502eed063d0",
+  "en": "Pro-shogunate\nronin have attacked\nour comrades.\nRush there and wipe\nout the attackers.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.144",
+  "sig": "c73580b31e9bb0610fd3",
+  "en": "Storm the mansion\nwhere a senior\nshogunate official\nis hiding. Kill\nthe official. Do\nnot let the target\nescape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.146",
+  "sig": "4fe74c92aaa84230785c",
+  "en": "Strike first\nat the Shinsengumi\nwho are stalking\nour comrades. Find\nand kill the unit\nleader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.148",
+  "sig": "bc07e8189596ced939d8",
+  "en": "A defector to the\nshogunate is hiding\nin a merchant\nhouse. Storm it and\nkill the traitor.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.150",
+  "sig": "2dee3e699bc346d05d78",
+  "en": "Escort a dignitary\npast masked\nassassins to\nthe marked spot.\nIf the assassins'\nleader appears,\nkill the leader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.152",
+  "sig": "15c9787e9f047f4f0652",
+  "en": "A deserter\nfrom Choshu is\ncutting people\ndown at random\nin town. Protect\nthe townsfolk and\ndefeat the killer.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.154",
+  "sig": "d1808e7c06176965a66b",
+  "en": "The Shinsengumi are\nchasing one of our\ncomrades. Stop them\nand defeat them if\nyou can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.156",
+  "sig": "5f017ee87df2fdc2aff8",
+  "en": "Rescue a comrade\nheld at a samurai\nresidence and\nescape. Your first\npriority is to\nbring your comrade\nback alive.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.158",
+  "sig": "1088008a0e42957e4da7",
+  "en": "A gang of ronin\nis on the rampage.\nSome deserted\nour domain. Letting\nthem run wild would\ndisgrace us. Hurry\nthere and wipe\nthem out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.160",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.162",
+  "sig": "cba2f0e71543e6179900",
+  "en": "Defeat Katsura\nKogoro in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.164",
+  "sig": "a309673203faafd9b926",
+  "en": "Defeat Sakamoto\nRyoma in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.166",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.168",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.170",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.172",
+  "sig": "83aa63be2945ae089b9a",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Satsuma\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.174",
+  "sig": "f2a8dffe1bff8112ab1e",
+  "en": "Rescue former\nKiheitai commander\nAkane Taketo.\nThe shogunate\ntook him prisoner\nand its envoys\nto Choshu have him\nunder guard.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.176",
+  "sig": "c71279a6ff58c18efbec",
+  "en": "Protect Sakamoto\nRyoma as he brokers\nan alliance between\nSatsuma and Choshu.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.178",
+  "sig": "ad219c2bdc802284bfb7",
+  "en": "Guard the Komatsu\nresidence as\nSaigo Takamori\nand Katsura\nKogoro negotiate\nan alliance between\nSatsuma and Choshu.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.179",
+  "sig": "1f2273e93f0062b30a66",
+  "en": "Several groups\nopposed to the\nalliance have\nreportedly sent\nassassins. Set up\nbarricades outside\nthe residence\nto keep them out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.180",
+  "sig": "dce3a559adf8ef4dc3e8",
+  "en": "The shogunate\nhas sent an army\nto punish Choshu.\nJoin Takasugi\nShinsaku in Choshu\nand defeat the\nshogunate's forces.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.184",
+  "sig": "01475f663438dd361401",
+  "en": "Repel the Kishu\nsamurai who bear\na grudge against\nthe Kaientai.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.186",
+  "sig": "582a9da9b2d67415af45",
+  "en": "Our men are\nfighting the\nMimawarigumi. Hurry\nthere and wipe out\nthe enemy.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.188",
+  "sig": "16b1b3b036233b5b1cc0",
+  "en": "Bandits may be\non the mountain\nroad in these\ntroubled times.\nEscort your ally\nto the marked spot.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.190",
+  "sig": "19eea67ff67928ae77fb",
+  "en": "A few fanatical\nsupporters\nof the shogunate\nare stalking us.\nThese ronin are\nfrom Satsuma, but\nshow no mercy.\nRepel them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.192",
+  "sig": "71e7edc08b6d8b7862b6",
+  "en": "A shogunate\nspy poses as\na civilian. Watch\nor attack suspects\nto expose the spy.\nDraw too soon and\nthe spy may flee\ninto the crowd.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.193",
+  "sig": "45e238f4b6f2a6a9a006",
+  "en": "Avoid combat as\nmuch as possible as\nyou search for and\nexpose the target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.194",
+  "sig": "4fe74c92aaa84230785c",
+  "en": "Strike first\nat the Shinsengumi\nwho are stalking\nour comrades. Find\nand kill the unit\nleader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.196",
+  "sig": "1088008a0e42957e4da7",
+  "en": "A gang of ronin\nis on the rampage.\nSome deserted\nour domain. Letting\nthem run wild would\ndisgrace us. Hurry\nthere and wipe\nthem out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.198",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.200",
+  "sig": "5b680c2ea7be34545461",
+  "en": "Defeat Nakamura\nHanjiro in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.202",
+  "sig": "411911794179f1f4f193",
+  "en": "Defeat Miyoshi\nShinzo in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.204",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.206",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.208",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.210",
+  "sig": "83aa63be2945ae089b9a",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Satsuma\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.212",
+  "sig": "3a60150f7b354632d6fd",
+  "en": "Sakamoto Ryoma\nis brokering\nan alliance between\nSatsuma and Tosa.\nEscort Saigo\nTakamori, Satsuma's\nenvoy, to the\ntalks.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.213",
+  "sig": "d47765478dff97e9cc0c",
+  "en": "We hear several\ngroups have\nsent assassins.\nSaigo may even have\nrefused an escort.\nExpect trouble and\nguard him closely.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.214",
+  "sig": "227f56b9050fff51d0b6",
+  "en": "Kill Miura\nKyutaro of Kishu.\nHe ordered\nthe Shinsengumi\nto assassinate\nSakamoto Ryoma\nat the Omiya.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.216",
+  "sig": "a3154a8c42cda3363f7b",
+  "en": "Join Satsuma and\nChoshu at Toba and\nFushimi in Kyoto.\nDefeat the former\nshogunate's army.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.222",
+  "sig": "6f53f62dd5e70683b846",
+  "en": "Ronin are being\nrecruited to guard\nShogun Iemochi on\nhis way to Kyoto.\nJoin the Roshigumi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.224",
+  "sig": "c21ee9090b6fda54ab77",
+  "en": "Many outlaw ronin\nare hiding inside,\nincluding a key\nfigure. Defeat the\nenemy to lure out\nthe target, then\ntake them down.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.226",
+  "sig": "a4df44c1c7676fbff42d",
+  "en": "Outlaw ronin are\nstalking the Mibu\nRoshigumi. Go\nto their hideout\nand defeat them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.228",
+  "sig": "2710c3afb24a23260e11",
+  "en": "Outlaw ronin are\non the prowl.\nDefeat them to draw\nout the target.\nFind and defeat\nthe target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.230",
+  "sig": "051fef063389fac7489f",
+  "en": "Outlaw ronin\nare posing\nas civilians.\nAsk around town\nfor clues, then\nfind and defeat\nthe outlaws.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.232",
+  "sig": "6df1a60e2ac1a950b4b4",
+  "en": "Escort a shogunate\nofficial to the\nmarked spot. Watch\nfor ambushes on\nthe mountain road.\nIf the assassins'\nleader appears,\nstay on guard and\nkill the leader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.234",
+  "sig": "69f4a479efcf6b358fbb",
+  "en": "Outlaw ronin are\non the rampage.\nHurry to the scene\nand wipe them out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.236",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.238",
+  "sig": "5d075e47f772e1b53f51",
+  "en": "Defeat Inoue\nGenzaburo in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.240",
+  "sig": "d6195791f2428690f569",
+  "en": "Defeat Todo Heisuke\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.242",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.244",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.246",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.248",
+  "sig": "2e1afed8502587d6cb3e",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of Tama\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.250",
+  "sig": "c5b0fa279a77e5228823",
+  "en": "Tonouchi Yoshio\nplots to seize\ncontrol of the Mibu\nRoshigumi. Lie\nin wait at Shijo\nBridge and kill\nhim.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.252",
+  "sig": "003ac1901694941f991f",
+  "en": "Go to Osaka with\nCommander Serizawa\nand the others\nto crack down\non outlaw ronin.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.254",
+  "sig": "a33105089ce8a93ffc71",
+  "en": "Defeat Ishizuka\nIwao. He poses as\na Mibu Roshigumi\nman to extort\nloans openly. Ask\nwitnesses in town\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.255",
+  "sig": "579539b6abada232dcf0",
+  "en": "for a description\nto help you find\nhim. Watch out for\noff-duty members\nof the Roshigumi in\ntown. Do not attack\nyour own men.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.256",
+  "sig": "cd3c771861cf61073d84",
+  "en": "Aizu has secretly\nordered us to kill\nCommander Serizawa\nKamo for his\ncrimes. The plan\nis to get him drunk\nand attack him\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.257",
+  "sig": "55a753e29a27b345ecdf",
+  "en": "when he's fast\nasleep. Many of his\nfollowers are in\nthe mansion. You'll\nbe in trouble if\nyou make noise\nand wake them.\nTake care.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.260",
+  "sig": "99707aed6864cfc31456",
+  "en": "Outlaw ronin are\nhiding in Kyoto.\nFind and defeat\nthem before they\ncan escape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.262",
+  "sig": "43ceda7ecd1111794f54",
+  "en": "A band of outlaw\nronin stalking\nthe Shinsengumi\nhides in a samurai\nresidence.\nStorm the front\nand defeat their\nleader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.264",
+  "sig": "13af2ff895f7e4906801",
+  "en": "Drive back the band\nof outlaw ronin\ntrying to enter\nKyoto.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.266",
+  "sig": "53100e56e4f795af3ead",
+  "en": "An outlaw ronin\nposes as a\ncivilian. Watch or\nattack suspects to\nexpose the target.\nDraw too soon\nand the ronin may\nflee in the crowd.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.267",
+  "sig": "45e238f4b6f2a6a9a006",
+  "en": "Avoid combat as\nmuch as possible as\nyou search for and\nexpose the target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.268",
+  "sig": "ae1ba111cbde4196d7b2",
+  "en": "Outlaw ronin are\nsaid to be hiding\nin a merchant\nhouse. Search it\nand defeat them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.270",
+  "sig": "27ab278ae686660aab58",
+  "en": "Ronin have\ngathered. Capture\nthem with Takeda.\nAvoid killing. Use\na sword. You can't\nmake arrests with\na spear or bayonet.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.272",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.274",
+  "sig": "0af41e1f72ddc5090b1f",
+  "en": "Defeat Oishi\nKuwajiro in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.276",
+  "sig": "6755b328a8771c1bc594",
+  "en": "Defeat Harada\nSanosuke in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.278",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.280",
+  "sig": "0e164b21dcaeb9fb23e7",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof spearmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.282",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.284",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.286",
+  "sig": "2e1afed8502587d6cb3e",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of Tama\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.288",
+  "sig": "fbe30c3fce0ae7639d6d",
+  "en": "Saijo extorts\nloans in the name\nof the Shinsengumi.\nCatch him in the\nact and defeat him.\nMany civilians live\nin the merchant\nhouse he visits.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.289",
+  "sig": "1a1e300e788531c1e96e",
+  "en": "Keep civilian\ncasualties to a\nminimum.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.290",
+  "sig": "4aae224723b1360796da",
+  "en": "Outlaw ronin\ncome and go\nat the Masuya.\nCapture the owner,\nMasuya Kiuemon, for\nquestioning. Again,\ntake him alive.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.291",
+  "sig": "c0b7f7f037099708e2b4",
+  "en": "You must not kill\nhim. Proceed with\ncare. You cannot\nuse capture moves\nwith a spear or\nrifle equipped.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.292",
+  "sig": "2ee1ff1792294f6a4d41",
+  "en": "Check reports that\nronin plotting\nto burn Kyoto are\nat the Ikedaya.\nVice Commander\nHijikata is leading\na separate search\nnear the Shikokuya.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.293",
+  "sig": "57dee239473209a1ad2e",
+  "en": "Inspector\nYamazaki Susumu\nis our messenger.\nHe'll report any\ndevelopments. Adapt\nto the situation\nin an emergency.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.294",
+  "sig": "bd7129e660c914b92570",
+  "en": "Check reports that\nronin plotting\nto burn Kyoto are\nnear the Shikokuya.\nCommander Kondo\nis leading another\nunit to search\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.295",
+  "sig": "71fc4809be503614d2ab",
+  "en": "near the Ikedaya.\nInspector Yamazaki\nSusumu will report\nany developments\nas our messenger.\nAdapt to the\nsituation in an\nemergency.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.298",
+  "sig": "70e737b218c51e8eeeea",
+  "en": "Choshu marches\non Kyoto to seek\npardons for its\nlord, his son\nand seven nobles\nousted on August\n18. Intercept them\nat Fushimi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.300",
+  "sig": "fa02e72911254d83aeab",
+  "en": "A killer is cutting\ndown townsfolk\nat random. Protect\nthe people and kill\nthe attacker.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.302",
+  "sig": "c0ce759a8b89b200f0a5",
+  "en": "A band of outlaw\nronin and their\nleader are hiding\nin a mountain\ntemple. Defeat them\nat once.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.304",
+  "sig": "5e4bc66dd715cd664f77",
+  "en": "Outlaw ronin have\nbeen seen in town.\nAsk the townsfolk\nfor clues, then\nfind and defeat\nthe outlaws.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.306",
+  "sig": "00ba23660609e4cad332",
+  "en": "Escort a shogunate\nofficial to the\nmarked spot.\nIf the assassins'\nleader appears,\ndefeat the leader\nwhile guarding\nthe official.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.308",
+  "sig": "cff1131b2f4a125ffe34",
+  "en": "A suspicious local\nmay be linked to\nour target. Follow\nunseen to prove the\nlink, then defeat\nthe ronin. If you\nget too close,\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.309",
+  "sig": "a288ab3ffd0f2961252f",
+  "en": "fall too far behind\nor make noise, you\nmay be spotted.\nStay behind cover\nand follow with\ngreat care.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.310",
+  "sig": "b81b1e6599f83a888f87",
+  "en": "Give the recruits\ncombat experience.\nLet them defeat\nas many enemies\nas possible to get\nused to battle.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.312",
+  "sig": "69f4a479efcf6b358fbb",
+  "en": "Outlaw ronin are\non the rampage.\nHurry to the scene\nand wipe them out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.314",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.316",
+  "sig": "79966d566a7c7289f866",
+  "en": "Defeat Ito\nKashitaro in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.318",
+  "sig": "9b119461c41d21c52eee",
+  "en": "Defeat Tani Sanjuro\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.320",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.322",
+  "sig": "0e164b21dcaeb9fb23e7",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof spearmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.324",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.326",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.328",
+  "sig": "2e1afed8502587d6cb3e",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of Tama\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.330",
+  "sig": "fb8bacebc99df6c63398",
+  "en": "Defeat Sakamoto\nRyoma of Tosa.\nHe is suspected\nof setting fire\nto Kyoto during\nthe Forbidden Gates\nIncident.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.332",
+  "sig": "55c1fe083c6240077242",
+  "en": "After the\nMimawarigumi\narrested members\nof the armed Sasaki\nRokkaku gang,\nthe rest hid at the\nHarimaya. For more\ninformation,\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.333",
+  "sig": "3ce5490348c67665c605",
+  "en": "capture several\nronin and learn all\nyou can. You cannot\nuse capture moves\nwith a spear or\nrifle equipped.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.334",
+  "sig": "014f5d26cef39f32ed0b",
+  "en": "Suzuki Shiro of the\nSasaki gang escaped\nfrom the Harimaya.\nHe's hiding\nat the Tenmaya.\nDefeat him.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.336",
+  "sig": "be3cf3fe27c002aad6ef",
+  "en": "Outlaw ronin who\nplan to attack\nShogun Iemochi are\nhiding in a sweet\nbean soup shop.\nGo there and defeat\nthem.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.338",
+  "sig": "81bb740044bfe869f1ac",
+  "en": "Chief Officer\nYamanami\nKeisuke deserted\nthe Shinsengumi.\nWhatever his\nmotive, he broke\nthe code. Pursue\nand capture him\nto learn why.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.342",
+  "sig": "6f20aadf67d54cbb01aa",
+  "en": "A ronin is stalking\nthe Shinsengumi.\nLead the target\nto the marked spot.\nEye contact,\ngetting too far\nahead, running or\nabrupt stops\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.343",
+  "sig": "cd1142df2015c70ff195",
+  "en": "will likely scare\nthe target off.\nEven carrying\na spear or\nbayonet will make\nthe target flee.\nBe careful and\nfollow your allies'\nadvice.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.344",
+  "sig": "89af81c4fee51f4d19cd",
+  "en": "Help Yamazaki take\na ronin with intel\non Choshu alive.\nDo not kill\nthe target. Use\na sword. A spear\nor bayonet prevents\ncapture.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.346",
+  "sig": "a71d5bf3998943b83f60",
+  "en": "Many outlaw ronin\nhave gathered\nat an inn. Storm\nit and defeat them.\nIf their leader\nappears, kill\nthe leader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.348",
+  "sig": "53100e56e4f795af3ead",
+  "en": "An outlaw ronin\nposes as a\ncivilian. Watch or\nattack suspects to\nexpose the target.\nDraw too soon\nand the ronin may\nflee in the crowd.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.349",
+  "sig": "45e238f4b6f2a6a9a006",
+  "en": "Avoid combat as\nmuch as possible as\nyou search for and\nexpose the target.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.350",
+  "sig": "a32d9f42ab6f0f4f6395",
+  "en": "Find and defeat\nthe outlaw ronin\nhiding in Kyoto.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.352",
+  "sig": "4f2f391caa2e3c17c2e3",
+  "en": "Outlaw ronin have\ngathered at a\nmerchant house.\nDraw out their\nleader and kill\nhim.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.354",
+  "sig": "a123f9df21638f910025",
+  "en": "One of our men\nis drunk and on\na rampage in the\npleasure quarter.\nAvoid a scandal.\nEndure his blows\nwithout hitting\nback.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.356",
+  "sig": "d8268319d10121f4d866",
+  "en": "Ronin have\ngathered. Capture\nthem with Yamazaki.\nAvoid killing. Use\na sword. You can't\nmake arrests with\na spear or bayonet.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.358",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.360",
+  "sig": "e33a405a31e197d809e2",
+  "en": "Defeat Okita Soji\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.362",
+  "sig": "e666929f626f096974ff",
+  "en": "Defeat Nagakura\nShinpachi in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.364",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.366",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.368",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.370",
+  "sig": "2e1afed8502587d6cb3e",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of Tama\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.372",
+  "sig": "325f5eb59d71c3ad929a",
+  "en": "Join the\nshogunate's envoys\nto Choshu. Escort\ntheir prisoner\nAkane Taketo,\nformer commander\nof the Kiheitai.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.374",
+  "sig": "0dcd7f668416dae69eba",
+  "en": "Arrest Osawa\nGenjiro\nfor suspected\nbetrayal of the\nMimawarigumi. Watch\nSasaki Tadasaburo.\nHe may kill Osawa\nto spare the corps\ndisgrace.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.375",
+  "sig": "ff13fdac209b4035f80c",
+  "en": "You cannot use\ncapture moves with\na spear or rifle\nequipped.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.376",
+  "sig": "5ced4473f91737771f3d",
+  "en": "Patrol Kyoto with\nOkita Soji and\nNagakura Shinpachi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.378",
+  "sig": "81a4819886b0a980a9b2",
+  "en": "Ito Kashitaro\nof the Imperial\nTomb Guard plots\nto kill Commander\nKondo. Get Ito\ndrunk at a banquet\nand ambush him\non his way home.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.379",
+  "sig": "f5b54cf21d5a28844231",
+  "en": "Ito is perceptive.\nUnder the\ncircumstances, he's\nlikely to be on\nhigh alert. Carry\nout the mission\nwith great care.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.382",
+  "sig": "b445732eeda3e03c2f87",
+  "en": "Escort your ally\nto the marked spot.\nIf the target\nappears, make sure\nyou defeat them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.384",
+  "sig": "4b8d3bca2b58d2f1a1e3",
+  "en": "Help Yamazaki\ncapture a Satsuma\nspy posing as\na farmer. Do not\nkill the spy.\nUse a sword.\nSpears and bayonets\nprevent capture.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.386",
+  "sig": "fa02e72911254d83aeab",
+  "en": "A killer is cutting\ndown townsfolk\nat random. Protect\nthe people and kill\nthe attacker.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.388",
+  "sig": "472c644ec42a0917acb1",
+  "en": "Outlaw ronin\nare trying\nto infiltrate\nthe court.\nDefeat them at all\ncosts or disgrace\nthe Shinsengumi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.390",
+  "sig": "76f9895a7fd26a7a9a63",
+  "en": "Escort a timid\nshogunate official\nto the marked spot.\nClear a path fast.\nIf the assassins'\nleader appears,\ndefeat them\nwhile guarding\nthe official.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.392",
+  "sig": "5a1ae9d1506de2487e2a",
+  "en": "Rescue our man\nat the back of the\nsecond floor of\nthe merchant house.\nEscape by the rear\ndoor. Bringing him\nback alive comes\nfirst.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.394",
+  "sig": "69f4a479efcf6b358fbb",
+  "en": "Outlaw ronin are\non the rampage.\nHurry to the scene\nand wipe them out.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.396",
+  "sig": "92f800677796ee827cb1",
+  "en": "Ronin have gathered\nto test their\nskills. Join them\nand hone yours. You\nmay return whenever\nyou like.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.398",
+  "sig": "7ebfc52e50633f804335",
+  "en": "Defeat Saito Hajime\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.400",
+  "sig": "a3984504d4489d97fe27",
+  "en": "Defeat Kondo Isami\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.402",
+  "sig": "56f92c263d77b12bbc61",
+  "en": "Wipe out the outlaw\nronin terrorizing\nthe town.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.406",
+  "sig": "1dceebd7080c3c37c040",
+  "en": "Win this sparring\nmatch to learn\nthe secrets\nof the Itto school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.408",
+  "sig": "15ccdab26b32e063c38e",
+  "en": "Win this sparring\nmatch to learn the\nsecrets of Kobusho\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.410",
+  "sig": "802615ead865ccb5adaf",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of\nthe new Edo school\nof swordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.412",
+  "sig": "2e1afed8502587d6cb3e",
+  "en": "Win this sparring\nmatch to learn\nthe secrets of Tama\nswordsmanship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.414",
+  "sig": "e0c85bda2be4fc065494",
+  "en": "The Kaientai\nsuspect Miura\nKyutaro of Kishu\nin Ryoma's murder.\nUphold Shinsengumi\nhonor. Guard him at\nall costs and repel\nthe enemy.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.416",
+  "sig": "a349b3f48f986758a428",
+  "en": "We need intel\non Satsuma before\nwe fight Satsuma\nand Choshu. Get a\nreport from our spy\ninside the Satsuma\nresidence.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.417",
+  "sig": "51ec4799dfbf8214391f",
+  "en": "Expect heavy\npatrols. Do not\nstart a fight under\nany circumstances.\nFocus on gathering\nintelligence.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.418",
+  "sig": "05a236238a021cf72e05",
+  "en": "The former\nshogunate's army\nfaces a coalition\nled by Choshu\nand Satsuma\nin Kyoto. Defeat\nthe coalition\nat Fushimi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.424",
+  "sig": "5987ba0e2c4cfbadabed",
+  "en": "The new government\narmy is advancing.\nIntercept them\nat our line and let\nno enemy soldier\nthrough.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.426",
+  "sig": "82413e85f0b56d9004f8",
+  "en": "Our forces are in\na skirmish with the\nenemy. Defeat the\nenemy commander and\nlead us to victory.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.428",
+  "sig": "02b9b7bdddd22ccd0a99",
+  "en": "Break through\nthe enemy defenses\nand clear a path\nfor our army.\nIf the enemy\ncommander appears,\ndefeat them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.430",
+  "sig": "81b32c4181f82b511798",
+  "en": "Escort\nthe commander\nto the marked spot.\nQuickly defeat any\nenemy that gets\nin your way.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.432",
+  "sig": "6b240f27c3f0a18394f8",
+  "en": "The new government\narmy is advancing.\nDefeat its\ncommander to force\na retreat.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.434",
+  "sig": "572565d94667bb5c2c65",
+  "en": "Raid the government\ncamp at the\nmountain temple.\nYamagata Kyosuke\nis said to be their\nstrategist. Defeat\nhim on sight.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.436",
+  "sig": "2867d6e37d164d83de0d",
+  "en": "Our defenses are\nunder attack.\nRepel the enemy\nbefore they destroy\nour barricade.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.438",
+  "sig": "7d1197eb0d91b3937492",
+  "en": "Break through\nthe enemy defenses\nand clear a path\nfor our army.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.440",
+  "sig": "e48deea2fcbc608f855c",
+  "en": "Defeat Shimada Kai\nin a one-on-one\nsparring match.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.442",
+  "sig": "05ae0a49519ad0cba0cd",
+  "en": "Defeat Hijikata\nToshizo in a\none-on-one sparring\nmatch.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.444",
+  "sig": "c5a16f0824c4272d6bfd",
+  "en": "Intercept the\ngovernment troops\nentering Aizu\nat Bonari Pass.\nThe attack is\nfierce. Hold this\nvital position.\nBuild barricades\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.445",
+  "sig": "c2f2e407e7ca40a8d5e7",
+  "en": "to stop the enemy\nfrom breaking\nthrough.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.446",
+  "sig": "2991c8e83d785d81db7f",
+  "en": "Government forces\nmarch on Goryokaku,\na stronghold\nof the former\nshogunate. Defend\nFutamataguchi.\nThe attack is\nfierce, but\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.447",
+  "sig": "9e1cada8ce959697dc6b",
+  "en": "this is a vital\nposition. Build\nbarricades to\nsecure a foothold\nand stop the enemy\nfrom breaking\nthrough.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.448",
+  "sig": "0c4d56a1485b896347de",
+  "en": "The siege of\nHakodate tightens\nby the day. Vastly\nsuperior government\nforces are poised\nto attack in full.\nWe may have lost,\nbut\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.449",
+  "sig": "c250f72ea6ee0b147fc6",
+  "en": "fight to the death\nto show you lived\nas one of the\nShinsengumi and\nuphold the honor\nof the comrades who\nshared your life.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.452",
+  "sig": "f8f58f07aad1fce23a0a",
+  "en": "Face Chiba Jutaro\nand his sister\nSanako to earn the\nrank of head pupil\nat the Chiba dojo.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.456",
+  "sig": "d0c55616d5990083b9f1",
+  "en": "Visit Katsu Kaishu\nat home. He is a\nshogunate official\nwho favors opening\nJapan to the world.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.458",
+  "sig": "ad219c2bdc802284bfb7",
+  "en": "Guard the Komatsu\nresidence as\nSaigo Takamori\nand Katsura\nKogoro negotiate\nan alliance between\nSatsuma and Choshu.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.459",
+  "sig": "64c5734e7e68b9a4b54e",
+  "en": "Groups opposed to\nthe alliance have\nreportedly sent\nassassins. Hurry\nto the Komatsu\nresidence to find\nout if it's true.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.460",
+  "sig": "48634b9691e68e5cf016",
+  "en": "Alarmed by the\nSatsuma-Choshu\nalliance, the\nshogunate may raid\nthe Teradaya where\nRyoma is staying.\nIf attacked, escape\nquickly and stay\nalive.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.462",
+  "sig": "af8d6a1e8c968f42f1d7",
+  "en": "Power has returned\nto the court. A new\ndawn for Japan is\nnear. Meet Nakaoka\nShintaro at the\nOmiya and renew\nyour friendship.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.464",
+  "sig": "54e225f5145fe874e4d7",
+  "en": "Kill Honma\nSeiichiro. He backs\nthe Emperor and\nwants foreigners\nout but hinders\nthe Tosa Loyalist\nParty. He's fast.\nDon't let him\nescape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.466",
+  "sig": "a11e07fcc79984eef635",
+  "en": "Takechi Hanpeita\nwants Watanabe\nKinzaburo and other\nofficials who aided\nthe Ansei Purge\ndead. Izo has no\norders, but this is\nhis chance\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.467",
+  "sig": "b3b13950044099f4a552",
+  "en": "to prove himself.\nHurry to the scene\nand join the\nassassination.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.468",
+  "sig": "402d61d7fe0da3cbd1cc",
+  "en": "Sakamoto Ryoma\nhimself asks you to\nguard Katsu Kaishu\nof the shogunate.\nHis many enemies\nare sure to attack.\nProtect Katsu and\nkill their leader.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.470",
+  "sig": "ad0773b9e314158a1f9b",
+  "en": "The lord of Tosa is\nhosting a fencing\ntournament. Win\nit for the honor\nof the Saito dojo\nas its head pupil.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.476",
+  "sig": "a6fb16058a8c7f7d4cab",
+  "en": "Join the loyalists\nwho want foreigners\nout at the Ikedaya\nin Kyoto.\nThe Shinsengumi\nmay know of the\nmeeting. Even if\nthey raid it,\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.477",
+  "sig": "ecc02952594b61b92517",
+  "en": "stand by your\nprinciples\nand avoid combat.\nSlip past the enemy\nand get away\nwithout a fight if\nat all possible.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.478",
+  "sig": "11722daaacd1338565b3",
+  "en": "Rest at the\nYoshidaya with\nyour friend\nIkumatsu, a geisha.\nThe Shinsengumi\nmay be watching\nthis place, too.\nSurvive any raid\nand escape.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.479",
+  "sig": "7f3b82c16591d1aa31fc",
+  "en": "Stay true to your\nbeliefs. Do not\ndraw your sword.\nEscape using only\nyour iron fan\nand unarmed skills.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.480",
+  "sig": "eeeb465f23fb61fc1ae4",
+  "en": "Burn down the\nBritish legation at\nGotenyama to drive\nout the foreigners.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.482",
+  "sig": "1be6cfc1e848f4ad8cd5",
+  "en": "Storm Kyohoji\nTemple, where\nthe Senpotai\nare quartered.\nMake them pay\nfor insulting\nthe Kiheitai.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.484",
+  "sig": "cecae8b231182cf351a7",
+  "en": "Rise up against\nChoshu's leaders.\nConservatives\nwho bow to the\nshogunate now\ncontrol the domain.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.486",
+  "sig": "632280c284f6c86a2213",
+  "en": "Slip into Aka\nvillage under\ncover of darkness\nand attack\nthe conservatives\nat their camp.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.488",
+  "sig": "b44f28128b27aec7376a",
+  "en": "The shogunate has\nsent an army to\npunish Choshu. Meet\nthe attack head-on.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.492",
+  "sig": "b5cc9905a87573d33a34",
+  "en": "Choshu marches\non Kyoto to seek\npardons for its\nlord, his son and\nseven nobles ousted\non August 18.\nIntercept the army.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.494",
+  "sig": "3dd50d5d35914918c1bb",
+  "en": "Choshu will fight\nthe shogunate to\nthe end. Go there\nfor talks with\nNakaoka Shintaro\nand Yamagata\nKyosuke. Hatred of\nSatsuma is rising.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.495",
+  "sig": "79f33eab6d37f3a8c172",
+  "en": "Radicals may\nattack. Don't let\nthem provoke you\nand ruin the talks.\nShow your sincerity\nby taking their\nblows without\nstriking back.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.496",
+  "sig": "9611ae85efbaf2a819a6",
+  "en": "The shogunate has\nissued an imperial\norder to punish\nChoshu. Ally with\nChoshu to honor the\nEmperor and expel\nforeigners.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.498",
+  "sig": "7ccbc642a68bf72f90c4",
+  "en": "At Toba and Fushimi\nin Kyoto, fight\nfor Satsuma and\nChoshu to overthrow\nthe shogunate.\nDefeat the former\nshogunate's army.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.500",
+  "sig": "4f610331ce1f9f9c5b94",
+  "en": "Escort Okubo\nToshimichi as he\ngoes to reason with\nradical Satsuma\nsamurai.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.502",
+  "sig": "871d11e83444a48017e3",
+  "en": "Contact the spy\nhiding in Kyoto and\ncollect a secret\nletter.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.506",
+  "sig": "3a7d55ee62da0ee22b35",
+  "en": "Choshu marches\non Kyoto to seek\npardons for its\nlord, his son\nand seven nobles\nousted on August\n18. Intercept them\nat Fushimi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.510",
+  "sig": "7ccbc642a68bf72f90c4",
+  "en": "At Toba and Fushimi\nin Kyoto, fight\nfor Satsuma and\nChoshu to overthrow\nthe shogunate.\nDefeat the former\nshogunate's army.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.512",
+  "sig": "f27d0e56803f23bddf61",
+  "en": "Kill Matsushiro's\nSakuma Shozan.\nHe backs open trade\nand court unity\nwith the shogunate,\nblocking our\nloyalist drive to\nexpel foreigners.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.514",
+  "sig": "04430bd6865ad475aa78",
+  "en": "Choshu marches\non Kyoto to seek\npardons for its\nlord, his son\nand seven nobles\nousted on August\n18. Join the march\non the palace.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.518",
+  "sig": "ffdeb65015b2deae0c51",
+  "en": "The shogunate\nmoves to punish\nChoshu, branded\na foe of the court\nafter the Forbidden\nGates Incident.\nScout beyond enemy\nlines in silence.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.519",
+  "sig": "e4c949d41321b24f55ab",
+  "en": "If anyone blocks\nyour way, take them\ndown from behind\nwith a single blow\nand move on.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.520",
+  "sig": "dff82e33eb8ef1f37d07",
+  "en": "The shogunate\nhas sent an army\nto punish Choshu.\nIntercept and\ndefeat it.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.522",
+  "sig": "054336b81432e1c6fcaa",
+  "en": "The Mibu Roshigumi\nnow serve\nKyoto's Military\nCommissioner.\nPatrol Kyoto with\nYamanami Keisuke.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.524",
+  "sig": "023b26fa2878e2bf8bc7",
+  "en": "Ronin plotting\nto burn Kyoto are\nlikely gathering\nat the Ikedaya.\nStorm the inn\nand stop them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.526",
+  "sig": "1776562308635a6d5383",
+  "en": "Choshu failed\nto retake power\nat the palace.\nPursue and defeat\nthe last of their\nmen, now holed up\non Mount Tenno.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.528",
+  "sig": "d1521366d895873d55aa",
+  "en": "Survivors of the\nImperial Tomb Guard\nwe crushed may\nbe hiding nearby.\nDuty calls you out.\nBeware of ambushes.\nIf attacked,\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.529",
+  "sig": "3b41505823b21224742c",
+  "en": "get out of the area\nalive.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.530",
+  "sig": "3469449c8dd2b87e5ff1",
+  "en": "The government\nseems to know we\nformed the Koyo\nChinbutai\nto rebuild\nthe Shinsengumi.\nIt's over.\nSurrender and take\nresponsibility.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.532",
+  "sig": "c34131257100a86b1c59",
+  "en": "Turbulent times lie\nahead. Don't rush\nto win glory yet.\nTravel the land\nselling medicine\nand learn all you\ncan from what you\nsee and hear.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.534",
+  "sig": "aaea771440b511b561cd",
+  "en": "Vice Commander\nNiimi Nishiki owes\na fortune. Force\nhim into seppuku\nto warn Serizawa's\nfaction. His haunt\nin the pleasure\nquarter\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.535",
+  "sig": "0fe9da57ee4e73ac446e",
+  "en": "is full of\ncourtesans and\nother civilians.\nKeep civilian\ncasualties to a\nminimum.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.536",
+  "sig": "cd3c771861cf61073d84",
+  "en": "Aizu has secretly\nordered us to kill\nCommander Serizawa\nKamo for his\ncrimes. The plan\nis to get him drunk\nand attack him\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.537",
+  "sig": "55a753e29a27b345ecdf",
+  "en": "when he's fast\nasleep. Many of his\nfollowers are in\nthe mansion. You'll\nbe in trouble if\nyou make noise\nand wake them.\nTake care.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.540",
+  "sig": "bd7129e660c914b92570",
+  "en": "Check reports that\nronin plotting\nto burn Kyoto are\nnear the Shikokuya.\nCommander Kondo\nis leading another\nunit to search\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.541",
+  "sig": "71fc4809be503614d2ab",
+  "en": "near the Ikedaya.\nInspector Yamazaki\nSusumu will report\nany developments\nas our messenger.\nAdapt to the\nsituation in an\nemergency.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.544",
+  "sig": "05a236238a021cf72e05",
+  "en": "The former\nshogunate's army\nfaces a coalition\nled by Choshu\nand Satsuma\nin Kyoto. Defeat\nthe coalition\nat Fushimi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.546",
+  "sig": "ac93a91400088e96f32a",
+  "en": "The government army\nis launching an\nall-out attack on\nHakodate. Meet the\nassault head-on.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.548",
+  "sig": "2048de0bc7e7c47da144",
+  "en": "Defeat the ronin\nborrowing money\nin the name of the\nMibu Roshigumi.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.550",
+  "sig": "bf82da9a5706c81eaeca",
+  "en": "Ronin plotting\nto burn Kyoto\nmay be hiding\nin the Ikedaya.\nStorm the inn.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.552",
+  "sig": "81bb740044bfe869f1ac",
+  "en": "Chief Officer\nYamanami\nKeisuke deserted\nthe Shinsengumi.\nWhatever his\nmotive, he broke\nthe code. Pursue\nand capture him\nto learn why.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.554",
+  "sig": "e70d8210a4e60aa1745b",
+  "en": "Survivors of the\nImperial Tomb Guard\nwe crushed are\nafter you. You're\nstill recovering.\nTrouble now could\nbe serious. Stay\nalert.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.556",
+  "sig": "0c0096e82a0786010d20",
+  "en": "As a member of\nMito's Tengu Party,\nkill Kunitomo\nTadanosuke, a\nconservative sworn\nto the shogunate.\nThe domain\nresidence is near.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.557",
+  "sig": "2588569065f84ac96097",
+  "en": "A disturbance will\nmake your mission\nharder. Choose\na deserted spot\nand strike Kunitomo\ndown.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.558",
+  "sig": "36118138d9520505db52",
+  "en": "Unthinkable! No one\nbooked you a room\non the Roshigumi's\nmarch to Kyoto.\nYou had to break up\nwhatever you found\nfor campfire wood.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.559",
+  "sig": "503c1f4347f1607c13cf",
+  "en": "Some people seem\nto object. If they\ndefy you, deal\nwith them as you\nsee fit.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.560",
+  "sig": "35f7cb059441ebfde517",
+  "en": "You killed\na sumo wrestler\nfor failing to make\nway. His fellow\nwrestlers are\ncoming in force\nfor revenge. Turn\nthe tables on them.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.562",
+  "sig": "e9ad59b6b0b01d8f1b64",
+  "en": "The Mibu Roshigumi\nneed funds. Get\na donation from the\nYamatoya raw silk\nmerchant by any\nmeans necessary.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.564",
+  "sig": "55d61b9a50bfdf2b9b63",
+  "en": "Your right-hand man\nNiimi Nishiki was\nforced into seppuku\non false charges\nof misconduct.\nKondo's men must\nhave set him up.\nYou may be next.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.565",
+  "sig": "1e46a5d8ec9d4032c7ef",
+  "en": "There's no point\nin living in fear.\nIf attacked, turn\nthe tables on your\nenemies and show\nthem your strength.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.566",
+  "sig": "fe7dbd712584b7070085",
+  "en": "Kiyokawa\nHachiro turned\nthe Roshigumi\nin Kyoto into\na force to honor\nthe Emperor and\nexpel foreigners.\nLie in wait and\nconfront him.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.568",
+  "sig": "20838c3f5314f47a9971",
+  "en": "Lead the\nMimawarigumi\non patrol.\nTraining your men\nis a key objective.\nLet them defeat\nenemies too so they\ngain experience.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.570",
+  "sig": "c5ddd95a5e510585bab6",
+  "en": "The Kaientai's\nSakamoto Ryoma\nbrokered an\nalliance against\nthe shogunate\nbetween Satsuma\nand Choshu.\nFind and defeat him\nat the Omiya.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.572",
+  "sig": "b4cd77ac0d2e4c088253",
+  "en": "Find and kill\nthe leader of the\nenemy band at the\nmountain temple as\nfast as you can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.574",
+  "sig": "55eb96c55f167a2de536",
+  "en": "Find and defeat all\nenemy ronin hiding\namong the townsfolk\nas fast as you can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.576",
+  "sig": "73e3e1b2a248dce28833",
+  "en": "Race past enemies\nand barricades on\nthe mountain road.\nReach the marked\nspot as fast as\nyou can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.578",
+  "sig": "a3853546c7c63c0375be",
+  "en": "Face ten formidable\nopponents in single\ncombat. Win all ten\nduels as fast as\nyou can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.598",
+  "sig": "5fcea19aa5ef0ff54697",
+  "en": "Cut down 100 foes\nas they attack you\none after another\nin the dojo.\nAim for the fastest\ntime.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.600",
+  "sig": "f56bf563094b47134bcb",
+  "en": "Find and defeat\nthe leader of the\nenemy band at the\nmountain temple as\nfast as you can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.602",
+  "sig": "55eb96c55f167a2de536",
+  "en": "Find and defeat all\nenemy ronin hiding\namong the townsfolk\nas fast as you can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.604",
+  "sig": "c8d82b68277796f01b84",
+  "en": "Race past enemies\nand barricades on\nthe mountain road.\nReach the marked\nspot as fast as\nyou can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.606",
+  "sig": "8c96a416f9d45415d325",
+  "en": "Take on ten pairs\nof formidable\nfoes in two-on-two\ncombat. Win every\nmatch as fast as\nyou can.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1436.626",
+  "sig": "5fcea19aa5ef0ff54697",
+  "en": "Cut down 100 foes\nas they attack you\none after another\nin the dojo.\nAim for the fastest\ntime.\n",
+  "status": "reviewed"
+ }
+]

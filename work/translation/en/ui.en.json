@@ -1,0 +1,842 @@
+[
+ {
+  "id": "E3954A0",
+  "sig": "a975c56212c6c0bafbac",
+  "en": "\nChecking the PS2 memory card\nin slot 1.\nDo not remove the memory card.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395520",
+  "sig": "cf869d53be2547871d51",
+  "en": "\nNo PS2 memory card\nis inserted in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395570",
+  "sig": "f9a47a86484cf10a043d",
+  "en": "\nCould not check the PS2 memory card\nin slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3955C0",
+  "sig": "cc73354fac916d431f04",
+  "en": "\n\nExit the save menu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3955F0",
+  "sig": "2b37ee450865bf6ca1cc",
+  "en": "The PS2 memory card in slot 1\ndoes not have enough free space.\nSaving Fuuun Bakumatsuden requires\nat least 100 KB of free space.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395690",
+  "sig": "ae4b4e5929dd1450c916",
+  "en": "\nNo Fuuun Bakumatsuden data was found\non the PS2 memory card in slot 1.\nCreate new game data?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395710",
+  "sig": "711f00839554faaa584e",
+  "en": "The Fuuun Bakumatsuden data\non the PS2 memory card in slot 1\nis corrupt.\nOverwrite it with a new save?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395790",
+  "sig": "a825f42c9f1b688dc3aa",
+  "en": "\n\nSave your Story progress?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3957C0",
+  "sig": "f7a053c4350012f5ca0d",
+  "en": "\nStory data already exists.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395810",
+  "sig": "3d1a1461e47d1d004698",
+  "en": "\nThe Story data is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395850",
+  "sig": "aa90a793afc51bb2822c",
+  "en": "\nSaving data.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3958B0",
+  "sig": "3a4749bc7bf4814cba3c",
+  "en": "\n\nSave complete.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3958D0",
+  "sig": "c2b36d7c245159c047e3",
+  "en": "\n\nSave failed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3958F0",
+  "sig": "61ca0ac919bcc2d9a0fc",
+  "en": "\nThe PS2 card in slot 1 is unformatted.\nFormat it and create new save data\nfor Fuuun Bakumatsuden?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395990",
+  "sig": "7544316ad5faae0caafd",
+  "en": "\nFormatting.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3959F0",
+  "sig": "c660a89d7944b2f406e7",
+  "en": "\n\nFormatting failed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395A10",
+  "sig": "da603ab2590296d5d7a7",
+  "en": "\nSaving Fuuun Bakumatsuden data.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395A90",
+  "sig": "5dca4a12513964219f58",
+  "en": "\n\nSave your progress in this Legend?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395AD0",
+  "sig": "76cd4792e0ffbffc77ec",
+  "en": "\nSave data already exists for this Legend.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395B20",
+  "sig": "a8631e900d5ade1ed43c",
+  "en": "\nThe data for this Legend is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395B70",
+  "sig": "469f13d20d46ab5e6bca",
+  "en": "\nSaving system data.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395BE0",
+  "sig": "a07d5c8c90e10d1bddc8",
+  "en": "\nSaving rankings.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395C50",
+  "sig": "14fc72ebad99a8850f01",
+  "en": "\n\nContinue without saving clear data?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395C80",
+  "sig": "34e2c403fd3e7350bc7b",
+  "en": "\nSaving clear data.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395CF0",
+  "sig": "aabad33bb8cb89bd6537",
+  "en": "\nThe PS2 memory card in slot 1\nis unformatted.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395D50",
+  "sig": "7649b745784e826b678e",
+  "en": "\n\nExit the load menu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395D80",
+  "sig": "77e8ca9d7e9a5d93fb1b",
+  "en": "\nNo Fuuun Bakumatsuden data was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395DE0",
+  "sig": "0af9c3dfe88792bb98cc",
+  "en": "\nThe Fuuun Bakumatsuden data\non the PS2 memory card in slot 1\nis corrupt.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395E50",
+  "sig": "60e835913a07e0ecfd22",
+  "en": "\nNo Story data was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395EB0",
+  "sig": "e10365a9de2e49d5a02f",
+  "en": "\n\nNo data found.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395ED0",
+  "sig": "1e1f23ff71872e9a99a6",
+  "en": "\n\nLoad this data?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395F00",
+  "sig": "a28c560b631ca5799052",
+  "en": "\nLoad failed.\nThe Story data is corrupt.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395F40",
+  "sig": "efc38442b9543f22150b",
+  "en": "\n\nLoad failed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395F60",
+  "sig": "467c0708f80d042bfe12",
+  "en": "\n\nLoad complete.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395F80",
+  "sig": "85ae5d2134c673781a36",
+  "en": "\nNo data for this Legend was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E395FE0",
+  "sig": "336ecdef434746acfe70",
+  "en": "\nLoad failed.\nThe data for this Legend is corrupt.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396020",
+  "sig": "f649df06aec65d466a50",
+  "en": "\nLoading data.\nDo not remove the PS2 memory card\nfrom slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396080",
+  "sig": "276b0ae1cc8eb4c1bc26",
+  "en": "No PS2 memory card\nis inserted in slot 1.\nSaving Fuuun Bakumatsuden requires\nat least 100 KB of free space.\nStart the game anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396140",
+  "sig": "7dcc9ed857fdbb06f9b6",
+  "en": "The PS2 memory card in slot 1\ndoes not have enough free space.\nSaving Fuuun Bakumatsuden requires\nat least 100 KB of free space.\nStart the game anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396210",
+  "sig": "d4cf903cd6cb3cc0d78c",
+  "en": "\nCould not check the PS2 memory card\nin slot 1.\nStart the game anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396290",
+  "sig": "74fee2f98d382d297de3",
+  "en": "\nLoad failed.\nThe Fuuun Bakumatsuden data is corrupt.\nStart the game anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396300",
+  "sig": "94df99f465a70dec180c",
+  "en": "\nLoad failed.\nStart the game anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396350",
+  "sig": "d16bb7aa018d4eec39d8",
+  "en": "\nChecking the PS2 memory card\nin slot 2.\nDo not remove the memory card.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3963D0",
+  "sig": "b4efe61e089f1320ecc6",
+  "en": "\nLoading data.\nDo not remove the PS2 memory card\nfrom slot 2.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396430",
+  "sig": "c33f7d88092fffe1c00f",
+  "en": "\n\nSave clear data?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396460",
+  "sig": "e0e4f8ab0d200a08b935",
+  "en": "\n\nSave Kondo Isami's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396490",
+  "sig": "6fd3da943a456d8186a0",
+  "en": "\n\nSave Hijikata Toshizo's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3964C0",
+  "sig": "9b7ef830a91ffe1f0ef7",
+  "en": "\n\nSave Okita Soji's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3964F0",
+  "sig": "3bfacf096148aeaab39a",
+  "en": "\n\nSave Serizawa Kamo's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396520",
+  "sig": "b3c90a417abde6136667",
+  "en": "\n\nSave Sasaki Tadasaburo's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396550",
+  "sig": "ff7c10eb3f52f5d85fd9",
+  "en": "\n\nSave Sakamoto Ryoma's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396580",
+  "sig": "cbbd90667c7a99bf606b",
+  "en": "\n\nSave Okada Izo's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3965B0",
+  "sig": "4c02701e69de9f57b923",
+  "en": "\n\nSave Katsura Kogoro's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3965E0",
+  "sig": "30a033d1c5ae5839bbca",
+  "en": "\n\nSave Takasugi Shinsaku's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396610",
+  "sig": "a752cba86887a13cda01",
+  "en": "\n\nSave Saigo Takamori's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396640",
+  "sig": "342570c9813c1ba31719",
+  "en": "\n\nSave Nakamura Hanjiro's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396670",
+  "sig": "d57fab57f6569262e1cf",
+  "en": "\n\nSave Kawakami Gensai's story?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3966A0",
+  "sig": "18cac62806dd2a54fabe",
+  "en": "\nA save exists for Kondo Isami.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3966F0",
+  "sig": "69509669cd12b242b70c",
+  "en": "\nA save exists for Hijikata Toshizo.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396740",
+  "sig": "2742a015695ba14778fd",
+  "en": "\nA save exists for Okita Soji.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396790",
+  "sig": "75720fce81aab705d548",
+  "en": "\nA save exists for Serizawa Kamo.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3967E0",
+  "sig": "cd757afded6420603870",
+  "en": "\nA save exists for Sasaki Tadasaburo.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396830",
+  "sig": "1d446b728e03fced2884",
+  "en": "\nA save exists for Sakamoto Ryoma.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396880",
+  "sig": "9c7f62ab7f3435e4c058",
+  "en": "\nA save exists for Okada Izo.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3968D0",
+  "sig": "3a9f98f34efaac401dbc",
+  "en": "\nA save exists for Katsura Kogoro.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396920",
+  "sig": "4cc86a117b009b1b6c0b",
+  "en": "\nA save exists for Takasugi Shinsaku.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396970",
+  "sig": "84e8c5dce0e916595457",
+  "en": "\nA save exists for Saigo Takamori.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3969C0",
+  "sig": "d1f1cae9dab363cf7668",
+  "en": "\nA save exists for Nakamura Hanjiro.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396A10",
+  "sig": "4d8d91e20dca9b1e2426",
+  "en": "\nA save exists for Kawakami Gensai.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396A60",
+  "sig": "6fc515c03c4f08d0a285",
+  "en": "\nThe save for Kondo Isami is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396AB0",
+  "sig": "7d609fc9ca4453f6d1f8",
+  "en": "\nThe save for Hijikata Toshizo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396B00",
+  "sig": "7136b7e97fa1b6905bd9",
+  "en": "\nThe save for Okita Soji is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396B50",
+  "sig": "07a6cdcdbc8dbae84b09",
+  "en": "\nThe save for Serizawa Kamo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396BA0",
+  "sig": "5bfc172b58cd4a0ca77c",
+  "en": "\nThe save for Sasaki Tadasaburo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396BF0",
+  "sig": "6b5744c1e62af1987a30",
+  "en": "\nThe save for Sakamoto Ryoma is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396C40",
+  "sig": "ed86b339c8594efebf0b",
+  "en": "\nThe save for Okada Izo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396C90",
+  "sig": "40bc8ce81bee1f409a18",
+  "en": "\nThe save for Katsura Kogoro is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396CE0",
+  "sig": "5f7878a3ba1c9e859131",
+  "en": "\nThe save for Takasugi Shinsaku is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396D30",
+  "sig": "e9be2b24f185392c2d4b",
+  "en": "\nThe save for Saigo Takamori is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396D80",
+  "sig": "0f93e06c5ae8766a55e7",
+  "en": "\nThe save for Nakamura Hanjiro is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396DD0",
+  "sig": "84412c2643a4f5596df1",
+  "en": "\nThe save for Kawakami Gensai is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396E20",
+  "sig": "0b4b9281aaffd75c4c5d",
+  "en": "\nNo save for Kondo Isami was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396E80",
+  "sig": "eb18a168b09583fa7018",
+  "en": "\nNo save for Hijikata Toshizo was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396EE0",
+  "sig": "7c31fed23a85f64112cf",
+  "en": "\nNo save for Okita Soji was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396F40",
+  "sig": "de2ad642f37fbb7a95ac",
+  "en": "\nNo save for Serizawa Kamo was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E396FA0",
+  "sig": "97b319247840e84624bf",
+  "en": "\nNo save for Sasaki Tadasaburo was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397010",
+  "sig": "7752ddeffcd9f83b4d0d",
+  "en": "\nNo save for Sakamoto Ryoma was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397070",
+  "sig": "cae7ce97ed075c51e991",
+  "en": "\nNo save for Okada Izo was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3970D0",
+  "sig": "1d4f1331801d37daa4da",
+  "en": "\nNo save for Katsura Kogoro was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397130",
+  "sig": "493f08b08aafcdbf6cb1",
+  "en": "\nNo save for Takasugi Shinsaku was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397190",
+  "sig": "ac5de77add38cde0b6f6",
+  "en": "\nNo save for Saigo Takamori was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3971F0",
+  "sig": "7641f05eabe0cce44cb2",
+  "en": "\nNo save for Nakamura Hanjiro was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397250",
+  "sig": "27c258282d3994f2a191",
+  "en": "\nNo save for Kawakami Gensai was found\non the PS2 memory card in slot 1.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3972B0",
+  "sig": "7bf9d7739e9953cf8b1c",
+  "en": "\nLoad failed.\nThe save for Kondo Isami is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397310",
+  "sig": "ba0206cb8a5659bfd163",
+  "en": "\nLoad failed.\nThe save for Hijikata Toshizo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397370",
+  "sig": "0f2801eaf3a07b13aaf5",
+  "en": "\nLoad failed.\nThe save for Okita Soji is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3973D0",
+  "sig": "d82a14e130028b7794f4",
+  "en": "\nLoad failed.\nThe save for Serizawa Kamo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397430",
+  "sig": "b18da4a0b61a85168f88",
+  "en": "\nLoad failed.\nThe save for Sasaki Tadasaburo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397490",
+  "sig": "7d6a41eb8862dbc782a1",
+  "en": "\nLoad failed.\nThe save for Sakamoto Ryoma is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3974F0",
+  "sig": "cba06409ee450adf9271",
+  "en": "\nLoad failed.\nThe save for Okada Izo is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397550",
+  "sig": "b0e5187ddb0eba5d312a",
+  "en": "\nLoad failed.\nThe save for Katsura Kogoro is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3975B0",
+  "sig": "4031e2a1fbe72b0031c6",
+  "en": "\nLoad failed.\nThe save for Takasugi Shinsaku is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397610",
+  "sig": "9bf498f1ce6e534a8244",
+  "en": "\nLoad failed.\nThe save for Saigo Takamori is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397670",
+  "sig": "29cdee913f4acd4d4ba0",
+  "en": "\nLoad failed.\nThe save for Nakamura Hanjiro is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3976D0",
+  "sig": "b6cba9a6d9b387164cdc",
+  "en": "\nLoad failed.\nThe save for Kawakami Gensai is corrupt.\nOverwrite it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397730",
+  "sig": "3e26e886c8d3b0c57eb4",
+  "en": "Exit this mode and return to the title.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397760",
+  "sig": "9dc93d4501241b809e32",
+  "en": "Save your game.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397780",
+  "sig": "0d02b97e0380f18497b3",
+  "en": "Load a saved game.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3977B0",
+  "sig": "5cc2cd7724d078ec6c0d",
+  "en": "Adjust the display, sound and controls.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397880",
+  "sig": "498078d069ddd0c51c25",
+  "en": "\nYou are about to leave Story mode.\nYou will lose any unsaved progress.\nExit anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3978E0",
+  "sig": "f6bfa40739ee4d303576",
+  "en": "\nYou are about to leave Legends mode.\nYou will lose any unsaved progress.\nExit anyway?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397940",
+  "sig": "ef37045da7d16a5e8c0f",
+  "en": "\nYou changed the settings.\nSave your changes?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397980",
+  "sig": "33435356352a539aeec5",
+  "en": "\n\nDiscard your changes?",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397C80",
+  "sig": "6f58a5de422fcdaefffa",
+  "en": "Adjust the battle display.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397CB0",
+  "sig": "cc87b94066296f164f9e",
+  "en": "Adjust music and sound effects.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397CF0",
+  "sig": "716fd8b09736c9e60ddc",
+  "en": "Customize the battle controls.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397D30",
+  "sig": "aef317f8555bef2ff0c2",
+  "en": "Move the screen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397D50",
+  "sig": "0ee28aa0036718420d0b",
+  "en": "Show health bars above all enemies.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397D90",
+  "sig": "fea192441560fdaa1bd4",
+  "en": "Always show names over key enemies.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397DE0",
+  "sig": "fdd28aee6c2632091391",
+  "en": "Show target details in the upper right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397E30",
+  "sig": "80fc162b0bbef70e4071",
+  "en": "Show the map in the lower right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397E70",
+  "sig": "18386200c5043b08df6f",
+  "en": "Show an icon above your current target.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397EC0",
+  "sig": "166d34940091d6a65710",
+  "en": "Show ally details in the lower left.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397F10",
+  "sig": "f0b2d1cbd79020c0c79b",
+  "en": "Show the clash gauge at the bottom.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397F60",
+  "sig": "db1a28085986c838d0f0",
+  "en": "Restore default settings.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397F80",
+  "sig": "851fd8ccbba3ab8078a1",
+  "en": "Exit settings.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397FA0",
+  "sig": "1678261f0534f9f1bdae",
+  "en": "Adjust the music volume.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E397FD0",
+  "sig": "2c08fe3a58527f747b17",
+  "en": "Adjust the sound effects volume.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398000",
+  "sig": "901847bcf7755e459d22",
+  "en": "Select a controller to configure.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398040",
+  "sig": "cc0e967d0b35e598b42c",
+  "en": "Press Circle, then Left or Right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398090",
+  "sig": "fe4b407fb9ce55d69a03",
+  "en": "Select a file to save to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3980C0",
+  "sig": "978f46248056fa9f6c07",
+  "en": "Select a file to load.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E357630",
+  "sig": "c826bd9940a00b3833be",
+  "en": "New Game",
+  "status": "reviewed"
+ },
+ {
+  "id": "E357670",
+  "sig": "fd4f7fcdd70d7fb7302b",
+  "en": "Continue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3576B0",
+  "sig": "9da8173ececfcc9411ee",
+  "en": "Normal",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3576F0",
+  "sig": "547643ef55df319381b9",
+  "en": "Easy",
+  "status": "reviewed"
+ },
+ {
+  "id": "E357730",
+  "sig": "c73d5a253e3420d38eac",
+  "en": "P1 v CPU",
+  "status": "reviewed"
+ },
+ {
+  "id": "E357770",
+  "sig": "e4bc6ea4c3eb6e935db9",
+  "en": "P1 v P2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3577B0",
+  "sig": "99c0444956fba88d2d62",
+  "en": "Solo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3577F0",
+  "sig": "d54bd806757dbefe9a8c",
+  "en": "Co-op",
+  "status": "reviewed"
+ }
+]

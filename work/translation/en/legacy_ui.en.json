@@ -1,0 +1,128 @@
+[
+ {
+  "id": "T1065.001",
+  "sig": "2f9c0deba340633eeeae",
+  "en": "Family|Given",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1065.007",
+  "sig": "10d2265e9fa3edb99ac5",
+  "en": "I",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1065.008",
+  "sig": "69783fdc3e2ed7a41a2a",
+  "en": "II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1071.004",
+  "sig": "b93da9d1dc44c64a9448",
+  "en": "Ten|Hok|Ono|Shi|Jig|Oth|Hoz|Yag|Gun|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1071.010",
+  "sig": "9b4e975f45ac30586d1d",
+  "en": "Foul x",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1071.013",
+  "sig": "d5f537925b1460ee19fd",
+  "en": "Reload!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1072.000",
+  "sig": "b93da9d1dc44c64a9448",
+  "en": "Ten|Hok|Ono|Shi|Jig|Oth|Hoz|Yag|Gun|I|II",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1078.004",
+  "sig": "28d61c9234c76bc0f322",
+  "en": "Paused",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1080.005",
+  "sig": "e77c903286ddedc90528",
+  "en": "Move|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1080.007",
+  "sig": "aa6cb0d137d8e359a745",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1080.011",
+  "sig": "24a8269f792fcebd9ccf",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1080.014",
+  "sig": "3d9e466a71d6af50248a",
+  "en": "Choose a mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1081.005",
+  "sig": "e77c903286ddedc90528",
+  "en": "Move|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1081.007",
+  "sig": "aa6cb0d137d8e359a745",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1081.011",
+  "sig": "24a8269f792fcebd9ccf",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1081.015",
+  "sig": "3d9e466a71d6af50248a",
+  "en": "Choose a mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.005",
+  "sig": "e77c903286ddedc90528",
+  "en": "Move|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.007",
+  "sig": "aa6cb0d137d8e359a745",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.011",
+  "sig": "24a8269f792fcebd9ccf",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.014",
+  "sig": "3d9e466a71d6af50248a",
+  "en": "Choose a mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1082.025",
+  "sig": "608261da064a71f0568f",
+  "en": "Low Fame",
+  "status": "reviewed"
+ }
+]

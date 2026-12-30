@@ -1,0 +1,482 @@
+[
+ {
+  "id": "D1313.000",
+  "sig": "a8e4012a43c1529576ee",
+  "en": "%p221Ishizuka, could you pay back\nthe 30 ryo I lent you soon?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.001",
+  "sig": "4b02b29292d8f1499e57",
+  "en": "%p081Can't it wait a little longer?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.002",
+  "sig": "4a94df548d2bc2c698f4",
+  "en": "%p221It's quite a sum now.\nIf you could at least pay half...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.003",
+  "sig": "142de587ae9095f53647",
+  "en": "%p081What are you talking about?\nI'm Ishizuka of the Mibu Roshigumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.004",
+  "sig": "462f9d1fb6c01cc699ed",
+  "en": "%p012Oh, are you new?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.005",
+  "sig": "8a7da998a3a66b2ceef4",
+  "en": "%p081Who the hell are you?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.006",
+  "sig": "63ad37d5d183871f9299",
+  "en": "%p012You don't know me? How odd.\nI'm Okita Soji of the Mibu Roshigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.007",
+  "sig": "f187f532ddf7bafede6b",
+  "en": "%p081What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.008",
+  "sig": "ebdb5d8448fa8e4f057b",
+  "en": "%p012Oh! Where did he go?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.009",
+  "sig": "cc0e128a08daaf39bef3",
+  "en": "%p012Hmm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.010",
+  "sig": "5854202906c3858495eb",
+  "en": "%p081Hyaaah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.011",
+  "sig": "beb4012e7a531bdfafaf",
+  "en": "%p012You've got some nerve posing as a Mibu\nRoshigumi man with skills like that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.012",
+  "sig": "0a0dd1a937486daed4b3",
+  "en": "%p269Master Okita! Are you all right?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.013",
+  "sig": "4ee4052aa16bb93baea4",
+  "en": "%p012I've just finished here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.014",
+  "sig": "0786766346a7e61f42b8",
+  "en": "%p269I should've known.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.015",
+  "sig": "405a888ab1030ab2b149",
+  "en": "%p012I'll cut down anyone who stands\nin Master Kondo's way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.016",
+  "sig": "4b2df202668690f2cba8",
+  "en": "%p010Shinsengumi! Open up! Official inspection!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.017",
+  "sig": "9de049a2aa52ea2c0b36",
+  "en": "%p256E-Eek!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.018",
+  "sig": "97956a9415b39373bfcd",
+  "en": "%p200What's going on?! What's all that noise?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.019",
+  "sig": "8e85b0c57cea674ff3c4",
+  "en": "%p200The Sh-Shinsengumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.020",
+  "sig": "0e46aa41bc67a6603f4c",
+  "en": "%p010We won't let you get away\nwith what you're planning!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.021",
+  "sig": "c50e1f252c29cdb79702",
+  "en": "%p012What rotten luck for you, getting caught by us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.022",
+  "sig": "54673ce36609c510cff9",
+  "en": "%p045Hey, are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.023",
+  "sig": "4c6a31a9dee3083498bc",
+  "en": "%p012It's just a cold.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.024",
+  "sig": "124240a5e66101b02fc9",
+  "en": "%p200D-Damn it! I'll take you on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.025",
+  "sig": "7e6124a54c75266849bb",
+  "en": "%p027Damn the Shinsengumi!\nThey've got us. In that case...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.026",
+  "sig": "e94b95d24a7c73254a1f",
+  "en": "%p024No, Master Miyabe! Please, get away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.027",
+  "sig": "85bda3d3750f5fdd5336",
+  "en": "%p027I'd disgrace the Miyabe name if I ran...\nno, the name of every imperial loyalist. You go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.028",
+  "sig": "f8cf2cff4fe7ed983364",
+  "en": "%p024No, I'll stay and fight with you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.029",
+  "sig": "3038d66f07662ca02f55",
+  "en": "%p027Suit yourself. Just don't get in my way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.030",
+  "sig": "99dcb3f092bb293e70ba",
+  "en": "%p024Thank you, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.031",
+  "sig": "e815c0b44ec5d9555464",
+  "en": "%p045Hey, are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.032",
+  "sig": "c273edfdd86aa189d09f",
+  "en": "%p010What's wrong?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.033",
+  "sig": "0b7c40e3e6a9a75abbe0",
+  "en": "%p045It's Okita...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.034",
+  "sig": "105e9d2b9797ac6a19e8",
+  "en": "%p010What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.035",
+  "sig": "ba30b890e393d6b956b5",
+  "en": "%p012Oh, come on, Nagakura. I'm fine.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.036",
+  "sig": "600216dca6b806395b1e",
+  "en": "%p010Soji...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.037",
+  "sig": "e31eefb4bfcb4a2a5e1d",
+  "en": "%p012I'm just a little tired.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.038",
+  "sig": "d8cb42504448595542b9",
+  "en": "%p012Yamanami... Why...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.039",
+  "sig": "04f75e1853f57c16ea66",
+  "en": "%p258Hey, that's Yamanami of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.040",
+  "sig": "9093493cf87fbaa0ea02",
+  "en": "%p259What's he doing out here alone?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.041",
+  "sig": "44d8d18989b85167b5b4",
+  "en": "%p258Who cares? Let's cut him down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.042",
+  "sig": "de9c7c0b230681ae1db3",
+  "en": "%p258Prepare to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.043",
+  "sig": "8aa9ed71a786d03b123f",
+  "en": "%p012It can't be!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.044",
+  "sig": "2183c8b6b6da2ce1063b",
+  "en": "%p012Yamanami!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.045",
+  "sig": "4233487b89429951ccca",
+  "en": "%p047Ah, Soji.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.046",
+  "sig": "659c59c70e0e5a2a8886",
+  "en": "%p012...Why, Yamanami?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.047",
+  "sig": "a438f78ab07bed4a556e",
+  "en": "%p047Someone asked me to betray Master Kondo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.048",
+  "sig": "3f7dd58e095e401ba840",
+  "en": "%p047But I owe Kondo a great deal,\never since our days in Edo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.049",
+  "sig": "ea2ae83aef2074babb71",
+  "en": "%p047So this was the only choice I had.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.050",
+  "sig": "af4ae94631ee607075ac",
+  "en": "%p012Kondo and Hijikata will understand.\nThey might even pardon you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.051",
+  "sig": "47c9c0e027fad86e2831",
+  "en": "%p047That would be a problem.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.052",
+  "sig": "ae924858963ded063a26",
+  "en": "%p047I knew desertion meant death.\nI did it partly to keep that man in check.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.053",
+  "sig": "5d10afbec274e406a062",
+  "en": "%p047Once I'm punished, I think he'll\nreconsider doing anything rash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.054",
+  "sig": "3f78e50a70b285b7b8b7",
+  "en": "%p012But...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.055",
+  "sig": "ea989838797cc6f8589e",
+  "en": "%p047I'd like to die as a samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.056",
+  "sig": "052ffd6e9b4e55cc0f18",
+  "en": "%p047Soji, I'd like you to act as my second.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.057",
+  "sig": "31c96d604e0834a3bf2f",
+  "en": "%p012Yamanami...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.058",
+  "sig": "cf7ae01b846ba090c17b",
+  "en": "%p047Come on. Let's go back to headquarters.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.065",
+  "sig": "b42ef8a5d487aea75b0a",
+  "en": "%p270How are you feeling?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.066",
+  "sig": "5604586d8fd55ebb99f7",
+  "en": "%p012It's such a fine day, I feel much better.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.067",
+  "sig": "ed3fa6b5bb6797cbc0a0",
+  "en": "%p270I'm so glad to hear it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.068",
+  "sig": "a6975dd76f218f4591db",
+  "en": "%p012I wonder how Kondo and Hijikata are doing.\nThey're hopeless without me, you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.069",
+  "sig": "816b42fb941d08d11a55",
+  "en": "%p270Hee hee.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.070",
+  "sig": "94d707788b7384031c2c",
+  "en": "%p012I know! When I'm better,\nlet's visit Kiyomizu Temple.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.071",
+  "sig": "2762a6b83fcbb9f1c4b9",
+  "en": "%p270I'll look forward to it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.072",
+  "sig": "465fdf09a4df350d4037",
+  "en": "%p270Aaaah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.073",
+  "sig": "ae607235bfa9ef03be10",
+  "en": "%p067Pathetic. You can't even handle a sick man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.074",
+  "sig": "b0c19817894d4f6e2c72",
+  "en": "%p012Y-You're...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.075",
+  "sig": "cf89e9eb2959b144cb47",
+  "en": "%p067It's been a while, Master Okita.\nI'll avenge Master Ito now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.076",
+  "sig": "c2d651f2fd726e953557",
+  "en": "%p045Oh no, you won't!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.077",
+  "sig": "c7a54712b7af53321526",
+  "en": "%p012Nagakura! I could've managed on my own.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.078",
+  "sig": "7ea6fa81bcd7d7615a18",
+  "en": "%p045I'd rather hear you say\nthat once you're well again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.079",
+  "sig": "fa440327f493ddf524a1",
+  "en": "%p012You worry too much.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.080",
+  "sig": "acce24f1a208fd5c1698",
+  "en": "%p067Damn it, that's it. Pull out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.081",
+  "sig": "e0909811c48482edbf37",
+  "en": "%p045Are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.082",
+  "sig": "34c6e59c1820c4026ded",
+  "en": "%p012Yes. It's been a while since I got\nany exercise. I'm just a little tired.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.083",
+  "sig": "804162fadacb7fc19f8d",
+  "en": "%p045I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.084",
+  "sig": "3822c449b13fd6eedf03",
+  "en": "%p012I can't lie here while the others struggle.\nI have to get well and rejoin them soon...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1313.085",
+  "sig": "95730d7023ffc6ce53eb",
+  "en": "%p012I'd like to go again. It's been a while.",
+  "status": "reviewed"
+ }
+]

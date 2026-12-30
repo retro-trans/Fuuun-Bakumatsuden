@@ -1,0 +1,272 @@
+[
+ {
+  "id": "D1435.000",
+  "sig": "384e598835872cf8823e",
+  "en": "%%c3Draw%%c0\nWith your sword %%c2sheathed%%c0,\npress %%c1R1%%c0 to %%c2draw%%c0 it.\n\n%%c3Sheathe%%c0\nWith your sword %%c2drawn%%c0,\npress %%c1R1%%c0 to %%c2sheathe%%c0 it.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.001",
+  "sig": "d174f558e1e4fd9bd2dc",
+  "en": "%%c3Switch Forms%%c0\nPress %%c1R2%%c0 to switch\nbetween %%c2Form I%%c0 and\n%%c2Form II%%c0 of your equipped\nsword style. You use the\nDraw Skills form when\nyour sword is %%c2sheathed%%c0.\n\nThese are the default\nbutton settings.\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.008",
+  "sig": "2ea411ec3d58a98cb783",
+  "en": "%%c3Switch Targets%%c0\nApproach a foe to %%c2lock on%%c0\nautomatically. You can\nmove while facing that\nfoe. If several foes are\nnearby, press %%c1L2%%c0 to\nchange your %%c2target%%c0.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.009",
+  "sig": "6d6455a05806ea385683",
+  "en": "%%c3Break Away%%c0\nWhile %%c2locked on%%c0, hold %%c1L2%%c0\nfor a moment to release\n%%c2lock-on%%c0 and break away.\nKeep holding %%c1L2%%c0 to stop\n%%c2lock-on%%c0 even near foes.\n\nThese are the default\nbutton settings.\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.016",
+  "sig": "c82ec99b5ed7ee40c808",
+  "en": "%%c3Attack%%c0\nWith your sword drawn,\npress %%c1Circle%%c0 to use the\n%%c2attack%%c0 set in your form.\nFor some skills, press\n%%c1Circle%%c0 again to start a\n%%c2combo%%c0. Your skill sets\nthe number and direction\nof strikes in a %%c2combo%%c0.\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.017",
+  "sig": "94e785e67dc18abf1d60",
+  "en": "%%c3Draw Strike%%c0\nWith your sword sheathed,\npress %%c1Circle%%c0 to use the\n%%c2Draw Skills%%c0 form's\n%%c2attack%%c0.\n\n%%c3Follow-Up%%c0\nStand by a fallen foe and\npress %%c1Circle%%c0 for a\n%%c2follow-up attack%%c0.\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.018",
+  "sig": "6e31f38544c552794443",
+  "en": "These are the default\nbutton settings.\n\n\n\n\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.024",
+  "sig": "5049cc2d78822d9b33b9",
+  "en": "%%c3Parry%%c0\nEquip a %%c2parry%%c0 in your\nform that matches the\nincoming strike, be it a\ndownward cut, rising cut,\nsweep or thrust. Press\n%%c1Cross%%c0 just as it lands to\nleave the foe %%c2wide open%%c0.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.025",
+  "sig": "9264397c64c25a20bed1",
+  "en": "%%c3Riposte%%c0\nAfter a %%c2parry%%c0, while the\nfoe is %%c2wide open%%c0, quickly\npress %%c1Circle%%c0 to launch a\n%%c2riposte%%c0. A %%c2riposte%%c0 deals\nmore damage than a normal\nattack.\n\nThese are the default\nbutton settings.\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.032",
+  "sig": "8cc80608c9a0d1ff18e5",
+  "en": "%%c3Openings%%c0\nEquip an %%c2opening move%%c0 in\nyour %%c2form%%c0 to match the\nfoe's stance, be it High,\nCenter, Low or Hasso.\nPress %%c1Square%%c0 to break\nthat stance and leave the\nfoe %%c2wide open%%c0.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.033",
+  "sig": "3407dade55dce2bd1560",
+  "en": "%%c3Opening Strike%%c0\nAfter an %%c2opening move%%c0,\nwhile the foe is\n%%c2wide open%%c0, quickly press\n%%c1Circle%%c0 for an\n%%c2opening strike%%c0. An\n%%c2opening strike%%c0 hits\nharder than usual.\n\nThese are the default\nbutton settings.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.040",
+  "sig": "000b26a5b87c25bc16a4",
+  "en": "%%c3Guard Break%%c0\nEquip your %%c2form%%c0 with a\n%%c2guard break%%c0. When a foe\nguards, press %%c1Square%%c0 to\n%%c2break%%c0 their guard and\nleave them %%c2wide open%%c0.\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.041",
+  "sig": "a708d30e14d60113550f",
+  "en": "%%c3Break Strike%%c0\nAfter a %%c2guard break%%c0,\nwhile the foe is\n%%c2wide open%%c0, quickly press\n%%c1Circle%%c0 for a\n%%c2break strike%%c0. A\n%%c2break strike%%c0 hits harder\nthan a normal attack.\n\nThese are the default\nbutton settings.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.048",
+  "sig": "e189a6f9bd09fb398124",
+  "en": "%%c3Recover Your Guard%%c0\nA foe's parry, opening\nmove or guard break can\nleave you %%c2wide open%%c0.\nPress %%c1Cross%%c0 just as the\nnext blow lands to close\nthe %%c2opening%%c0 and guard.\nThe timing for closing an\n%%c2opening%%c0 depends on the\nfoe's skill.\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.049",
+  "sig": "6e31f38544c552794443",
+  "en": "These are the default\nbutton settings.\n\n\n\n\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.056",
+  "sig": "6771bb54d42c2121e21b",
+  "en": "%%c3Get Up%%c0\nWhen knocked down, you\ncan't %%c2get up%%c0 right away.\nA foe might land a\nfollow-up attack. After a\nshort delay, use the\n%%c1D-pad%%c0 or %%c1left stick%%c0 to\n%%c2get up%%c0.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.057",
+  "sig": "d30d1fd82368fae6e80f",
+  "en": "Tap %%c1Cross%%c0 repeatedly\nwhile down to %%c2get up%%c0\nsooner.\n\n%%c3Rising Attack%%c0\nPress %%c1Circle%%c0 on the\nground to strike as you\n%%c2get up%%c0.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.058",
+  "sig": "6e31f38544c552794443",
+  "en": "These are the default\nbutton settings.\n\n\n\n\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.064",
+  "sig": "f602a05eebc89484f4be",
+  "en": "%%c3Blade Clash%%c0\nWhen you block a blow or\na foe blocks yours, the\ntiming may trigger a\n%%c2blade clash%%c0. During a\n%%c2blade clash%%c0, tap %%c1Cross%%c0\nrapidly to shove your foe\naway.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.065",
+  "sig": "7809200043fdffa17d2d",
+  "en": "In a %%c2blade clash%%c0, the\n%%c2clash gauge%%c0 at the bottom\nof the screen shows who's\nwinning. Tap too slowly\nand your foe will get the\nupper hand and shove you\naway.\n\nThese are the default\nbutton settings.\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.072",
+  "sig": "5408f10245712f474bd6",
+  "en": "%%c3Spear Parry%%c0\nEquip a %%c2spear parry%%c0 in\nyour %%c2form%%c0 to match the\nincoming spear strike, be\nit a downward cut, rising\ncut, sweep or thrust.\nPress %%c1Cross%%c0 just as it\nlands to leave the foe\n%%c2wide open%%c0.\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.073",
+  "sig": "f548c4631f7ab06042d1",
+  "en": "%%c3Spear Riposte%%c0\nAfter a %%c2spear parry%%c0,\nwhile the foe is\n%%c2wide open%%c0, quickly press\n%%c1Circle%%c0 for a\n%%c2spear riposte%%c0. A\n%%c2spear riposte%%c0 hits harder\nthan a normal attack.\n\nThese are the default\nbutton settings.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.080",
+  "sig": "be69c7f1d11cb6455e98",
+  "en": "%%c3Formations%%c0\nThere are four types of\n%%c2formation%%c0. They are\nNormal, Attack, Defense\nand All Sides. Each\n%%c2formation%%c0 affects how\nyour allies fight, as\nexplained below.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.081",
+  "sig": "6bbdcb9f723b193a38c1",
+  "en": "%%c3Normal Formation%%c0\nLead your allies into a\nmelee. In this %%c2formation%%c0,\nif you face several foes,\neach ally tries to fight\na different one.\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.082",
+  "sig": "63f0bf837d5a1de7104a",
+  "en": "%%c3Attack Formation%%c0\nAll allies in your\n%%c2formation%%c0 surround the\nfoe you're locked on to.\nThis %%c2formation%%c0 lets you\npick off foes one by one\nby ganging up on a single\ntarget.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.083",
+  "sig": "58edd21718bb75b58a62",
+  "en": "%%c3Defense Formation%%c0\nYour allies form a ring\naround you to protect\nyou. Use this defensive\n%%c2formation%%c0 when you're\nnear death or unsure of\nyour skills.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.084",
+  "sig": "8465c1a0dcdd80bd0ba5",
+  "en": "%%c3All Sides Formation%%c0\nFight back to back with\nyour allies. This\n%%c2formation%%c0 helps when\nsurrounded, as your\nallies block attacks from\nbehind you.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.085",
+  "sig": "43b79d96f6fd7402f0a5",
+  "en": "%%c3Recruit Allies%%c0\nMove next to an ally on a\nmission to add them to\nyour group. Each ally who\njoins acts according to\nyour %%c2formation%%c0.\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.086",
+  "sig": "921be03e5b5730e03269",
+  "en": "%%c3Regroup%%c0\nWith allies in %%c2formation%%c0,\npress %%c1Triangle%%c0 to send\nthem straight to their\n%%c2formation%%c0 posts.\n\n%%c3Switch Formations%%c0\nCycle through %%c2formations%%c0\nwith %%c1L1%%c0. Press %%c1Triangle%%c0\nto use the selected\n%%c2formation%%c0.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.087",
+  "sig": "232f1e1e5e942f1efeb7",
+  "en": "%%c3Disband%%c0\nWith allies in %%c2formation%%c0,\nhold %%c1L1%%c0 for a moment to\n%%c2disband%%c0 the group.\n\nThese are the default\nbutton settings.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.088",
+  "sig": "25ad8bcee1c1890ebaef",
+  "en": "%%c3Emergency Rescue%%c0\nIf you're knocked down or\nin a blade clash, press\n%%c1Triangle%%c0 to call for\nhelp. Allies come to your\naid at the cost of half\nthe %%c2team gauge%%c0. If the\n%%c2team gauge%%c0 is too low,\nyou can't use %%c2rescue%%c0.\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.089",
+  "sig": "6e31f38544c552794443",
+  "en": "These are the default\nbutton settings.\n\n\n\n\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.096",
+  "sig": "90d77104df3c3efcbd42",
+  "en": "%%c3Team Moves%%c0\nWhen an ally's %%c2team gauge%%c0\nis full, you can use a\n%%c2team move%%c0. To trigger a\n%%c2team move%%c0, you, your\nallies and the enemy must\nall be in the right\npositions for that %%c2move%%c0.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.097",
+  "sig": "6d05d81b5687cb9216ac",
+  "en": "Positions for %%c2team moves%%c0\ndepend on formation,\ngroup size and weapons.\nSome %%c2team moves%%c0 need\nspecific allies in set\npositions. When a\n%%c2team move%%c0 is ready, the\n%%c2formation icon%%c0 flashes.\nPress %%c1Triangle%%c0 to start\nthe %%c2team move%%c0.\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.098",
+  "sig": "26d9949a8eec217c7234",
+  "en": "Using a %%c2team move%%c0 drains\nevery ally in the %%c2move%%c0 of\ntheir entire %%c2team gauge%%c0.\nNo %%c2team moves%%c0 work on\nfoot soldiers or foes\nfighting barehanded or\nwith a rifle, bayonet or\noctagonal staff.\n\nThese are the default\nbutton settings.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.104",
+  "sig": "dc0f22a907d0a33eed8b",
+  "en": "%%c3Spears%%c0\nIn Edit Arts, set %%c2Form I%%c0\nto %%c2Spearmanship%%c0 to take a\nspear on missions. Attack\nas you would with a\nsword. A spear can't\nparry, make an opening\nmove or break a guard.\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.105",
+  "sig": "52730c2c8d39bfbe4f67",
+  "en": "%%c3Drop Your Spear%%c0\nWith a spear equipped,\npress %%c1R1%%c0 to %%c2drop it%%c0. Once\nyou do, you can't use a\nspear again for the rest\nof that mission.\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.106",
+  "sig": "ffd538421c071974cda4",
+  "en": "%%c3Broken Spears%%c0\nBlocking with a spear or\nhaving a blow blocked\nwears down the\n%%c2spear's durability%%c0. At\nzero %%c2durability%%c0 it\nbreaks. You lose it for\nthe rest of the mission.\n\nThese are the default\nbutton settings.\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.112",
+  "sig": "38a5321f1f66bdc8d2b1",
+  "en": "%%c3Rifles and Bayonets%%c0\nIn Edit Arts, set %%c2Form I%%c0\nto %%c2Bayonet Arts%%c0 to take a\nrifle or bayonet on\nmissions. The skills in\nyour form determine which\nweapon you carry.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.113",
+  "sig": "b4a26a7f5cca47a3cd1f",
+  "en": "%%c3Shoot%%c0\nWith a rifle or bayonet,\npress %%c1Circle%%c0 to %%c2shoot%%c0. A\n%%c2shot%%c0 is a powerful ranged\nattack, but you must\n%%c2reload%%c0 after every shot.\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.114",
+  "sig": "a026a6dbd0f55afb83db",
+  "en": "%%c3Reload%%c0\nWith a rifle or bayonet,\npress %%c1Square%%c0 to %%c2reload%%c0.\nEach %%c2reload%%c0 uses one\nround of ammunition. Once\nyou run out, you can't\n%%c2shoot%%c0.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.115",
+  "sig": "3268d44b88c3da628985",
+  "en": "%%c3Drop Your Gun%%c0\nWith a rifle or bayonet\nequipped, press %%c1R1%%c0 to\ndrop it. You can't use\neither weapon again for\nthe rest of that mission.\n\nThese are the default\nbutton settings.\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.120",
+  "sig": "39842c1d01e12f1d854e",
+  "en": "%%c3Foot Soldiers%%c0\nYou'll face %%c2foot soldiers%%c0\nin wartime missions. You\ncan't parry or use\nopening moves against\n%%c2foot soldiers%%c0, but one\nhit will take them down.\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.128",
+  "sig": "22727f0252804a06dd01",
+  "en": "%%c3Mission Rules%%c0\nMaster Katsu Kaishu\nexplains the basic rules\nof a %%c2mission%%c0.\n\n\n\n\n\n\n\n",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1435.136",
+  "sig": "8dbd0705a8ac1d067092",
+  "en": "%%c3Abort Mission%%c0\nMaster Katsu Kaishu\nexplains how to\n%%c2abort a mission%%c0.\n\n\n\n\n\n\n\n",
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,626 @@
+[
+ {
+  "id": "D1315.000",
+  "sig": "f733a123adf72f126be9",
+  "en": "%p003What's this all about?\nWhy'd you two call me out here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.001",
+  "sig": "66c61eeb53f44b917d82",
+  "en": "%p059I hear my uncle recommended you for head pupil.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.002",
+  "sig": "9eef7714e750856499a0",
+  "en": "%p003So it seems.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.003",
+  "sig": "69e92c53b4aff477481a",
+  "en": "%p062Whether you get the post depends\non how you fare against us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.004",
+  "sig": "d77d929fccd476786883",
+  "en": "%p003Huh?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.005",
+  "sig": "00478ce329bae0e2f54a",
+  "en": "%p059It means you have to beat us to be head pupil.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.006",
+  "sig": "a5db5478f399edb4ec56",
+  "en": "%p003Oh...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.007",
+  "sig": "f0cc101b4bba171d3930",
+  "en": "%p062Come on, face us!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.008",
+  "sig": "6aa2b8d12557ea5bddca",
+  "en": "%p003Wait, I...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.009",
+  "sig": "f8310362d59d18004575",
+  "en": "%p059I'll go first!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.010",
+  "sig": "16d884c69d06a05ec09a",
+  "en": "%p003I guess I've got no choice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.011",
+  "sig": "e33fff4c3c55b34706c9",
+  "en": "%p062You're pretty good.\nBut I won't go as easy on you as Sanako did.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.012",
+  "sig": "8ea68f0393ae0bf97485",
+  "en": "%p062I... I can't believe I lost...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.013",
+  "sig": "44168ef88f142ef72fab",
+  "en": "%p059There's no shame in it, Brother.\nSakamoto's a fine swordsman.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.014",
+  "sig": "f48f2d6ee35345a5260e",
+  "en": "%p062Then as promised, Sakamoto,\nwe'll make you head pupil.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.015",
+  "sig": "1954a19d98f3a80abdae",
+  "en": "%p003You sure you want me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.016",
+  "sig": "0c9f6c7cc18f1e592612",
+  "en": "%p062What are you talking about?\nYou're the pride of the Ko-Chiba dojo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.017",
+  "sig": "6ee3423633b9a065cd5c",
+  "en": "%p003Aw, you're making me blush.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.018",
+  "sig": "4140516662836ae6d6f9",
+  "en": "%p003Is Master Katsu here?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.019",
+  "sig": "fd0da6e4f798fc62ecad",
+  "en": "%p207Who are you two?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.020",
+  "sig": "bd2f989c4e0f9bbc82e8",
+  "en": "%p003I'm Sakamoto Ryoma of Tosa.\nI've come to speak with the master.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.021",
+  "sig": "86916904f51ddfae1b2a",
+  "en": "%p207The master won't see filthy\nronin like you. Get lost! Go on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.022",
+  "sig": "a882f32fd83667afac59",
+  "en": "%p003What a petty bunch you are.\nI'll see him one way or another!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.023",
+  "sig": "48497c6d26fee9112bf0",
+  "en": "%p207Damn, you're a nuisance!\nDo you want to get hurt?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.024",
+  "sig": "882ea49a4f2bd014f095",
+  "en": "%p062It's too dangerous! Let's go home!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.025",
+  "sig": "9bf216d25eedb96cbb59",
+  "en": "%p003I didn't come all this way for nothing.\nI'll at least get a look at him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.026",
+  "sig": "849d454c085f50e65638",
+  "en": "%p057Hey, what's all this?\nWhere the hell do you think you are?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.027",
+  "sig": "cbca461fd2f23fe69f8d",
+  "en": "%p207Oh, Master Katsu!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.028",
+  "sig": "0fae4832fe789d1c0dd5",
+  "en": "%p003You're Master Katsu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.029",
+  "sig": "90a434e967a4ea7990e6",
+  "en": "%p057That's right. Nothing wrong with a good fight,\nbut it's not your only talent, is it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.030",
+  "sig": "e715175e04cd0c43e1a9",
+  "en": "%p057It's the same with foreigners. We could\ndrive them out, but isn't there another way?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.031",
+  "sig": "09d6cb9f07519fa02168",
+  "en": "%p003Another way?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.032",
+  "sig": "d631824fcc4e1af33587",
+  "en": "%p057I'm saying you ought to take\na better look at the world.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.033",
+  "sig": "08f5b06f0590e915ef50",
+  "en": "%p003The world?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.034",
+  "sig": "971143a0ae5bbdcb7cc4",
+  "en": "%p057And to do that, we've got to stop\nfighting among ourselves here in Japan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.035",
+  "sig": "b0e11f85760e0eba5345",
+  "en": "%p003Now that's interesting! Would you tell me more?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.036",
+  "sig": "59cbefe93716235095bb",
+  "en": "%p062Wait a minute, Sakamoto!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.037",
+  "sig": "e5f91db1eaadfac9250b",
+  "en": "%p003It's fine, it's fine.\nI like the sound of this fellow.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.038",
+  "sig": "54ed431107bf758135e5",
+  "en": "%p062What a man...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.039",
+  "sig": "4e9aedb3aa53e174a8ae",
+  "en": "%p201Master Sakamoto! What are you doing?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.040",
+  "sig": "2f0559afecb8d3cc199c",
+  "en": "%p003Me? I'm on my way to the place where\nSaigo and Katsura are meeting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.041",
+  "sig": "b88f658bf53d75e48c85",
+  "en": "%p201That's just it! There's trouble!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.042",
+  "sig": "1f58554630b9cfd16c3e",
+  "en": "%p003Trouble?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.043",
+  "sig": "1662423b29d4a7c556e4",
+  "en": "%p201A gang of thugs is gathering\nto break up the meeting!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.044",
+  "sig": "2904e63f1eed3bc580e1",
+  "en": "%p003Really?! I'd better get going.\nI can't let them ruin a meeting this important!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.045",
+  "sig": "d9f5195cc0b7afe12b56",
+  "en": "%p003Saigo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.046",
+  "sig": "37c00e3ea3ed6a71313e",
+  "en": "%p007Yes?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.047",
+  "sig": "8449138c159fb5776e42",
+  "en": "%p003Katsura.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.048",
+  "sig": "c5b2b42c02d7704a6aa4",
+  "en": "%p005Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.049",
+  "sig": "0c949f3fa1c25d733d6c",
+  "en": "%p003I know there's been bad blood between you,\nbut can't you let bygones be bygones?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.050",
+  "sig": "87ebc8656fcc7aeb9963",
+  "en": "%p003While you two dig in your heels, the rest\nof the world's leaving Japan behind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.051",
+  "sig": "37739aa8dffefd16a3cd",
+  "en": "%p003Saigo, the British gave you\nquite a beating, didn't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.052",
+  "sig": "68837763ba72fccbc734",
+  "en": "%p003You too, Katsura. You haven't forgotten\nthe British, French, U.S. and Dutch attack...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.053",
+  "sig": "40153df2ec159873edb2",
+  "en": "%p007If you feel that strongly about it, I agree.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.054",
+  "sig": "0bdf5d805c799acaa1d1",
+  "en": "%p005Yes. So do I.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.055",
+  "sig": "39fd29d994a114459dfc",
+  "en": "%p003Really?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.056",
+  "sig": "d6e3abc5c92b17203749",
+  "en": "%p003Wonderful, wonderful! Well, this\nreally is something to celebrate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.057",
+  "sig": "995fe8011752d77e5523",
+  "en": "%p003Satsuma and Choshu are allies at last.\nNow we just wait for the right moment.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.058",
+  "sig": "8e1669a63b8271649035",
+  "en": "%p039I never thought it would happen.\nI should've known you could do it, Sakamoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.059",
+  "sig": "3615a4837b956c04d524",
+  "en": "%p003Oh, I just lent a hand. Besides,\nthe hard part's still to come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.060",
+  "sig": "74c9c379d273e18c4d31",
+  "en": "%p252Ryoma, we're in trouble!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.061",
+  "sig": "7754f1e7841ef2d4d54b",
+  "en": "%p003What's wrong, Oryo? Weren't you taking a bath?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.062",
+  "sig": "83a7ceb28ca19e23fd7f",
+  "en": "%p252There's no time for that! The shogunate's men...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.063",
+  "sig": "b427d52793cfa836b271",
+  "en": "%p003What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.064",
+  "sig": "14a48ec6cc987c91844b",
+  "en": "%p039Sakamoto, let's get out of here!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.065",
+  "sig": "2be9d3ad0ffb4f26e837",
+  "en": "%p252Quick, this way...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.066",
+  "sig": "a262fa010417d0744183",
+  "en": "%p252Eek!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.067",
+  "sig": "4e27dc0cc37fd2f510c9",
+  "en": "%p205You're Sakamoto Ryoma of Tosa!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.068",
+  "sig": "0a0335cd0fa22e50a383",
+  "en": "%p003That's right, but I'm afraid I haven't\ngot time to play with you boys.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.069",
+  "sig": "57ad1f47a4088d73d3b1",
+  "en": "%p205W-Wait!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.070",
+  "sig": "aeb41a731595727bfc27",
+  "en": "%p003Whew! We made it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.071",
+  "sig": "42e4a0b3e0d1b33d0dcd",
+  "en": "%p039I was ready to die back there.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.072",
+  "sig": "c893e4137c5d96f35e40",
+  "en": "%p003I can't die in a place like this.\nI've still got too much to do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.073",
+  "sig": "68494d09eeaa57ddafa1",
+  "en": "%p039What do we do now? Now that\nwe've killed an official, we...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.074",
+  "sig": "edda7fefd4099a8926df",
+  "en": "%p003Let's make a run for the Satsuma\nresidence. We'll be safe there.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.075",
+  "sig": "01674a1e9bd606c032a5",
+  "en": "%p039Good idea.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.076",
+  "sig": "7927f5146ef7119fd1e2",
+  "en": "%p003Well then, shall we?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.077",
+  "sig": "5a0ab4a1df4a22a307cd",
+  "en": "%p039Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.078",
+  "sig": "9063e2c7051588e786ef",
+  "en": "%p003It won't be long now. Soon Japan will be reborn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.079",
+  "sig": "d345a65efdf5a5e5b0fc",
+  "en": "%p019Yeah.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.080",
+  "sig": "96fed62c1dc786572bae",
+  "en": "%p003It's been a long road.\nHow long's it been since we met?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.081",
+  "sig": "ae2b829f55f765f69946",
+  "en": "%p019Who knows? What'll you do when it's all over?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.082",
+  "sig": "aabf2830ed4b81d219e8",
+  "en": "%p003I'll sail around the world!\nAmerica, Britain, France, then...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.083",
+  "sig": "efeaccb9a2a35f32e51f",
+  "en": "%p254Aaaaargh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.084",
+  "sig": "e62a0dcdddfe8c6bd010",
+  "en": "%p003Quit making such a racket!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.085",
+  "sig": "562469191b56477b24a0",
+  "en": "%p003Who the hell are you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.086",
+  "sig": "5a148628e84777bf5e3c",
+  "en": "%p019We're in trouble!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.087",
+  "sig": "0165bf67988761f990ca",
+  "en": "%p003That was close!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.088",
+  "sig": "c228eb1feefcd0a5ba28",
+  "en": "%p019Ryoma, it's too dangerous\nto stay in Kyoto after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.089",
+  "sig": "0a2a8fac9122dec1ada6",
+  "en": "%p003Can't be helped, then. Maybe I'll set\noff to see the world a little early.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.090",
+  "sig": "a2c8b735e99187a598dd",
+  "en": "%p019You really are...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.091",
+  "sig": "1ff6fea4051960346225",
+  "en": "%p003Nakaoka, why don't you come with me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.092",
+  "sig": "434e6edbc843d8593100",
+  "en": "%p019I'd like to stay a little longer,\nsee where this country's headed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.093",
+  "sig": "c7e95aae19b7e507e5d5",
+  "en": "%p003Ha ha ha! You haven't changed a bit.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.094",
+  "sig": "0ca0d965de3c6a382c09",
+  "en": "%p019Well, then...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.095",
+  "sig": "ea56555d53c609eeca9d",
+  "en": "%p003Yeah. You take care, too.\nWe'll meet again someday.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.096",
+  "sig": "f81051ebe8563019ed66",
+  "en": "%p015All right. Pull out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.097",
+  "sig": "fea3d8992eeb0097eaf8",
+  "en": "%p069Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.098",
+  "sig": "4afd45391c186f52cd7d",
+  "en": "%p003Nakaoka, are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.099",
+  "sig": "b2b02c92ddd639f86cd0",
+  "en": "%p019Y-Yeah...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.100",
+  "sig": "73912cb7f7ccc0f20039",
+  "en": "%p003I'm done for. They got me in the brain.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.101",
+  "sig": "c24a7b6b29688e0dc243",
+  "en": "%p019Sakamoto...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.102",
+  "sig": "19671f83038e78d583d3",
+  "en": "%p003I've had a hell of a life.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1315.103",
+  "sig": "e69001c25a4ca657cd9c",
+  "en": "%p003I'm so glad to hear you both say that!",
+  "status": "reviewed"
+ }
+]

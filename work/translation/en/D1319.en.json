@@ -1,0 +1,104 @@
+[
+ {
+  "id": "D1319.000",
+  "sig": "b6b1d0ec51f14f1bbdc3",
+  "en": "%p065Why did you come? I sent word to stay away.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.001",
+  "sig": "eeec0a545f4b5235052e",
+  "en": "%p000I want to do my part, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.002",
+  "sig": "7e41331b54c276b0c69f",
+  "en": "%p065Go home.\nYou're still too young.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.003",
+  "sig": "467d61f55d45bf713630",
+  "en": "%p000...I may be young and inexperienced,\nbut I want the foreigners out, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.004",
+  "sig": "993ef237c697ea341764",
+  "en": "%p000I can't just stand by and watch you all go!\nPlease, let me come!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.005",
+  "sig": "9ffff12750f6c3056903",
+  "en": "%p065...I see you've made up your mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.006",
+  "sig": "014874a3f6d6dbd115dc",
+  "en": "%p065Ii is in the palanquin. Let's go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.007",
+  "sig": "5eb03241c37e197511d7",
+  "en": "%p000Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.008",
+  "sig": "cac8d961d5b92ee3b2e6",
+  "en": "%p272Gwaaagh!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.009",
+  "sig": "52859d11bec709d85cd5",
+  "en": "%p000We did it...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.010",
+  "sig": "a14bf7b4c9e6545d2770",
+  "en": "%p065...I want you to run.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.011",
+  "sig": "343e90e95bdb4a240c85",
+  "en": "%p000What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.012",
+  "sig": "5608ffcbce378179093d",
+  "en": "%p065Run. Stay alive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.013",
+  "sig": "eaff1dcd74444049c3b4",
+  "en": "%p000I'm staying with you all to the very end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.014",
+  "sig": "d8afb0d4ccfdcfb05eaf",
+  "en": "%p065There's still something you can do.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.015",
+  "sig": "c1c2ed4bf14ef5ae2df3",
+  "en": "%p000Something I can do...?\nWhat could I possibly do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1319.016",
+  "sig": "c1405523e745745ee627",
+  "en": "%p065That's for you to figure out.\nGo!",
+  "status": "reviewed"
+ }
+]

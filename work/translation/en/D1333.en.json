@@ -1,0 +1,2456 @@
+[
+ {
+  "id": "D1333.000",
+  "sig": "0294e279faad1bd09b20",
+  "en": "%p253You came back to see me!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.001",
+  "sig": "af95feaff7ea49107940",
+  "en": "%p253You seemed so busy.\nI'm really very happy you came.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.002",
+  "sig": "c016b47cfe45fc461daa",
+  "en": "%p253All the men seem busy these days...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.003",
+  "sig": "1736229a7d0755b77ef3",
+  "en": "%p253But you seem busier than most.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.004",
+  "sig": "39f4da7011d0faa758ee",
+  "en": "%p253You must take a break now and then, you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.005",
+  "sig": "031f79f7ac3ebd848263",
+  "en": "%p253It's so dangerous these days.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.006",
+  "sig": "f29dd83f3bc5d0bb0974",
+  "en": "%p253Everyone says it's been like this since that\nincident outside Sakuradamon Gate in Edo...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.007",
+  "sig": "07cc32a7a973b3a7a94f",
+  "en": "%p253I heard the shogunate's\nGreat Elder was cut down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.008",
+  "sig": "c9aab48ceddbd0d9f197",
+  "en": "%p253I don't understand it all myself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.009",
+  "sig": "980201102cae8444d9c1",
+  "en": "%p253You said you'd been to Edo, didn't you?\nDo you know anything about it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.010",
+  "sig": "f1fde3845f25fe778256",
+  "en": "%p253I hear you know Takechi Hanpeita of Tosa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.011",
+  "sig": "29314b6b1901a93e710d",
+  "en": "%p253I've never met him,\nbut I hear he's awfully strict.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.012",
+  "sig": "056aeb695458922bb583",
+  "en": "%p253Yet they say he dotes on his wife.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.013",
+  "sig": "b02c657ddb10d815d8e2",
+  "en": "%p253The other girls and I were\njust saying how we envy her.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.014",
+  "sig": "0fc542a6720b49a25769",
+  "en": "%p253Do you know a man called Tanaka Shinbei?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.015",
+  "sig": "2b174bae6075a2ba02d0",
+  "en": "%p253I hear he's as good at handling\na boat as he is with a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.016",
+  "sig": "8a0cdcd10dcfe34451f7",
+  "en": "%p253In a pinch, he takes his friends\nto safety by boat, they say.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.017",
+  "sig": "f9ba3f1ebcff0ff5f77a",
+  "en": "%p253I thought a man they called a Manslayer\nwould know nothing but the sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.018",
+  "sig": "c26f8f2b87368d91b838",
+  "en": "%p253I see that's not so.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.019",
+  "sig": "ec2a5ecd25b9e5213e29",
+  "en": "%p253I know so little about swords...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.020",
+  "sig": "e07533c9963ddd7eba79",
+  "en": "%p253Does it really matter so much\nto a man what kind of sword he carries?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.021",
+  "sig": "8cf4b76920f3ec9d4d2d",
+  "en": "%p253I hear all kinds of things.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.022",
+  "sig": "6f1839ad5eff3babcb07",
+  "en": "%p253I believe Okada of Tosa carries\na sword called Hizen Tadayoshi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.023",
+  "sig": "2c6435656af3c0704465",
+  "en": "%p253It must be a wonderful sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.024",
+  "sig": "8d49c25e975cc517faeb",
+  "en": "%p253I wish I knew enough to appreciate\njust how wonderful it is.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.025",
+  "sig": "6435e009cdb69f7b4f8c",
+  "en": "%p253You look exhausted.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.026",
+  "sig": "f02b50a272a27b9c7312",
+  "en": "%p253Don't push yourself too hard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.027",
+  "sig": "75baf9f33b5ee8ae99fd",
+  "en": "%p253However important your work is,\nyou can't do it if you ruin your health.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.028",
+  "sig": "e44f1ee704906711c4c7",
+  "en": "%p253Forget your worldly cares today\nand make yourself comfortable.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.029",
+  "sig": "18fc142748fc22cf6e2c",
+  "en": "%p253It's been such a long time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.030",
+  "sig": "df77c2128d82ac0db1e0",
+  "en": "%p253I thought you'd never come back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.031",
+  "sig": "31c425064d4c92796519",
+  "en": "%p253I know you must be busy...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.032",
+  "sig": "7690e4eee1eb7a9948f3",
+  "en": "%p253But it's important to take things\neasy now and then, isn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.033",
+  "sig": "6fdd9427803e593e49c0",
+  "en": "%p253You'll come again, won't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.034",
+  "sig": "ba66a91546b67a9d84bc",
+  "en": "%p253You're as busy as ever, I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.035",
+  "sig": "ede4a94b730f6138f7c0",
+  "en": "%p253I hear a foreigner was cut down near Yokohama.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.036",
+  "sig": "7e6824b60ee05c3f0911",
+  "en": "%p253They say it was the work of men from Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.037",
+  "sig": "7d44836e9ce1f248ecaf",
+  "en": "%p253Something's going to happen across the whole\ncountry, far beyond Kyoto and Edo...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.038",
+  "sig": "14ba001d37d3fe5bd70d",
+  "en": "%p253Even I can feel it coming.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.039",
+  "sig": "6fb2765e94b52e8d93ce",
+  "en": "%p253It's like the boy who learns his prayers\njust by living at the temple gate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.040",
+  "sig": "c25d4ffaeb431c77c265",
+  "en": "%p253From all the stories I hear, I'm beginning\nto feel I know a thing or two about swords.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.041",
+  "sig": "b0d21982bd0724e66ed1",
+  "en": "%p253Say someone mentions a sword\ncalled Oku Izumi no Kami Tadashige.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.042",
+  "sig": "276f99755b90f6cc7890",
+  "en": "%p253I find myself thinking, \"Why,\nthat's the one Tanaka Shinbei carries!\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.043",
+  "sig": "2824bdcfb6a006b7ac89",
+  "en": "%p253I've no idea what the sword\nitself is like, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.044",
+  "sig": "a189aa171074ecd622c6",
+  "en": "%p253Welcome.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.045",
+  "sig": "66f43a90e767d6f669a5",
+  "en": "%p253I met someone who reminds me so much of you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.046",
+  "sig": "85f17ee46c1684894335",
+  "en": "%p253He's nothing like you in looks or temperament...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.047",
+  "sig": "87ff36788cd6e5041046",
+  "en": "%p253And yet there's something\nabout him that's just like you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.048",
+  "sig": "722dbb1b01074ac94a0c",
+  "en": "%p253Have you heard of the Mibu\nRoshigumi? He's one of them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.049",
+  "sig": "31bc6b95fbd4a308f212",
+  "en": "%p253I wonder what would happen if you two met.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.050",
+  "sig": "07d0f20eeee1c25d78a0",
+  "en": "%p253I heard another story about a sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.051",
+  "sig": "b417ed81c11ddc3db5ae",
+  "en": "%p253There's no point keeping it to myself,\nso I thought I'd tell you, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.052",
+  "sig": "6b0337bba406c3f29e5b",
+  "en": "%p253It's about Hizen Tadayoshi,\nthe sword Okada Izo carries.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.053",
+  "sig": "955a4a977776d3799a33",
+  "en": "%p253It used to belong to Sakamoto Ryoma, I hear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.054",
+  "sig": "b52391c51e43ff964c87",
+  "en": "%p253So that's how swords pass\nfrom one person to the next.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.055",
+  "sig": "fd735ffbb71ddda7fd3e",
+  "en": "%p253You've been to Edo, haven't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.056",
+  "sig": "c940736efdcaed326880",
+  "en": "%p253I heard a story about\na man called Katsu Kaishu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.057",
+  "sig": "92b49e3ffa17bb63afa9",
+  "en": "%p253He's from Edo, so I doubt I'll ever meet him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.058",
+  "sig": "e37a77e9565385185bb7",
+  "en": "%p253He was running an errand with some rice\ncakes when he tripped and dropped them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.059",
+  "sig": "afe8162ae274295de670",
+  "en": "%p253They say he threw the whole\nlot straight into the river.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.060",
+  "sig": "9a5d3ef919be11c6b2d2",
+  "en": "%p253He was only a boy then, but are people\nin Edo really so quick to lose their tempers?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.061",
+  "sig": "563c8ba4a8c6ed3ed825",
+  "en": "%p253Is something bothering you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.062",
+  "sig": "f8cf62b0ae5ecb73cb4b",
+  "en": "%p253Oh, I just had a feeling. Never mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.063",
+  "sig": "1749479eccfee423ad5e",
+  "en": "%p253The men from Choshu often tell\nme about Takasugi Shinsaku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.064",
+  "sig": "33d548ca8af33e97bcfd",
+  "en": "%p253He seems to stand out wherever he goes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.065",
+  "sig": "0f97eeffa30f5eab0732",
+  "en": "%p253As a boy, he made a samurai apologize\nfor breaking his kite, or so I heard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.066",
+  "sig": "6011d56dd2c0d8675557",
+  "en": "%p253I can't imagine how he managed that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.067",
+  "sig": "56e13a2447dd95051515",
+  "en": "%p253That story alone makes me\nthink he must be quite a man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.068",
+  "sig": "ea2c26a77e22e456f1a5",
+  "en": "%p253Are you helping Choshu now?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.069",
+  "sig": "e5076b54a207fa19a463",
+  "en": "%p253But weren't they driven out\nof Kyoto just a little while ago?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.070",
+  "sig": "545bbeaa67a3bea303ea",
+  "en": "%p253You're trying to do something\nabout that, aren't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.071",
+  "sig": "39b015b4d39d91cc0049",
+  "en": "%p253I can't do anything to help,\nbut I know how hard it is for you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.072",
+  "sig": "76f9030ed8ca25c4ac88",
+  "en": "%p253At least you can relax while you're here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.073",
+  "sig": "ab5c3985dafb731f1982",
+  "en": "%p253I thought you'd be along soon. Welcome!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.074",
+  "sig": "d6512f09cdc4b5a85119",
+  "en": "%p253All I hear about lately is the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.075",
+  "sig": "5f4bb18a599c2f879276",
+  "en": "%p253Their commander, Kondo Isami, once\nfought off some robbers, they say.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.076",
+  "sig": "2a729a71ad420c519124",
+  "en": "%p253He must be terribly strong.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.077",
+  "sig": "f9539bc4c9addd8a7003",
+  "en": "%p253Is Yoshida Toshimaro a friend of yours?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.078",
+  "sig": "85d9ed5e22f9fe9f133b",
+  "en": "%p253I hear he has a book called the Mencius.\nIt's quite difficult.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.079",
+  "sig": "a4de9ed6714260218c04",
+  "en": "%p253I wonder if his teacher,\nYoshida Shoin, gave it to him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.080",
+  "sig": "1cbde73dc446b096ba8e",
+  "en": "%p253They say he treasures it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.081",
+  "sig": "1bbac0782034a26518d4",
+  "en": "%p253Toshimaro really does look up\nto Master Shoin, doesn't he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.082",
+  "sig": "3054db7f053973c9d679",
+  "en": "%p253Did I tell you there's someone\nwho reminds me of you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.083",
+  "sig": "4a65b7757547e208e70d",
+  "en": "%p253I can't quite say what it is about him, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.084",
+  "sig": "f4ba1d939ed67475e483",
+  "en": "%p253He's with the Shinsengumi. They used\nto call themselves the Mibu Roshigumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.085",
+  "sig": "e2c3007d4f030fcd4aa5",
+  "en": "%p253I thought you two might get along...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.086",
+  "sig": "9f8580c7ab6ba8210449",
+  "en": "%p253But are the Shinsengumi your sworn enemies?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.087",
+  "sig": "bb42ed03d1786ec6db66",
+  "en": "%p253If you met, would you draw\nswords on each other?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.088",
+  "sig": "f0fe4789b609f94e04e0",
+  "en": "%p253I'd hate to see that happen...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.089",
+  "sig": "802557a32943f3a61af3",
+  "en": "%p251Oh, welcome.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.090",
+  "sig": "e0ac08543c4a8d33eb82",
+  "en": "%p251Do you know Kawakami Gensai?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.091",
+  "sig": "574152e5ac7ecb7bfc63",
+  "en": "%p251They call him a Manslayer.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.092",
+  "sig": "7f70703e269f9eacc390",
+  "en": "%p251Yet when Edo shook nearly ten years ago,\nhe was a tea attendant for the Hosokawa.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.093",
+  "sig": "844cc1717592f76d16a2",
+  "en": "%p251He went around putting out flames\nto keep the place from burning down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.094",
+  "sig": "79f543e02a7c3368a7d7",
+  "en": "%p251Maybe that's just how quick he is\nto think of these things...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.095",
+  "sig": "51bda05f557bbd3a74bc",
+  "en": "%p251People have so many sides to them, don't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.096",
+  "sig": "b7af566191bbcc3fc490",
+  "en": "%p251Yoshida Shoin's pupils really do adore him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.097",
+  "sig": "96f9a000ddedf95bf420",
+  "en": "%p251Kusaka, Takasugi, Ito...\nThey all studied under him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.098",
+  "sig": "c9a2d199755222bebded",
+  "en": "%p251I hear Katsura did, too, for a time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.099",
+  "sig": "cbc0facecdfdd1391120",
+  "en": "%p251Irie Kuichi still treasures a letter\nhe got from Shoin, they say.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.100",
+  "sig": "73d9b86f70a3e9c1199d",
+  "en": "%p251I'd be jealous, seeing how much they love him!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.101",
+  "sig": "4caf139d295c0e2b8516",
+  "en": "%p009Have you seen the rifle Yamagata carries?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.102",
+  "sig": "465c83200b5f99e6ba60",
+  "en": "%p009It's called a Chassepot, I believe.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.103",
+  "sig": "37489f67a1d891a0c78b",
+  "en": "%p009The latest model from France, I'm told.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.104",
+  "sig": "464dad425147fd0f8f33",
+  "en": "%p009It loads at the breech instead of the muzzle\nlike the old guns. It's far quicker to load.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.105",
+  "sig": "c7f7be831e5868b8089c",
+  "en": "%p009...A fearsome weapon.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.106",
+  "sig": "cbd766a435a56c673b52",
+  "en": "%p009Even on a battlefield like this, it's hard\nto part with a cherished possession.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.107",
+  "sig": "2cdcace1c7e40515562e",
+  "en": "%p009We all have our favorites.\nMine, I suppose, is my inro case.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.108",
+  "sig": "558cbc8c9169c645d522",
+  "en": "%p009It's made in a style called kin-nashiji,\nwith lacquer applied over gold dust.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.109",
+  "sig": "2146d65268ad0937a547",
+  "en": "%p009I treasure it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.110",
+  "sig": "4c8804d1f3eb2ed0d5d4",
+  "en": "%p009Do you have anything you're\nparticularly fond of?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.111",
+  "sig": "8d7b6895d5f2a5fa48a8",
+  "en": "%p009One hard battle after another.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.112",
+  "sig": "491e3ce4ef037ac09b7a",
+  "en": "%p009Most would call Takasugi's uprising reckless.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.113",
+  "sig": "52d952803e9f80a15660",
+  "en": "%p009But if we leave the domain\nto the conservatives, it may not survive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.114",
+  "sig": "aa14682ce9828234914f",
+  "en": "%p009They bowed to the shogunate and even\nhanded over the heads of our elders.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.115",
+  "sig": "7d86d7bc31418a747928",
+  "en": "%p009We must win this battle for those who died\nat the Ikedaya and the Forbidden Gates.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.117",
+  "sig": "6a2411aebfc9b5ba0134",
+  "en": "%p009In Kyoto, I heard about a certain\nmember of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.118",
+  "sig": "fc46d5d3dd4f3d9eba78",
+  "en": "%p009A skilled swordsman. I understand\nyou and he have quite a history.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.119",
+  "sig": "e96521a0e0a11173d95c",
+  "en": "%p009They say he was at the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.120",
+  "sig": "4fb017902ec188babe56",
+  "en": "%p009So he's one of the men who killed our comrades.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.121",
+  "sig": "71789fb297595b8ab73e",
+  "en": "%p009I can never forgive him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.122",
+  "sig": "55e7aed5ec78bb17c127",
+  "en": "%p009If I manage to return to Kyoto,\nI wonder if our paths will cross.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.123",
+  "sig": "3d81d7f237c60bab4677",
+  "en": "%p009I hear Ito and Inoue once studied in Britain.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.124",
+  "sig": "7f85ae1f352f3485add3",
+  "en": "%p009They were made to pass themselves\noff as Portuguese, I believe.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.125",
+  "sig": "a12bd7c924811e44c071",
+  "en": "%p009There must be Portuguese\nwho look Japanese, then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.126",
+  "sig": "d1c5f0b939fe5a461c09",
+  "en": "%p009Well, few people here know\nwhat the Portuguese look like.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.127",
+  "sig": "032ab05558a97798db4a",
+  "en": "%p009If we aim to expel the foreigners, we ought\nto learn something about our enemies.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.128",
+  "sig": "72d0c2b58b082c5dee94",
+  "en": "%p009How are you faring?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.129",
+  "sig": "20ec81ca2839ab712c21",
+  "en": "%p009Yamagata, commander of the Kiheitai, once\nstudied at the domain school, the Meirinkan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.130",
+  "sig": "07487ef833663dba2716",
+  "en": "%p009He got mud on a high-ranking samurai's boy\nby accident and had to kneel and beg pardon.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.131",
+  "sig": "a8f945fe2002aeb20b63",
+  "en": "%p009How bitter that must have been.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.132",
+  "sig": "db30a2136894c01ce74a",
+  "en": "%p009You've taken quite a beating.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.133",
+  "sig": "09285df231c27bf93ec5",
+  "en": "%p009Knowing when to withdraw is important, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.134",
+  "sig": "a5fdf2ff4f84fa210b07",
+  "en": "%p009At any rate, I'm very glad you're alive.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.135",
+  "sig": "7add5d0703f9df9bd792",
+  "en": "%p009Take great care that this doesn't happen again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.136",
+  "sig": "37e9f0392eb6672848b2",
+  "en": "%p009Understood?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.137",
+  "sig": "71396860374b364c0f24",
+  "en": "%p009It seems you haven't rested in some time.\nRemember, rest is important, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.138",
+  "sig": "c59b6d1229a4f708b447",
+  "en": "%p009Even slight fatigue or a small wound\ncan lead to an unexpected defeat.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.139",
+  "sig": "0036ba4296bed2545ba7",
+  "en": "%p009What we seek to achieve\ncannot be done overnight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.140",
+  "sig": "e96df84aea278188fcab",
+  "en": "%p009You must always be mindful of your condition.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.141",
+  "sig": "37e9f0392eb6672848b2",
+  "en": "%p009Understood?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.142",
+  "sig": "851725d6c9ae021ed4e5",
+  "en": "%p253How have you been?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.143",
+  "sig": "d8c34fe4cdc6964a4a5e",
+  "en": "%p253I'm so glad you've come back to Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.144",
+  "sig": "75f7c1d40ab035106e73",
+  "en": "%p253I hear more and more men are\ndeserting the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.145",
+  "sig": "b0459f2b268f8d7cedd0",
+  "en": "%p253Break a rule and it's seppuku. Their new\nadviser, Ito Kashitaro, wants foreigners out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.146",
+  "sig": "0711f45276ede04c8b55",
+  "en": "%p253That man who reminds me of you always\nlooks so sad when people talk about it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.147",
+  "sig": "f116df6030787d386432",
+  "en": "%p253The Shinsengumi must mean a great deal to him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.148",
+  "sig": "a36a1506fa65ede0c074",
+  "en": "%p253There's something dear to you, too, isn't there?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.149",
+  "sig": "85574f6c89699ec8df09",
+  "en": "%p251Welcome. Is Kyoto as hectic as ever?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.150",
+  "sig": "0b29db1e631a627267fa",
+  "en": "%p251It's been quite a while since the shogun\ncame to Osaka to punish Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.151",
+  "sig": "5d8bd03ff47536deaab8",
+  "en": "%p251Asking the Emperor's leave, sending people\nall the way to Choshu to ask questions...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.152",
+  "sig": "336208f8749fbefcb8fa",
+  "en": "%p251He's stayed in Osaka all this time.\nI hear the locals are getting rather tired of it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.153",
+  "sig": "269ba981863adef3aeb7",
+  "en": "%p251I wonder if Choshu's stalling on\npurpose to get ready for war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.154",
+  "sig": "a513ebdb8188b46f11d0",
+  "en": "%p252You've worked hard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.155",
+  "sig": "8aa6c53122ddd3428db8",
+  "en": "%p252Nakamura Hanjiro of Satsuma\nreally looks up to Saigo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.156",
+  "sig": "e8179c08c47251abf337",
+  "en": "%p252You can tell just by looking at him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.157",
+  "sig": "e7566d133e65613f6a31",
+  "en": "%p252Yet I hear he once said \"our humble domain\"\nwhen he meant \"your noble domain.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.158",
+  "sig": "0eec9f34cbc600a61ee9",
+  "en": "%p252They call him a Manslayer,\nbut isn't that rather sweet?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.159",
+  "sig": "d81f20ec7495ea321dc9",
+  "en": "%p252Ryoma spends a lot of time with the men\nfrom Satsuma these days, doesn't he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.160",
+  "sig": "b2c69159427e9de14bf3",
+  "en": "%p252So I was wondering...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.161",
+  "sig": "c094bc897a150a94190e",
+  "en": "%p252They call sweet potatoes \"Satsuma\npotatoes.\" They must grow in Satsuma, right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.162",
+  "sig": "1397ca664454347ca2e0",
+  "en": "%p252Do you think Nakamura might have some?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.163",
+  "sig": "7195209346ac08a9305d",
+  "en": "%p252Maybe if we got to know each\nother better, he'd give me one?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.165",
+  "sig": "e9b87d253f849adcc3b6",
+  "en": "%p253I heard a story about\nSaigo Takamori of Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.166",
+  "sig": "f50612447d082f54d287",
+  "en": "%p253It's about what he told his wife\nwhen she said the roof was leaking.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.167",
+  "sig": "8745a1376a116bb1582b",
+  "en": "%p253\"All Japan's leaking! I haven't time\nto worry about our own roof.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.168",
+  "sig": "9f49425b363040c637a1",
+  "en": "%p253That's what he told her, they say.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.169",
+  "sig": "efcfd110f46b17d6cf8a",
+  "en": "%p253I'm sure he's a fine man,\nbut his poor wife must have a hard time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.170",
+  "sig": "98bc091f49e77faa90e7",
+  "en": "%p253He could at least fix the roof.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.171",
+  "sig": "9268bb692e110e5f7714",
+  "en": "%p252You decided to help Ryoma,\ndid you? He was so happy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.172",
+  "sig": "f58ec34c856098849c26",
+  "en": "%p252Have you heard about the new\ndance craze, \"Ee ja nai ka\"?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.173",
+  "sig": "e1eef4eb9cdcff76b0c5",
+  "en": "%p252They say charms are falling from the sky.\nEveryone's making merry and dancing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.174",
+  "sig": "a4c63886fcbdd7393a6d",
+  "en": "%p252The strangest things catch on, don't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.175",
+  "sig": "652825af1a35bfd688ac",
+  "en": "%p252Maybe even ordinary folk can sense\nsomething coming and can't sit still.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.176",
+  "sig": "a58f0bb246fc85b6c371",
+  "en": "%p252Oh, isn't Ryoma with you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.177",
+  "sig": "6a68d5195b2746558ae3",
+  "en": "%p252Did you hear what Ryoma said once\nwhen he saw a man's sword?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.178",
+  "sig": "1e67209f57ac6d3fc6b1",
+  "en": "%p252He showed the man his own short sword\nand said it was easier to handle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.179",
+  "sig": "fdc1f50f3b1c34505f42",
+  "en": "%p252So the man followed his example\nand came back with a short sword.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.180",
+  "sig": "f6b40835ae4c332f9eae",
+  "en": "%p252Then Ryoma showed him a pistol\nand said, \"This is the future!\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.181",
+  "sig": "95de8d007512bd641ba5",
+  "en": "%p252If he came back with a pistol, I bet\nRyoma would show him something else.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.182",
+  "sig": "b3f1308198f0604816f5",
+  "en": "%p252Ryoma can change his mind in a flash.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.183",
+  "sig": "53df80cddc66312ce634",
+  "en": "%p252Or maybe he just likes new things.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.184",
+  "sig": "df757c10be638ca63710",
+  "en": "%p252Do you know Mutsu Yonosuke of the Kaientai?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.185",
+  "sig": "580d4f12c56e327fef3e",
+  "en": "%p252Mutsu cares about his friends.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.186",
+  "sig": "f822e29c79a35a086fa2",
+  "en": "%p252A friend of his was nearly killed once\non suspicion of leaking information.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.187",
+  "sig": "66d6166665498e2bfbc6",
+  "en": "%p252Mutsu called in Ryoma to talk\nthe men out of killing him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.188",
+  "sig": "ab7e26454a4487a5a83c",
+  "en": "%p252Ryoma's a good friend, too, going\nto talk them round like that.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.189",
+  "sig": "b01e0436935f9c03d6ed",
+  "en": "%p253Welcome back to Kyoto! I'm so glad to see you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.190",
+  "sig": "aaee46c9ac49c4d4c9e3",
+  "en": "%p253Did you hear that Okita\nof the Shinsengumi collapsed?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.191",
+  "sig": "aa7a8b3b5c4ae74360a9",
+  "en": "%p253That man from the Shinsengumi I\ntold you about is terribly worried.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.192",
+  "sig": "dfaefbacd702df278fa7",
+  "en": "%p253He may seem cold, but his comrades\nmean more to him than anything.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.193",
+  "sig": "3b9253e16f3716b17b84",
+  "en": "%p253He's true to what he believes in.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.194",
+  "sig": "023501542c3d8572addf",
+  "en": "%p253That's where he's so like you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.195",
+  "sig": "4aa5201fd4e6ae69a811",
+  "en": "%p253Welcome.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.196",
+  "sig": "cf4bdedb8e74725321e7",
+  "en": "%p253I hear Mutsu Yonosuke of the Kaientai owns\na book called Elements of International Law.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.197",
+  "sig": "e9b2635f68b3d070c97f",
+  "en": "%p253It's about laws between countries,\nwritten by an American.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.198",
+  "sig": "be688a87ff8c418c3c6f",
+  "en": "%p253It sounds awfully difficult.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.199",
+  "sig": "d60446c85d293dd0698f",
+  "en": "%p253I hear Mutsu treasures it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.200",
+  "sig": "62bd54107799a093ba77",
+  "en": "%p253Perhaps it holds some special memories for him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.201",
+  "sig": "06ec8d50acde56c4cd8c",
+  "en": "%p253Oh, you came back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.202",
+  "sig": "141e9a84d9a5db5a90d2",
+  "en": "%p253You remembered me? I'm so happy!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.203",
+  "sig": "cbdfd6ecbabdb6cac63e",
+  "en": "%p253I bet you're popular with the ladies.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.204",
+  "sig": "34fdbf87d259568eb14c",
+  "en": "%p253The other girls will be\nso jealous you came to see me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.205",
+  "sig": "9009dcdf9542cfa1f000",
+  "en": "%p253Please, make yourself at home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.206",
+  "sig": "41b7eee76ac4f18b2ecd",
+  "en": "%p253I know I'm always saying it,\nbut Kyoto really is a frightening place now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.207",
+  "sig": "f134ca61d02ccc3d5792",
+  "en": "%p253Just thinking I might hear that a guest I saw\nyesterday was cut down... It terrifies me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.208",
+  "sig": "eec45322bd6555839a6d",
+  "en": "%p253I hear your Mibu Roshigumi\nare here to protect Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.209",
+  "sig": "1801f7bda6eb7bdb711a",
+  "en": "%p253Do your best for us, won't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.210",
+  "sig": "9452739caf4c3d056548",
+  "en": "%p253I know someone very much like you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.211",
+  "sig": "4bd6448f133f838be68d",
+  "en": "%p253...I've always thought you\nreminded me of someone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.212",
+  "sig": "9cab27b96dd2ca05f2d1",
+  "en": "%p253It's not your looks. How can I put it...?\nIt's the way you carry yourself.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.213",
+  "sig": "1ae8aea707689e13fc1e",
+  "en": "%p253He's away from Kyoto now,\nbut I expect he'll be back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.214",
+  "sig": "5e2624ec2ecf8360bfdd",
+  "en": "%p253And when he comes back, I'm sure you'll meet.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.215",
+  "sig": "fd83b8fcd8096b7bbde1",
+  "en": "%p253It's just a feeling I have.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.216",
+  "sig": "aa1f1f5024e55859a768",
+  "en": "%p253How kind of you to come back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.217",
+  "sig": "f29634f39ac41029a929",
+  "en": "%p253Kondo Isami is someone important\nin the Mibu Roshigumi, isn't he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.218",
+  "sig": "e9765f25d63f190d0c36",
+  "en": "%p253I hear he has a famous sword called Kotetsu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.219",
+  "sig": "adc1396c57c8d3b649c5",
+  "en": "%p253They're so hard to come by\nthat some say his is a fake.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.220",
+  "sig": "87f7ceaa601ae7605311",
+  "en": "%p253It's sad that people would say such a thing.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.221",
+  "sig": "ebf631fa08f2a21b7201",
+  "en": "%p253I don't know much about swords,\nbut they mean a lot to men, don't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.222",
+  "sig": "3adb3e011a7142efbe59",
+  "en": "%p253I hear a lot about the Mibu Roshigumi lately.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.223",
+  "sig": "d21d6b2f77c886546d73",
+  "en": "%p253Mostly about a man called Serizawa Kamo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.224",
+  "sig": "59586a6b91599448bdec",
+  "en": "%p253Some of the stories aren't very nice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.225",
+  "sig": "1d9747687945b5a2d717",
+  "en": "%p253He seems to have quite a temper.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.226",
+  "sig": "5196d626c0e2cd235a2e",
+  "en": "%p253He tore a shrine drum with his iron fan\nand beheaded a subordinate he disliked...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.227",
+  "sig": "b902267988c519d4be34",
+  "en": "%p253It's just gossip, mind you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.228",
+  "sig": "0ad9acfad7f4b9980b90",
+  "en": "%p253What's wrong? You're white as a sheet!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.229",
+  "sig": "d2e3fae87b4a9e2621d1",
+  "en": "%p253Have you been reckless?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.230",
+  "sig": "5e6590c6f6e0b80d9672",
+  "en": "%p253I know your work is dangerous...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.231",
+  "sig": "65144779f5233f1b52b4",
+  "en": "%p253But please don't scare me like that.\nI'm always worrying about you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.232",
+  "sig": "90fd981108fba80f2ed1",
+  "en": "%p253How cruel you are!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.233",
+  "sig": "2b4eb7fcfbb9a1683e73",
+  "en": "%p253Why did you stay away so long?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.234",
+  "sig": "227a8400167039a2a69b",
+  "en": "%p253I've been waiting all this time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.235",
+  "sig": "ab64833cf1e1b15e2082",
+  "en": "%p253I know you're not really that heartless.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.236",
+  "sig": "cddaa1c61eea99e54fc2",
+  "en": "%p253Please don't make me wait so long next time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.237",
+  "sig": "6dc1708e509146353666",
+  "en": "%p253Until recently, so many men\nfrom Choshu used to come here...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.238",
+  "sig": "ee02b6f8fd2f573af078",
+  "en": "%p253Now I hardly ever see them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.239",
+  "sig": "871c3dfc37be0c71bf41",
+  "en": "%p253Instead, the men from Aizu\nand Satsuma seem to be in high spirits.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.240",
+  "sig": "f2c3ba339343804954ec",
+  "en": "%p253And your Roshigumi is\ncalled the Shinsengumi now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.241",
+  "sig": "62a1daeab6034a518eca",
+  "en": "%p253Maybe it's all connected, but when I take\neach thing on its own, I'm quite lost.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.242",
+  "sig": "f6acf453fc1fa4b6bcbd",
+  "en": "%p253Remember that man I told you about,\nthe one who's so like you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.243",
+  "sig": "666fed049b2ee6b7da64",
+  "en": "%p253He's back in Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.244",
+  "sig": "57cc70b3b0f8c2c6a910",
+  "en": "%p253I hear he's in the care of a man\nfrom Choshu called Katsura Kogoro.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.245",
+  "sig": "b1564fa0de5315b9dbf4",
+  "en": "%p253Is Katsura Kogoro someone famous?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.246",
+  "sig": "09b7464cb8e7a3a9c93b",
+  "en": "%p253You might meet him before long.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.247",
+  "sig": "5e37ea6ecc5e4c0fa827",
+  "en": "%p253Or have you met already?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.248",
+  "sig": "efc4cf0de18db3f20d76",
+  "en": "%p251I heard a story about Katsura Kogoro\nof Choshu when he was a boy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.249",
+  "sig": "a1ab6ab2bc55bc8c0bff",
+  "en": "%p251He used to dive into the river and play tricks,\nsetting oars adrift and tipping boats over.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.250",
+  "sig": "f6f3eac391e2c63f5e1b",
+  "en": "%p251One boatman finally lost his temper and hit him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.251",
+  "sig": "bb84b19c1cc71f5dd2d9",
+  "en": "%p251There's no end to the mischief\nchildren get up to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.252",
+  "sig": "e62a3b3e627a19f37470",
+  "en": "%p251What would that boatman do if he knew\nwhat a great man the boy had become?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.253",
+  "sig": "a42c0de178db6839098e",
+  "en": "%p251You never know how life will turn out, do you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.254",
+  "sig": "5545115087e56e1aebdd",
+  "en": "%p253Welcome! I'm glad you came.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.255",
+  "sig": "5f1a7a36bca378301f76",
+  "en": "%p253Saito Hajime's with the Shinsengumi, isn't he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.256",
+  "sig": "d6860120c516048b9aa9",
+  "en": "%p253They say he was born on January first,\nso they named him Hajime, written as \"one.\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.257",
+  "sig": "b0d2df5f1b977648766d",
+  "en": "%p253But apparently he was\nreally born on the second.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.258",
+  "sig": "696eb0e18407e3f5d2b0",
+  "en": "%p253Names are funny things, aren't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.259",
+  "sig": "9b2346edd79781cc6473",
+  "en": "%p253Is there a story behind yours?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.260",
+  "sig": "2245ccc2b761b64e4e5a",
+  "en": "%p253Swords are such curious things.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.261",
+  "sig": "91c1fc36785bb8968c79",
+  "en": "%p253Each has its own name, just like a person.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.262",
+  "sig": "fdfcc241ef56e6185da0",
+  "en": "%p253Of course, some have no name at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.263",
+  "sig": "4372326eabca496ed048",
+  "en": "%p253I hear the sword Yamanami of the Shinsengumi\ncarries is called Sekishin Okimitsu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.264",
+  "sig": "31bacc3b0c6d39f0189d",
+  "en": "%p253I can't tell them apart, but to you\nthey're completely different, aren't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.265",
+  "sig": "710d8c9bd55c57a9d60e",
+  "en": "%p253That's what I find so fascinating.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.266",
+  "sig": "a040adb96b3f3af932b4",
+  "en": "%p251Welcome.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.267",
+  "sig": "f172fe936acc40abd060",
+  "en": "%p251It's more than just hard to show your face\nin Kyoto if you're from Choshu these days.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.268",
+  "sig": "88e7530a3e16d78ba829",
+  "en": "%p251They say we're not even allowed\nto shelter anyone from Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.269",
+  "sig": "23373ac1ce9356f7d961",
+  "en": "%p251Me? Why would I be hiding someone from Choshu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.270",
+  "sig": "19e16e802c9c2b88e00d",
+  "en": "%p251Oh, really! That's nothing but gossip.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.271",
+  "sig": "208c088c1f25e358033a",
+  "en": "%p253There are all sorts of men in the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.272",
+  "sig": "14681e58b497b0a615f4",
+  "en": "%p253Do you often talk to Yamanami Keisuke?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.273",
+  "sig": "5a2d879890bf9015cf6e",
+  "en": "%p253He's so gentle.\nBut he's very brave, too, you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.274",
+  "sig": "ee6b385b763a812a5899",
+  "en": "%p253He and Commander Kondo cut down some ronin.\nHe fought so hard his sword broke.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.275",
+  "sig": "b35efe93781fefdb91cf",
+  "en": "%p253Just what you'd expect of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.276",
+  "sig": "23bc6baf203a0208cff3",
+  "en": "%p253Kazusa no Suke Kaneshige. That's the name\nof Todo Heisuke's sword, isn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.277",
+  "sig": "05cc85140a92fc7d3958",
+  "en": "%p253I hear the great swordsman Miyamoto\nMusashi used that very blade long ago.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.278",
+  "sig": "3a6b60506ab8b9488984",
+  "en": "%p253A sword lives on long after\nthe smith who forged it is gone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.279",
+  "sig": "4bf86bfe0c601aebccbc",
+  "en": "%p253Yours will, too. It'll still be\nhere long after we're gone.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.280",
+  "sig": "0c044eb88fa74603b40f",
+  "en": "%p253As long as you don't break it, of course.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.281",
+  "sig": "0fa7ca34b5a9e90f87c3",
+  "en": "%p253Sword blades do get chipped, don't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.282",
+  "sig": "1fc9fcae251196bb03cd",
+  "en": "%p253I suppose the fiercer the fighting,\nthe more damage a sword takes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.283",
+  "sig": "b3f2e7968f6f59c25f99",
+  "en": "%p253The fighting at the Ikedaya\nmust have been terribly fierce.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.284",
+  "sig": "a83e09ef40a5ae02c183",
+  "en": "%p253I heard even Harada Sanosuke's Kofu-ju\nOkitomo came away with a chipped edge.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.285",
+  "sig": "b49f9145025439010081",
+  "en": "%p253How did yours fare?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.286",
+  "sig": "5f1c33953a878e15278c",
+  "en": "%p253Is Ito Kashitaro the man\nwho joined the Shinsengumi?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.287",
+  "sig": "6121cc6f8b0de4a03746",
+  "en": "%p253I hear he took Nagakura and Saito\nout drinking all night in Shimabara.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.288",
+  "sig": "2f3ae8c0ead1f07cd06f",
+  "en": "%p253You said the Shinsengumi\nhad a curfew, didn't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.289",
+  "sig": "0a066b5532420a74627c",
+  "en": "%p253Won't they be in trouble\nfor staying out drinking till dawn?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.290",
+  "sig": "bf18f8d712c3f33c519e",
+  "en": "%p253I hear the Shinsengumi\npunishments are terribly harsh.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.291",
+  "sig": "00b62905b8dc95c132ba",
+  "en": "%p253Oh, welcome!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.292",
+  "sig": "35b9f0ddf46b746486b1",
+  "en": "%p253You won't be leaving Kyoto, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.293",
+  "sig": "206e9f7c78a18bc4fec6",
+  "en": "%p253It's just that someone had barely got back\nfrom Choshu before he went off there again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.294",
+  "sig": "4b83de2c591703a3f514",
+  "en": "%p253That man I told you about,\nthe one who's so like you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.295",
+  "sig": "63d069ee66d0c7fe361b",
+  "en": "%p253Of course, Kyoto's just as dangerous.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.296",
+  "sig": "53ffd8b470e519771d81",
+  "en": "%p253Do you face danger every single day, too?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.297",
+  "sig": "acb1391eecf689dd3270",
+  "en": "%p253It's not easy just waiting here for you to come.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.298",
+  "sig": "a0a71aa51c5bbca010c7",
+  "en": "%p253Aren't you a little tired?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.299",
+  "sig": "0f1467a37dbd1e1bf475",
+  "en": "%p253I hear Todo was badly hurt at the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.300",
+  "sig": "c5dc849af24bc1e58c5b",
+  "en": "%p253They call him \"First into the Fray,\"\nso I thought he must be reckless...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.301",
+  "sig": "31c8820e3199e01c3602",
+  "en": "%p253But he isn't. He takes\nhis duties very seriously.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.302",
+  "sig": "5a6933873db320accd84",
+  "en": "%p253Is it because he gives it\nhis all that he gets hurt?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.303",
+  "sig": "d7b2c621db691f6f86e0",
+  "en": "%p253It's been quite a while since you came to Kyoto.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.304",
+  "sig": "fd0cf0405bfbc0869606",
+  "en": "%p253A lot must have happened\nwithin the Shinsengumi, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.305",
+  "sig": "23854987d0f66d7488c0",
+  "en": "%p253I even heard Nagakura filed a complaint\naccusing Commander Kondo of being a tyrant.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.306",
+  "sig": "e908714ff8083086ab2c",
+  "en": "%p253But I think it's because he cares\nabout Kondo and the Shinsengumi...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.307",
+  "sig": "89b9cb603fde8c94aae1",
+  "en": "%p253That's the feeling I get.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.308",
+  "sig": "a189aa171074ecd622c6",
+  "en": "%p253Welcome.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.309",
+  "sig": "22ff1c57b41c81968322",
+  "en": "%p253So Choshu's finally going\nto war with the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.310",
+  "sig": "5f655052df6da910c125",
+  "en": "%p253It's been so long since I first\nheard there might be a war.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.311",
+  "sig": "64c787c0a2f0b33acd39",
+  "en": "%p253In the meantime, I hear Choshu\nhas joined forces with Satsuma.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.312",
+  "sig": "835344db8a0efa825e19",
+  "en": "%p253And they used to fight like cats and dogs!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.313",
+  "sig": "2abbdbcb9ef7b56efdd4",
+  "en": "%p253If they can do that, I wish\nthey'd call off the war, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.314",
+  "sig": "9e6c4d110c9f6d0873d5",
+  "en": "%p253I hear the shogunate's sending\ntroops against Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.315",
+  "sig": "7135fb99612095188924",
+  "en": "%p253You won't be going to Choshu, will you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.316",
+  "sig": "51c309b11d3ce4952f8b",
+  "en": "%p253...That man who's so like you is in Choshu now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.317",
+  "sig": "c53b3694439e3765c967",
+  "en": "%p253Haven't you two met?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.318",
+  "sig": "65a6111835b624373ede",
+  "en": "%p253An enemy of the shogunate\nis your enemy, too, isn't he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.319",
+  "sig": "86cae30e05d440ecc958",
+  "en": "%p253I'd hate for you two to cross swords...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.320",
+  "sig": "7db975b5974800f98b9f",
+  "en": "%p253I suppose there's no helping it, is there?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.321",
+  "sig": "e775dc67ff52f03b2d77",
+  "en": "%p253Harada Sanosuke's famous\nfor his skill with a spear.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.322",
+  "sig": "c8e838e2eaa97f40ebb7",
+  "en": "%p253But he knows his way around a sword, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.323",
+  "sig": "a3f662359717224a8df4",
+  "en": "%p253I hear he uses a sword called Kofu-ju Okitomo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.324",
+  "sig": "968cf00ba70245f1370b",
+  "en": "%p253Does being good with a spear help\nwhen you're up against another spearman?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.325",
+  "sig": "674c0816ad9bc7f078c5",
+  "en": "%p253Is it because you know what he'll do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.326",
+  "sig": "f0ad4e21bb58358a7524",
+  "en": "%p253People are so different. It's fascinating.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.327",
+  "sig": "b648f426b728a8ed089c",
+  "en": "%p253Nagakura's sword is called Tegarayama Ujishige.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.328",
+  "sig": "ad2e99be145c3b1c7aa9",
+  "en": "%p253I hear he used it at the Ikedaya, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.329",
+  "sig": "78a28f512910f85802a8",
+  "en": "%p253They say the edge was chipped to bits,\njust like so many of the others.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.330",
+  "sig": "7e49a49da61ffbdd803e",
+  "en": "%p253I can't begin to imagine how fierce\nthe fighting must have been.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.331",
+  "sig": "8b6515927513ab0e5910",
+  "en": "%p253I know it's a little late to say this,\nbut I'm so glad you came back safe.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.332",
+  "sig": "8440a6602466c64509db",
+  "en": "%p253They say Okita hasn't been well lately...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.333",
+  "sig": "df29fdc35335494ecc48",
+  "en": "%p253Do you know anything about it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.334",
+  "sig": "f91dc8da823fb478d7e5",
+  "en": "%p253Okita's famous for his Kiku-ichimonji,\nbut he's got a Fujiwara Kiyomitsu, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.335",
+  "sig": "99a6025785afc0517fdb",
+  "en": "%p253Wasn't Kiyomitsu a master smith from Kaga?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.336",
+  "sig": "3bc70d116cc1b386d63e",
+  "en": "%p253Why, I've become quite the expert on swords!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.337",
+  "sig": "7f0dcea802285482c119",
+  "en": "%p251I thought the last few years were hectic.\nThere was always something going on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.338",
+  "sig": "0ccdc3073117a3c2c64f",
+  "en": "%p251It's been so much worse lately.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.339",
+  "sig": "d888e5da947286280394",
+  "en": "%p251Don't you feel as if the whole\nworld's about to change?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.340",
+  "sig": "eb68c2ef0c1c98680c9e",
+  "en": "%p251I have a feeling there'll\nbe fighting in Kyoto again.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.341",
+  "sig": "691025635e9931eba34c",
+  "en": "%p251And more people will die, won't they?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.342",
+  "sig": "a09296c653e9810b25fa",
+  "en": "%p251So many will be left to mourn them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.343",
+  "sig": "53bb6cfb313a5249bad6",
+  "en": "%p251There's someone who'd\nmourn you too, isn't there?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.344",
+  "sig": "cd19f3f88a5a3d85b2b3",
+  "en": "%p253I hear Inoue Genzaburo's very\ndiligent about his training.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.345",
+  "sig": "cb7b0ce880968976e3c5",
+  "en": "%p253Once, Okita asked him, \"Practice again?\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.346",
+  "sig": "1207c14423973c1999bc",
+  "en": "%p253They say he snapped, \"If you know that,\nwhy don't you just come along quietly?\"",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.347",
+  "sig": "b96699ab4ecc93ed1f6c",
+  "en": "%p253You seem just as keen on training.\nI think you'd get along.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.348",
+  "sig": "2bd8b69656c1bf9057ca",
+  "en": "%p253Oh, welcome! Make yourself at home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.349",
+  "sig": "ab8e05d048834ef85edc",
+  "en": "%p253Inoue Genzaburo trained at the same\ndojo as Kondo, Hijikata and Okita.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.350",
+  "sig": "deea59f86014e219e05d",
+  "en": "%p253His sword's an Oshu Shirakawa-ju Kanetsune.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.351",
+  "sig": "c18ea56cc25995a1978a",
+  "en": "%p253I hear the blade didn't get\na single nick, even at the Ikedaya.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.352",
+  "sig": "00423cbf4f6b3e1c1130",
+  "en": "%p253He really must be quite a swordsman.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.353",
+  "sig": "8b901746fda1ea435080",
+  "en": "%p253...He did use his sword, didn't he?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.354",
+  "sig": "7a642744b021bd11005f",
+  "en": "%p253That man who's so like you lost a dear friend.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.355",
+  "sig": "e180ade647c471fe8829",
+  "en": "%p253I keep hearing it was the Shinsengumi\nwho cut his friend down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.356",
+  "sig": "843d7e0d2aaf0cd5080a",
+  "en": "%p253It wasn't you, was it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.357",
+  "sig": "855ef8eb68faf9b53393",
+  "en": "%p253I'm sorry. How could I expect you\nto answer a question like that?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.358",
+  "sig": "e28545ddad9425db6821",
+  "en": "%p253I never had the chance\nto meet that friend of his.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.359",
+  "sig": "a1f3dcf2fc1a7cf30fe3",
+  "en": "%p253I wish I had...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.360",
+  "sig": "a5daa9e6205151857079",
+  "en": "%p253Harada's such a character.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.361",
+  "sig": "e88f05eded66fca247db",
+  "en": "%p253I heard a story from his days\nat the Matsuyama estate in Edo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.362",
+  "sig": "931a99199237602cbfe8",
+  "en": "%p253He once marched about in his loincloth,\nbeating a Dutch-style rifle corps drum.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.363",
+  "sig": "c31aef2e5b48f629a151",
+  "en": "%p253Whatever made him do that?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.364",
+  "sig": "cd55f4c7b05ddafed4d1",
+  "en": "%p253I'd have laughed if I'd seen him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.365",
+  "sig": "06e3386b13d8736b3e32",
+  "en": "%p011Saito's blade bears the name\nIkeda Kijinmaru Kunishige.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.366",
+  "sig": "cd150cabc4e5b597ca8c",
+  "en": "%p011A fine blade, nearly 28 inches long.\nEven it got chipped at the Ikedaya...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.367",
+  "sig": "7ccca62bd2cf18b0b9d5",
+  "en": "%p011Back in Kyoto, we did a lot\nof our fighting indoors.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.368",
+  "sig": "061843baaa39300d1df9",
+  "en": "%p011We don't see much of that these days.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.369",
+  "sig": "2f40a0d5e9fc6752a7ea",
+  "en": "%p011Still plenty of fighting, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.370",
+  "sig": "47482803c21cd9d9bf52",
+  "en": "%p011You know Shimada Kai, don't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.371",
+  "sig": "c91d04ae8f43d80b46c1",
+  "en": "%p011He and I go back a long way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.372",
+  "sig": "6716f114479ff08385dd",
+  "en": "%p011Big as he is, he can't hold his liquor.\nLoves his sweets, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.373",
+  "sig": "9cf5ad7f758ed6c3479d",
+  "en": "%p011He can put away dozens\nof daifuku in one sitting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.374",
+  "sig": "60f91b1f9a8f70897e15",
+  "en": "%p011A drinker like you must feel\nsick just thinking about it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.375",
+  "sig": "50abd3683c86f498447b",
+  "en": "%p011This is my sword, Izumi no Kami Kanesada.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.376",
+  "sig": "5fae39e9e253559c1f57",
+  "en": "%p011Even the finest sword's useless\nif you can't get close enough to use it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.377",
+  "sig": "035e0080dd72dd6456fd",
+  "en": "%p011A man with a gun can drop\nyou before you get near him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.378",
+  "sig": "edf39812a815b0e6a5c6",
+  "en": "%p011Face it. The days of the sword are over.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.379",
+  "sig": "3e3e02972d0005a5c868",
+  "en": "%p011I'm still keeping mine.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.380",
+  "sig": "bbb2fafa649a2d86bce2",
+  "en": "%p011How are you holding up?\nGet some rest while you can.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.381",
+  "sig": "228ef799d9b179592947",
+  "en": "%p011Years ago, I planted some arrow\nbamboo in the garden back home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.382",
+  "sig": "767b939596dacbef4cc7",
+  "en": "%p011I stood before that bamboo\nand swore I'd become a samurai.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.383",
+  "sig": "82795c7a62a9e8adadfb",
+  "en": "%p011I bet it's still growing there.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.384",
+  "sig": "b2459ad6d9ad1947d426",
+  "en": "%p011It'll be there long after I'm dead.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.385",
+  "sig": "391366364a17318aeb3f",
+  "en": "%p011Come to think of it, there was a fellow\nyou couldn't get off your mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.386",
+  "sig": "e08d623f55b9aa696269",
+  "en": "%p011The one who used to be with Sakamoto\nRyoma and Katsura Kogoro of Choshu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.387",
+  "sig": "11bb70684630aae6266a",
+  "en": "%p011You fought him again at\nToba-Fushimi, didn't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.388",
+  "sig": "31c90fe07dbdddc04206",
+  "en": "%p011Seems he's not with the Imperial Army now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.389",
+  "sig": "4f0b9180f59fc44fe464",
+  "en": "%p011I heard a rumor he'd gone abroad.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.390",
+  "sig": "b73d87c4da6fc921ddcd",
+  "en": "%p011Maybe he'd had his fill of fighting.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.391",
+  "sig": "87f4ef9939fcc9d1aa84",
+  "en": "%p011You're pretty badly hurt.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.392",
+  "sig": "a7aa16c3d0ae7c3d7299",
+  "en": "%p011Watch it. Die here and Soji'll\nlaugh at you in the next world.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.393",
+  "sig": "765eeece6630b4576971",
+  "en": "%p011There's little enough we can count on.\nAt least hang on to your life.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.394",
+  "sig": "832712ed79192ae2eb42",
+  "en": "%p011Who knows how far we'll get, though.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.395",
+  "sig": "aafda31ac488f386afa0",
+  "en": "%p011Been a while since you took a break, hasn't it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.396",
+  "sig": "bfecdd62c4f683c6a2b6",
+  "en": "%p011When you rest is up to you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.397",
+  "sig": "b1c78bcaf2759d61a6f4",
+  "en": "%p011Let your guard down and you'll pay for it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.398",
+  "sig": "cad8507eec754b37cf69",
+  "en": "%p011You know you need rest if you want\nto keep fighting, don't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.399",
+  "sig": "dcf7408d00f97fc03cad",
+  "en": "%p011Time to rest is hard to come by.\nMake good use of it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.400",
+  "sig": "f1d1ae3df9eef9bd35ba",
+  "en": "%p011Some things you only see once\nyou stop to catch your breath.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.401",
+  "sig": "89fb18deb7d10cfab1ac",
+  "en": "%p253You look so down.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.402",
+  "sig": "dba6607cd23cfd9922ca",
+  "en": "%p253How can I put it... You look like you\nhaven't the heart to do anything.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.403",
+  "sig": "fba33624074975b20aa0",
+  "en": "%p253That's not like you at all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.404",
+  "sig": "f9fcd759e30882815446",
+  "en": "%p253I made a kimono. Would you wear it for me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.405",
+  "sig": "89428084ac2e5182cf76",
+  "en": "%p253Chin up, won't you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.406",
+  "sig": "e15f140a320b297a0383",
+  "en": "%p253What happened to you?! You're badly hurt!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.407",
+  "sig": "35a38dc64726ce6531f5",
+  "en": "%p253Please, I'm begging you.\nDon't push yourself so hard.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.408",
+  "sig": "f78d438374b78c0044f3",
+  "en": "%p253You gave me such a fright.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.409",
+  "sig": "1a329ca914cfae380699",
+  "en": "%p253...Would you take this, if you like it?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1333.410",
+  "sig": "9a45fc48a7af3e2a39d4",
+  "en": "%p253I'm sure it'll look lovely on you.",
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "E393038",
+  "sig": "2169609072b87f04dd68",
+  "en": "Enemy HP",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393040",
+  "sig": "986aa6aa9f7f0982561f",
+  "en": "Enemy Name",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393048",
+  "sig": "775c43b30e2aa1859de7",
+  "en": "Enemy Info",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393050",
+  "sig": "b3c445d9ac3fe146c450",
+  "en": "Map",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393058",
+  "sig": "3561a16a4a1e4540c29f",
+  "en": "Lock-on",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393060",
+  "sig": "e62b5d047b9d8573a88a",
+  "en": "Ally Info",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393070",
+  "sig": "9c2d1cd9c740c3aed760",
+  "en": "Clash Bar",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393080",
+  "sig": "8a3d97a94bdc7d8e9f07",
+  "en": "Rumble",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393088",
+  "sig": "9d958311f6266e24c6d5",
+  "en": "BGM Volume",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393098",
+  "sig": "84089638dc231e26d51b",
+  "en": "SFX Volume",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3930A8",
+  "sig": "7aa7bdb9a65bb512e62e",
+  "en": "Defaults",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3930B8",
+  "sig": "1a4b710bb02b016a155f",
+  "en": "Done",
+  "status": "reviewed"
+ },
+ {
+  "id": "E2B7B34",
+  "sig": "1a3f9c30bdf5538f4b99",
+  "en": "Kondo Wounded",
+  "status": "reviewed"
+ },
+ {
+  "id": "E33DD60",
+  "sig": "e1076cd0501b8a65df79",
+  "en": "Slayer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E33DD70",
+  "sig": "b0a2d629d6e222e047b0",
+  "en": "don",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3930C8",
+  "sig": "1d0d0e884f582e51b490",
+  "en": "Show",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3930D0",
+  "sig": "be8587a1bf3a21e5f09d",
+  "en": "Hide",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3930D8",
+  "sig": "294612484ed39bff13aa",
+  "en": "On",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3930E0",
+  "sig": "4acd9b2e543373f93e7e",
+  "en": "/",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394AF8",
+  "sig": "ce324c7db816e49cd1bf",
+  "en": "Team Move Viewer",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398530",
+  "sig": "ec8e5206b49dd287b6d3",
+  "en": "Slot %s  Corrupt data",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398550",
+  "sig": "626ff51df3e016c8d52b",
+  "en": "Slot %s  Empty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398570",
+  "sig": "9e3307150dedcde49384",
+  "en": "Slot %s  %s %s",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398580",
+  "sig": "389b12bda69342bebeff",
+  "en": "Restor.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398588",
+  "sig": "d20f10d2681bf84e5fbb",
+  "en": "Shogun.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398590",
+  "sig": "9b13a5be08d082d959b1",
+  "en": "Day %s%s",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3985B0",
+  "sig": "58d338b58aa76105e801",
+  "en": "%s Ch. %s  %s",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3985C8",
+  "sig": "e5e9b1c9ae66fe428ba0",
+  "en": "Day 99",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984C8",
+  "sig": "e12f22cc810f0c88851c",
+  "en": "0",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984D0",
+  "sig": "620f5b7c5f0ffca8d5e4",
+  "en": "1",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984D8",
+  "sig": "9f7f0bdaac2f6d4008ef",
+  "en": "2",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984E0",
+  "sig": "0f1e067225b5153675a9",
+  "en": "3",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984E8",
+  "sig": "1e0c0857cf1877e07c31",
+  "en": "4",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984F0",
+  "sig": "a663f794b1226fe25e40",
+  "en": "5",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3984F8",
+  "sig": "516b21380724ba5bacb1",
+  "en": "6",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398500",
+  "sig": "b15c39cd0a45da161d77",
+  "en": "7",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398508",
+  "sig": "2a565720968e823e7822",
+  "en": "8",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398510",
+  "sig": "0de3ba7f01e0cc42a9d6",
+  "en": "9",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37AC70",
+  "sig": "62349cc12d5ba1f1f0fe",
+  "en": "%p000Mission start event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37AC90",
+  "sig": "ce42e0e2fc1e98b2561b",
+  "en": "%p000Mission end event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37ACB0",
+  "sig": "f57567154b29efd7c608",
+  "en": "%p000Mid-mission event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37ACD0",
+  "sig": "474fe6fb2ff67cb40a0b",
+  "en": "%p000Mission failure event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37ACF0",
+  "sig": "22cb2cecec455cedfeee",
+  "en": "%p000Boss arrival event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37AD10",
+  "sig": "195d775c1ed06e4a16df",
+  "en": "%p000Boss retreat event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37AD30",
+  "sig": "5cb15a9856663002e8a1",
+  "en": "%p000Ally arrival event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "E37AD50",
+  "sig": "4333c7688198711ecf16",
+  "en": "%p000Ally retreat event test",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.001",
+  "sig": "db5aeaf3d7c5d3046327",
+  "en": "June 1853",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.003",
+  "sig": "021624362b2be6fd390a",
+  "en": "Katsu          Takechi|Sakamoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.004",
+  "sig": "f4dc3bfad64e695423f2",
+  "en": "Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.005",
+  "sig": "2f4a3c03045e589465e7",
+  "en": "Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.006",
+  "sig": "1df9c6bd69c33dd254a8",
+  "en": "Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.012",
+  "sig": "e62d44fda5fcf015a77c",
+  "en": "Seven Nobles Flee to Choshu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.030",
+  "sig": "bd4b87681f780f659beb",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1164.031",
+  "sig": "df75a7f5840c71e2f327",
+  "en": "Tokugawa Yoshinobu",
+  "status": "reviewed"
+ }
+]

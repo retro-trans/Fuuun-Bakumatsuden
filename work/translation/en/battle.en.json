@@ -1,0 +1,68 @@
+[
+ {
+  "id": "E392FA8",
+  "sig": "56e723203b91a19bf60a",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "E392FB8",
+  "sig": "2d03b5a0cad89064fc1b",
+  "en": "Options",
+  "status": "reviewed"
+ },
+ {
+  "id": "E392FC8",
+  "sig": "decb264484de37cd83d6",
+  "en": "Resume",
+  "status": "reviewed"
+ },
+ {
+  "id": "E392FD8",
+  "sig": "34d1036190eb0e9e8f90",
+  "en": "End Run",
+  "status": "reviewed"
+ },
+ {
+  "id": "E392FE8",
+  "sig": "c13c452f338d33d449b8",
+  "en": "End Duel",
+  "status": "reviewed"
+ },
+ {
+  "id": "E392FF8",
+  "sig": "ec454e3c096e1414e5db",
+  "en": "Training",
+  "status": "reviewed"
+ },
+ {
+  "id": "E393008",
+  "sig": "d16249936ccb86c0297a",
+  "en": "Quit",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EDD0",
+  "sig": "cff62a487c18a435eb0e",
+  "en": "Ii is in the palanquin.\nThose guards are in the way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EDD4",
+  "sig": "ba6c3b03156f7cb9ea13",
+  "en": "Gah! You...",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EDD8",
+  "sig": "f92cb924d70c3ad1da37",
+  "en": "You curs!\nYou'll pay for this!",
+  "status": "reviewed"
+ },
+ {
+  "id": "M33EDDC",
+  "sig": "343c0d7168e249afab7d",
+  "en": "Lord Ii!\nRun, my lord!",
+  "status": "reviewed"
+ }
+]

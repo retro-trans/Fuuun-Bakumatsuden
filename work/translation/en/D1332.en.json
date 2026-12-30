@@ -1,0 +1,806 @@
+[
+ {
+  "id": "D1332.000",
+  "sig": "b1164424811c34f18bb4",
+  "en": "%p000Hijikata! Saito!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.001",
+  "sig": "8b08ae65a887818d489c",
+  "en": "%p011You're alive!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.002",
+  "sig": "0db59161d85ef36231c3",
+  "en": "%p000I meant to come straight here,\nbut it took longer than I expected.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.003",
+  "sig": "60bce36d5438de211c9a",
+  "en": "%p000...Where's everyone else?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.004",
+  "sig": "015fd46c0da9f86c543c",
+  "en": "%p011Yamazaki was badly wounded at Toba-Fushimi.\nHe died on the ship to Edo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.005",
+  "sig": "1405303fb269f32ec1ef",
+  "en": "%p011We parted ways with Harada\nand Nagakura in Edo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.006",
+  "sig": "0150e5eb50d2f4213b91",
+  "en": "%p011I hear Kondo turned himself in to the\ngovernment army and was beheaded at Itabashi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.007",
+  "sig": "a54130643c2240688691",
+  "en": "%p011Soji never got better. They say he died, too...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.008",
+  "sig": "886f519fe85d5f437f39",
+  "en": "%p000I... see...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.009",
+  "sig": "3287cd8a99ab8b617941",
+  "en": "%p000Everyone's already...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.010",
+  "sig": "71c0e0759b78b75b3af4",
+  "en": "%p011I thought you were dead, too...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.011",
+  "sig": "9854ba4928c2e5fbac19",
+  "en": "%p000Somehow I lived...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.012",
+  "sig": "7037d1f22167b2dc6c41",
+  "en": "%p011Lord Yoshinobu has since surrendered.\nBut some domains still defy the new government.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.013",
+  "sig": "1b9d7a2cbec003bda759",
+  "en": "%p011Those domains make up what's\nleft of the shogunate's army.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.014",
+  "sig": "d56ece990d787c9c8ebf",
+  "en": "%p011We lost at Kofu and fell back here\nto Aizu. We can still turn the tide.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.015",
+  "sig": "f5c04edd20124048c0b1",
+  "en": "%p011The government army is at Aizu's doorstep,\nwaiting for a chance to attack.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.016",
+  "sig": "48e05510b1bf1fa5a391",
+  "en": "%p011We have to stop them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.017",
+  "sig": "46f215224f1e5070550b",
+  "en": "%p011What will you do?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.018",
+  "sig": "56bb0e89c8affa85ed5c",
+  "en": "%p000I came to fight alongside you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.019",
+  "sig": "cfde7679ca984566b4a4",
+  "en": "%p011...I'm glad to have you with us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.020",
+  "sig": "3bda33909726328ecce6",
+  "en": "%p011I told you the government army\nwas closing in on Aizu, didn't I?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.021",
+  "sig": "82d78256591785e8ccc5",
+  "en": "%p011They've finally made their move.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.022",
+  "sig": "dacdfcb831f9e949f5ce",
+  "en": "%p011We'll meet them at Bonari Pass.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.023",
+  "sig": "3023cadb41ef94636d95",
+  "en": "%p011If we lose, they'll pour straight into Aizu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.024",
+  "sig": "4c653686c66744d7175e",
+  "en": "%p011It'll be a hard fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.025",
+  "sig": "4726725602e18b2619af",
+  "en": "%p011Looks like they're here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.026",
+  "sig": "6c4f59e49d26877ce3a1",
+  "en": "%p011Don't let those government\ntroops take one step past us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.027",
+  "sig": "ab23700297ac15fc8013",
+  "en": "%p000...Yes, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.028",
+  "sig": "705ff72c0dcd6e004ea6",
+  "en": "%p109You should've surrendered\nwhen you had the chance!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.029",
+  "sig": "8d138ea9d52a579eb2f9",
+  "en": "%p011Is this as far as we go...?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.030",
+  "sig": "2d67db090ac563c8f2f5",
+  "en": "%p011Fall back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.031",
+  "sig": "d6b6bf7784ce58c5e69d",
+  "en": "%p011...Aizu will fall.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.032",
+  "sig": "09a1082fb181ad6ac6d6",
+  "en": "%p011...I'm leaving Aizu. I intend\nto fight as long as I can.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.033",
+  "sig": "c8709387d96d76d785e5",
+  "en": "%p011Just so we're clear, neither\nof you has to come with me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.034",
+  "sig": "61326eba6695f6160547",
+  "en": "%p043...You should go with Hijikata.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.035",
+  "sig": "ed7b02d317236cda5ec9",
+  "en": "%p000Saito?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.036",
+  "sig": "8676422aa2e925825644",
+  "en": "%p043I'm staying here in Aizu.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.037",
+  "sig": "40bb9db8068414e92971",
+  "en": "%p043Aizu swore loyalty to the Tokugawa. The\ngovernment army will crush it without mercy.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.038",
+  "sig": "1eb20a5c2f3006f5ef9f",
+  "en": "%p043I want to repay Aizu for giving\nus the name of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.039",
+  "sig": "789ef6b8648f6aff63e8",
+  "en": "%p000...I came all this way to live as a samurai\nand stay with the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.040",
+  "sig": "3a462966190c545e3264",
+  "en": "%p000To keep fighting alongside my comrades...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.041",
+  "sig": "bbc09aaca8f76e4c1217",
+  "en": "%p043Hijikata... the Vice Commander...\nHe's the Shinsengumi now.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.042",
+  "sig": "88b13db246ae37c9b129",
+  "en": "%p043Go with the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.043",
+  "sig": "6a85766e17b11095139e",
+  "en": "%p000Yes...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.044",
+  "sig": "0f1daad9752c02b2d087",
+  "en": "%p011I was right. The ship in port is\na warship from the shogunate's fleet.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.045",
+  "sig": "0dad9e2d180a1573db19",
+  "en": "%p011They fled Edo and made for Sendai,\na stronghold of the old regime.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.046",
+  "sig": "99abec31e745570a3d4e",
+  "en": "%p011...A little too late, it seems.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.047",
+  "sig": "95ec0fcdff5cf9b84db5",
+  "en": "%p000What do you mean?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.048",
+  "sig": "db522aab2d501e5cb04c",
+  "en": "%p011Aizu has surrendered.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.049",
+  "sig": "453ff89cf5ab99e268c9",
+  "en": "%p011And Sendai has decided to surrender, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.050",
+  "sig": "f275bfac1fcfb58f98ea",
+  "en": "%p000...Is it over?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.051",
+  "sig": "9df4a5c607537a258ca6",
+  "en": "%p011No.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.052",
+  "sig": "795d247a98f8dcd72164",
+  "en": "%p011We'll take that warship to Ezo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.053",
+  "sig": "e7be1ab53b5623ff80c8",
+  "en": "%p011We're bound for Hakodate.\nThe shogunate has a fortress there.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.054",
+  "sig": "34cce51db3f0a630888d",
+  "en": "%p000A fortress?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.055",
+  "sig": "65788f6cd94a1f9e116b",
+  "en": "%p011It's called Goryokaku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.056",
+  "sig": "905cbfec5ba98ec01e8f",
+  "en": "%p011Still coming?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.057",
+  "sig": "ab23700297ac15fc8013",
+  "en": "%p000...Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.058",
+  "sig": "4c955b70fd5a35ad4bb7",
+  "en": "%p011You really are a fool...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.059",
+  "sig": "16b5a21e16ced3ef5754",
+  "en": "%p053Thank you for your service, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.060",
+  "sig": "72c2e80b57beda1621be",
+  "en": "%p011Remember this lad?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.061",
+  "sig": "9332a13207b0b49b8d3d",
+  "en": "%p011He joined the Shinsengumi before Toba-Fushimi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.062",
+  "sig": "9693e9eb722fd081ba8b",
+  "en": "%p053Ichimura Tetsunosuke, sir!\nI serve as Master Hijikata's page now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.063",
+  "sig": "0cdac86ae5051f1fbcfb",
+  "en": "%p011Doesn't he remind you a little of Soji?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.064",
+  "sig": "b576d6675a664c97a44f",
+  "en": "%p011...The government army's\nfinally advancing on Goryokaku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.065",
+  "sig": "33bc03d7182e81cd4e63",
+  "en": "%p011We'll meet them at Futamataguchi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.066",
+  "sig": "6c7a1f4f3f12660731bf",
+  "en": "%p011Keep them away from Goryokaku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.067",
+  "sig": "5351b0b361947fa1a0a4",
+  "en": "%p011The government wants Goryokaku.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.068",
+  "sig": "a2b9ff05935d9ccfe0f9",
+  "en": "%p000We've finally run out of places to fall back to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.069",
+  "sig": "4a5ce9a3ec4bc441fbb4",
+  "en": "%p011You seem pretty relaxed about it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.070",
+  "sig": "d559b39b9de6cbf6f79d",
+  "en": "%p000I think it's because my purpose is simple.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.071",
+  "sig": "6e4bbabcc3f5f096790e",
+  "en": "%p000I'm fighting to protect my comrades. That's all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.072",
+  "sig": "3f2d800917af5c3922a6",
+  "en": "%p000Lately I feel like I'm beginning\nto understand Okita.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.073",
+  "sig": "f61447e9bcbdaf09ca86",
+  "en": "%p011He always seemed so carefree...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.074",
+  "sig": "1e9ef0a87a6451a1395e",
+  "en": "%p000I bet he's sorry he can't be here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.075",
+  "sig": "d1487fcaa27261e53167",
+  "en": "%p011Maybe so.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.076",
+  "sig": "bc52b31b5491bb37db62",
+  "en": "%p000I'm going in!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.077",
+  "sig": "c235b0ba35c95ae3f883",
+  "en": "%p110I am Komai Masagoro! Have at you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.078",
+  "sig": "feef17b3727e8906d1da",
+  "en": "%p204Government troops are retreating!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.079",
+  "sig": "edf3797560ca969b83a1",
+  "en": "%p011Looks like we held them off.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.080",
+  "sig": "6a85766e17b11095139e",
+  "en": "%p000Yes...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.081",
+  "sig": "013d12224e6d8a9c8615",
+  "en": "%p204I have a report, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.082",
+  "sig": "4aae5909ba7df4279885",
+  "en": "%p204The government army has taken Kikonai!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.083",
+  "sig": "7349dc94297297a0cafc",
+  "en": "%p000With Kikonai in their hands...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.084",
+  "sig": "a5c08f1cfd1a964ed75c",
+  "en": "%p011They could cut the road between us here\nat Futamataguchi and Goryokaku...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.085",
+  "sig": "6d7203c24330aa371c5e",
+  "en": "%p011We've no choice but to withdraw...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.086",
+  "sig": "3be6623b86aaa104de7f",
+  "en": "%p000Excuse me.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.087",
+  "sig": "0c2e7166dd350c4025fb",
+  "en": "%p011Yes.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.088",
+  "sig": "16b5a21e16ced3ef5754",
+  "en": "%p053Thank you for your service, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.089",
+  "sig": "9388194fee7d843fda3f",
+  "en": "%p011...I have a favor to ask.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.090",
+  "sig": "696baf49c936f0da495a",
+  "en": "%p000If you're going to ask me\nto run away, I can't do it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.091",
+  "sig": "beb90847bf18b5243aa2",
+  "en": "%p011...You're quick.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.092",
+  "sig": "c515b49e5e71b832dfdc",
+  "en": "%p000I've made up my mind to stay\nwith you to the end, Hijikata.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.093",
+  "sig": "3ccb0cd096b186acfa42",
+  "en": "%p011I was hoping you'd look after this lad.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.094",
+  "sig": "a36aee1cf4904c0cc66a",
+  "en": "%p053What?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.095",
+  "sig": "f67072063e0b4daedfee",
+  "en": "%p053What do you mean?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.096",
+  "sig": "43dc7fcc15fef930130b",
+  "en": "%p011Ichimura, I want you to escape.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.097",
+  "sig": "b7ec8e06ec667d302327",
+  "en": "%p011Go to Hino in Musashi... my hometown.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.098",
+  "sig": "a011dc0577d79e0212eb",
+  "en": "%p011You have to live.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.099",
+  "sig": "8b40d00437e8c1db0a53",
+  "en": "%p053...Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.100",
+  "sig": "7999958fdf2ee52532a3",
+  "en": "%p000I'm going with you, Hijikata. To the very end.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.101",
+  "sig": "c7586ab868b4687d3e8d",
+  "en": "%p011This will be our last battle.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.102",
+  "sig": "b6c8c9554e0c6b5536b2",
+  "en": "%p011The government army means to crush\nevery last remnant of the shogunate.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.103",
+  "sig": "24c18869b0525c61c99a",
+  "en": "%p011We're that last remnant.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.104",
+  "sig": "78e482d8fa6831dced96",
+  "en": "%p000Yes. I'll fight to the end as a samurai\nand a member of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.105",
+  "sig": "daf3903f404ffc18d631",
+  "en": "%p011...I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.106",
+  "sig": "de57d5480f09afae390c",
+  "en": "%p011Shall we go, then?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.107",
+  "sig": "5eb03241c37e197511d7",
+  "en": "%p000Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.108",
+  "sig": "a9aad0f0b44a05278dee",
+  "en": "%p000Here comes the Shinsengumi!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.109",
+  "sig": "aece643847ea9ab1f6e2",
+  "en": "%p011Hmph. There's no end to them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.110",
+  "sig": "33dad32cc249f149a381",
+  "en": "%p011...Still coming with me?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.111",
+  "sig": "37b8a8ee6aa850fc9d43",
+  "en": "%p000My answer won't change,\nno matter how many times you ask.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.112",
+  "sig": "90aac085cb5531bbba8f",
+  "en": "%p000I'm Shinsengumi to the end.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.113",
+  "sig": "35797e1ae50b79382210",
+  "en": "%p011I said Ichimura reminded me of Soji.\nNow you remind me of him even more.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.114",
+  "sig": "05320d82a27274e7d688",
+  "en": "%p000I'm nothing like him.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.115",
+  "sig": "91eda5a4b3c865447ec4",
+  "en": "%p011Oh, yes you are. Just as stubborn.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.116",
+  "sig": "fdc0662accf7325fa04c",
+  "en": "%p000We'll see Okita soon.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.117",
+  "sig": "f8894cb8878a99451932",
+  "en": "%p011...Yes, we will...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.118",
+  "sig": "f688da88884e90bb5341",
+  "en": "%p011Look out!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.119",
+  "sig": "d38fdb5648f5578faadd",
+  "en": "%p000Hijikata!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.120",
+  "sig": "8483495b5a4a6807eac8",
+  "en": "%p011Are you hurt...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.121",
+  "sig": "0f91a051cdcd0814a9a0",
+  "en": "%p011I've changed... my mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.122",
+  "sig": "2c48dbec5b412311b4d3",
+  "en": "%p000What?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.123",
+  "sig": "ba63815a28efc54912b0",
+  "en": "%p011I want you to live after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.124",
+  "sig": "f51ff40b1352ad23e77e",
+  "en": "%p011If I take you with me, Kondo\nand Soji will laugh at me in hell.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.125",
+  "sig": "e926096f57b9fb5fed2e",
+  "en": "%p011Soji might be angry, though...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.126",
+  "sig": "8993b75854d0f0d70ae2",
+  "en": "%p000I...!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.127",
+  "sig": "a011dc0577d79e0212eb",
+  "en": "%p011You have to live.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.128",
+  "sig": "836a23d1a26fdbd230d5",
+  "en": "%p011For me, for Kondo, for Yamanami,\nfor Todo, for Soji...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.129",
+  "sig": "a0ce77a9f191f110184b",
+  "en": "%p011And someday, tell me...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.130",
+  "sig": "72fb9ab3151a743773ea",
+  "en": "%p011...what kind of age comes after ours.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.131",
+  "sig": "f0280a6bcd7e458c8acf",
+  "en": "%p000I want to be Shinsengumi to the end!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.132",
+  "sig": "a1f1b5dc447f273e3e22",
+  "en": "%p011What are you talking about...?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1332.133",
+  "sig": "14f9606d1a175b1736d2",
+  "en": "%p011You are the Shinsengumi, aren't you?",
+  "status": "reviewed"
+ }
+]

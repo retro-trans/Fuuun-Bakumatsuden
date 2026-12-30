@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Noto Sans";
+  src: url("NotoSans.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: swap;
+}
+html body {
+  font-family: "Noto Sans", sans-serif;
+  font-synthesis: none;
+}

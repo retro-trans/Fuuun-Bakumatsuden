@@ -1,0 +1,518 @@
+[
+ {
+  "id": "D1310.000",
+  "sig": "078562a1db8840f0cd3f",
+  "en": "%p010Walking these streets, I must say\nthe capital's a fine place.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.001",
+  "sig": "98ae8126623383da7560",
+  "en": "%p047But I hear people can't live in peace these\ndays with all those ronin running wild.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.002",
+  "sig": "77953ea1a6ca99f8ea53",
+  "en": "%p010Well, we serve the Military Commissioner\nof Kyoto now. We'll sweep them all away.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.003",
+  "sig": "fcca8bbe31991ebdc100",
+  "en": "%p047That's right.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.004",
+  "sig": "912528fccbdc3e9d9ba3",
+  "en": "%p221Aaaah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.005",
+  "sig": "e41fb3bb58434ec53e99",
+  "en": "%p010Hmm?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.006",
+  "sig": "5682ed14d954eca856ca",
+  "en": "%p221S-Somebody catch those men!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.007",
+  "sig": "a1c34f9ea5ad033c99e7",
+  "en": "%p010Here's our first chance\nto show what we can do. Come on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.008",
+  "sig": "27b7f249a132fb3b8b16",
+  "en": "%p047Y-Yes, sir!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.009",
+  "sig": "6a3fb33fc0dd9b8a84f1",
+  "en": "%p107Who the hell are you?!\nGet in my way and I'll cut you down!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.010",
+  "sig": "6a44f1ebcda4a3b1f176",
+  "en": "%p221You've saved us! How can we ever thank you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.011",
+  "sig": "b344e75e524cf9682069",
+  "en": "%p010We only did our duty.\nThere's no need to thank us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.012",
+  "sig": "310d71363d96ace7303f",
+  "en": "%p221We couldn't leave it at that.\nPlease take this, if you can use it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.013",
+  "sig": "5bbacd6b41bf53395ab9",
+  "en": "%p010Oh, a Kotetsu!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.014",
+  "sig": "067146e1d40f87407b7b",
+  "en": "%p047What? That's...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.015",
+  "sig": "13f9ff22d6ee4c9d0a0a",
+  "en": "%p010Splendid! Then I'll gladly accept.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.016",
+  "sig": "4b2df202668690f2cba8",
+  "en": "%p010Shinsengumi! Open up! Official inspection!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.017",
+  "sig": "9de049a2aa52ea2c0b36",
+  "en": "%p256E-Eek!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.018",
+  "sig": "97956a9415b39373bfcd",
+  "en": "%p200What's going on?! What's all that noise?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.019",
+  "sig": "8e85b0c57cea674ff3c4",
+  "en": "%p200The Sh-Shinsengumi?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.020",
+  "sig": "0e46aa41bc67a6603f4c",
+  "en": "%p010We won't let you get away\nwith what you're planning!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.021",
+  "sig": "c50e1f252c29cdb79702",
+  "en": "%p012What rotten luck for you, getting caught by us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.022",
+  "sig": "54673ce36609c510cff9",
+  "en": "%p045Hey, are you all right?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.023",
+  "sig": "4c6a31a9dee3083498bc",
+  "en": "%p012It's just a cold.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.024",
+  "sig": "124240a5e66101b02fc9",
+  "en": "%p200D-Damn it! I'll take you on!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.025",
+  "sig": "7e6124a54c75266849bb",
+  "en": "%p027Damn the Shinsengumi!\nThey've got us. In that case...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.026",
+  "sig": "e94b95d24a7c73254a1f",
+  "en": "%p024No, Master Miyabe! Please, get away!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.027",
+  "sig": "85bda3d3750f5fdd5336",
+  "en": "%p027I'd disgrace the Miyabe name if I ran...\nno, the name of every imperial loyalist. You go.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.028",
+  "sig": "f8cf2cff4fe7ed983364",
+  "en": "%p024No, I'll stay and fight with you!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.029",
+  "sig": "3038d66f07662ca02f55",
+  "en": "%p027Suit yourself. Just don't get in my way.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.030",
+  "sig": "99dcb3f092bb293e70ba",
+  "en": "%p024Thank you, sir.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.031",
+  "sig": "39d278c112dc1db8d765",
+  "en": "%p011Kondo, sorry I'm late!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.032",
+  "sig": "c5a7317c333277e32194",
+  "en": "%p010Ah, Toshi. We've just about finished here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.033",
+  "sig": "3e0e30a1c55a7583c7e5",
+  "en": "%p045We really cut loose in here, didn't we?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.034",
+  "sig": "cceffbbc96fd699304ec",
+  "en": "%p011That ought to keep them quiet for a while.\nBy the way, I don't see Soji...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.035",
+  "sig": "e4f48c680e62076a3846",
+  "en": "%p045He collapsed during the fight.\nThey carried him out at once, but I'm worried.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.036",
+  "sig": "db4135ef65d2438c3649",
+  "en": "%p011So the last of the Choshu\nmen are holed up just ahead.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.037",
+  "sig": "f96b1985f29069279983",
+  "en": "%p010Yes. If we let them get away,\nthere's no telling what they'll do next.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.038",
+  "sig": "a1df5c2d1928c42f151c",
+  "en": "%p012Let's make short work of them and go home.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.039",
+  "sig": "5b59d0ef4d2fb53ca0a8",
+  "en": "%p011Stay sharp. There's nothing more\ndangerous than a cornered man.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.040",
+  "sig": "ff2cf7e6260d719e022d",
+  "en": "%p010All right, let's go!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.041",
+  "sig": "aaf56a93b25b767cfc48",
+  "en": "%p074The Shinsengumi, eh? I'll have to fight.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.042",
+  "sig": "59eb7c389d9d7c9771f0",
+  "en": "%p074So... this is the end.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.043",
+  "sig": "09e9bbff209d681702cd",
+  "en": "%p010Surrender quietly!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.044",
+  "sig": "1d6c876d2c3cd9665093",
+  "en": "%p074I refuse.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.045",
+  "sig": "b06cf186cb5f69951e09",
+  "en": "%p074Kondo, if you've devoted your life\nto your beliefs too, you'll understand.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.046",
+  "sig": "b9a82250c3b54eab1730",
+  "en": "%p010...You mean to commit seppuku?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.047",
+  "sig": "05d52ef78a19c0655b9b",
+  "en": "%p074I'm proud to have had you as my last opponent.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.048",
+  "sig": "480f0d47e26a18b8f8be",
+  "en": "%p010Shimada, have you settled in at\nthe Fushimi magistrate's office?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.049",
+  "sig": "774768b61fc76eff747d",
+  "en": "%p055Yes, sir. Are we finally going\nto fight Satsuma and Choshu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.050",
+  "sig": "73516e29ad55b6afdc08",
+  "en": "%p010We'd better be prepared for it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.051",
+  "sig": "4ee7be0e37c6d0909b79",
+  "en": "%p266Here he comes, Shinohara.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.052",
+  "sig": "bc0f529ab3a88739f43d",
+  "en": "%p066I'll pay you back in full, Kondo.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.053",
+  "sig": "71a25b1d799caff499e9",
+  "en": "%p055C-Commander! Damn it, who are you?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.054",
+  "sig": "7a290d41a4db2999ada0",
+  "en": "%p266Prepare to die!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.055",
+  "sig": "21312c7e3bd42123b7eb",
+  "en": "%p055Let's fall back for now!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.056",
+  "sig": "245ef6b92b4d0cfbc363",
+  "en": "%p066What a sorry sight for the commander\nof the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.057",
+  "sig": "e0d378a88f82e1415f76",
+  "en": "%p010Shinohara... Is that you?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.058",
+  "sig": "c8e36a47fe158f4370fd",
+  "en": "%p066I'll avenge Master Ito!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.059",
+  "sig": "6380f6ce9e3c63333c50",
+  "en": "%p066Damn it, that's as far as we go. Fall back!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.060",
+  "sig": "e1d6de86337196d75da0",
+  "en": "%p045Kondo!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.061",
+  "sig": "28d8971b85d3fe28c968",
+  "en": "%p010I'm all right. Go after them...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.062",
+  "sig": "2b1eac45740426c74a2f",
+  "en": "%p045Oh, right. Come on, men!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.063",
+  "sig": "de4aa426f044f84115c4",
+  "en": "%p010I let Ito's ghost get the better\nof me... I was careless.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.064",
+  "sig": "809d5720e246c865c10b",
+  "en": "%p011Kondo, where are you going?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.065",
+  "sig": "1febb9f277d5b3f71b79",
+  "en": "%p010Toshi, I'm going to surrender.\nI'll tell them myself why our cause is just.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.066",
+  "sig": "7cdd2159cd72282b0001",
+  "en": "%p011Don't. They won't listen to reason.\nYou'll be walking straight to your death.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.067",
+  "sig": "87f4e53066bfa9da01e1",
+  "en": "%p010I'm the commander of the Shinsengumi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.068",
+  "sig": "451aa50bf15f1078fdfd",
+  "en": "%p011Then I expect you to do your duty\nas commander to the very end.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.069",
+  "sig": "3f40b1d734c71b17fb27",
+  "en": "%p010You're behind the times. The days of cutting\ndown everyone in your way are over.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.070",
+  "sig": "c96455d303394c20b2c9",
+  "en": "%p011...You've changed.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.071",
+  "sig": "389ae4efd6163ce530af",
+  "en": "%p010I've made up my mind.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.072",
+  "sig": "bdbd309c615e119b347e",
+  "en": "%p011Then our dead will never know peace.\nI'll stop you by force if I have to.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.073",
+  "sig": "51d563a2486f327f571d",
+  "en": "%p010Then you leave me no choice.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.074",
+  "sig": "6f750eb2ab806723488a",
+  "en": "%p010This takes me back, Toshi. We used to spar\nlike this all the time at the Shieikan.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.075",
+  "sig": "2d9749b075b24d0f29ab",
+  "en": "%p010My convictions haven't changed since then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.076",
+  "sig": "c00b73e43799d69ab77a",
+  "en": "%p010That's my code as a samurai, the code\nof Kondo Isami. Please understand.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.077",
+  "sig": "4f2adda0bb48e5b8785f",
+  "en": "%p011Hmph. I refuse.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.078",
+  "sig": "6a6c3651d5108906c092",
+  "en": "%p010You're impossible...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.079",
+  "sig": "940ce4931e126b1fa0b5",
+  "en": "%p010Toshi, forgive me for being so selfish.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.080",
+  "sig": "c1180993a8fb5d804dc3",
+  "en": "%p011You haven't changed a bit after all.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.081",
+  "sig": "e653867d853d123e1386",
+  "en": "%p010Neither have you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.082",
+  "sig": "df6f7f15c6e02fd51494",
+  "en": "%p011I'm proud to have fought by your side.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.083",
+  "sig": "d33ef5b228373365a1f3",
+  "en": "%p010...I'm sorry.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.084",
+  "sig": "0e4fd1af2ad46c094f03",
+  "en": "%p221What's a Kotetsu?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1310.085",
+  "sig": "75bd3f6fd885d1e40bf4",
+  "en": "%p047Oh, well. Never mind.",
+  "status": "reviewed"
+ }
+]

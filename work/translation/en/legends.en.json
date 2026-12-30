@@ -1,0 +1,1058 @@
+[
+ {
+  "id": "E394CF0",
+  "sig": "d8616ecc6c03f6987b5f",
+  "en": "Choose a character.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D10",
+  "sig": "055e6c8f514e15421259",
+  "en": "Choose an option.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D30",
+  "sig": "a38973a00d83f1634d56",
+  "en": "Choose an event.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D50",
+  "sig": "d6e2cceb845b040519a3",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D68",
+  "sig": "ce8e853f847fb1fe59c7",
+  "en": "A Chance Meeting",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D70",
+  "sig": "fbe2ce37fcdde9c89a0f",
+  "en": "Satsuma-Choshu Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D80",
+  "sig": "65d00bf4e47421d8c379",
+  "en": "Escape from Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394D90",
+  "sig": "f9f706c2fa7c91607b65",
+  "en": "The Omiya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394DA0",
+  "sig": "15ba881c9a9e0eb26f17",
+  "en": "Sword of Loyalty",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394DB0",
+  "sig": "e0179855cd3ad59988b2",
+  "en": "Melee",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394DB8",
+  "sig": "068daac4b1a8433a83fd",
+  "en": "Guarding Katsu Kaishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394DC8",
+  "sig": "3c26ae8e8af1871579d7",
+  "en": "The Fencing Meet",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394DD8",
+  "sig": "43f89a13d3821cbbb870",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394DE8",
+  "sig": "a24bc3decec10cce2e9e",
+  "en": "Escape from Yoshidaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E00",
+  "sig": "36f6d61c484dea1d3fdb",
+  "en": "Burning the Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E18",
+  "sig": "417fa6038e49d142225f",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E28",
+  "sig": "9aeb6bfdfebddb51a7ca",
+  "en": "Uprising at Kozanji",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E38",
+  "sig": "8ddca24f7cb50a567830",
+  "en": "Battle of Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E48",
+  "sig": "d9ec241229dce886fb55",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E58",
+  "sig": "43044a2842873f64cf70",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E68",
+  "sig": "3e02a97f2521f787f6fe",
+  "en": "The Choshu Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E78",
+  "sig": "8d4bffb1a7ce92d9ba6b",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E88",
+  "sig": "e1483d18a98c1ee5c66e",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394E98",
+  "sig": "28b54313caaf4d6da7ca",
+  "en": "Secret Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394EA0",
+  "sig": "0ed8f9da3281e8891784",
+  "en": "Killing Sakuma Shozan",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394EB0",
+  "sig": "690920821ede85835aa9",
+  "en": "First Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394EC0",
+  "sig": "9437c16477ce6f8cf162",
+  "en": "Winds of Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394ED0",
+  "sig": "aa9587e9a426f27e8c38",
+  "en": "Pursuit on Mount Tenno",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394EE0",
+  "sig": "97129f346e375de92c7c",
+  "en": "Ambush",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394EE8",
+  "sig": "ec483d649c568df378b4",
+  "en": "Parting",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394EF0",
+  "sig": "aad1c66c104301bd42fe",
+  "en": "Burning Ambition",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F00",
+  "sig": "5a6052f46119bb8361e0",
+  "en": "A Breach of the Code",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F10",
+  "sig": "958d09a97ff2df742d5a",
+  "en": "Killing Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F20",
+  "sig": "3c6957967cf992a996dc",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F30",
+  "sig": "24453acbcf7ff6c8587a",
+  "en": "A Pledge of Sincerity",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F40",
+  "sig": "52002a944cb3b6c6d26e",
+  "en": "Capturing Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F50",
+  "sig": "d1e042a039f2492a9cd8",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F58",
+  "sig": "dd553ec50aeb83060d30",
+  "en": "Signs of a Storm",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F68",
+  "sig": "a061b788e85cbd6d452d",
+  "en": "The Great Bonfire",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F80",
+  "sig": "5059c34c90747b9a4af9",
+  "en": "Osaka Sumo Brawl",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394F98",
+  "sig": "fb505fc2b61f67402286",
+  "en": "Burning the Yamatoya",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394FA8",
+  "sig": "38ba3312c1d4c9750762",
+  "en": "Showdown",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394FB0",
+  "sig": "78db80c0ed7b1ee2645b",
+  "en": "Killing Kiyokawa Hachiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394FC0",
+  "sig": "b37176af63730d79b9b6",
+  "en": "Kyoto Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "E394FD0",
+  "sig": "05e6ef9e01298d7357ac",
+  "en": "Killing Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.005",
+  "sig": "91d971e8ecdf6e85e263",
+  "en": "Ikedaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.063",
+  "sig": "5d720760e30512e9a08c",
+  "en": "Deploy",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.071",
+  "sig": "652e6f4c786454df1e3e",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.072",
+  "sig": "3f64b71908aab54af30a",
+  "en": "Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "T963.073",
+  "sig": "ba13e4e92ed5effa9113",
+  "en": "Confirm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.005",
+  "sig": "91d971e8ecdf6e85e263",
+  "en": "Ikedaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.008",
+  "sig": "8cd1c7fe4c2fe4e467fa",
+  "en": "Unit|HP|STR|AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.013",
+  "sig": "b6c3b8ac6b003a264f9f",
+  "en": "Records",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.014",
+  "sig": "9cf441bb9b0db9146018",
+  "en": "Edit Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.015",
+  "sig": "4a1446ebc6e124cd48bb",
+  "en": "System",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.018",
+  "sig": "bb9012e24b1e97d89bc2",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.020",
+  "sig": "c280fdef4df21c27cd53",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.021",
+  "sig": "7266c294ad8f26d7429b",
+  "en": "Event 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.044",
+  "sig": "8cd1c7fe4c2fe4e467fa",
+  "en": "Unit|HP|STR|AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.068",
+  "sig": "5d720760e30512e9a08c",
+  "en": "Deploy",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.076",
+  "sig": "652e6f4c786454df1e3e",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.077",
+  "sig": "3f64b71908aab54af30a",
+  "en": "Target",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.078",
+  "sig": "ba13e4e92ed5effa9113",
+  "en": "Confirm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.084",
+  "sig": "b04e4e1bd26ccaf784b6",
+  "en": "Events",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.091",
+  "sig": "5dd73df7bc848ea60b85",
+  "en": "Event 1|Event 2|Event 3|Event 4|Event 5|Finale",
+  "status": "reviewed"
+ },
+ {
+  "id": "T981.101",
+  "sig": "840fdc76949dbcd2c02d",
+  "en": "New Game|Continue",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1147.000",
+  "sig": "7266c294ad8f26d7429b",
+  "en": "Event 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1147.001",
+  "sig": "353bbb566e03352b3f61",
+  "en": "Event 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1147.002",
+  "sig": "d07c88e18be72fb9404a",
+  "en": "Event 3",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1147.003",
+  "sig": "bb565ababe07b9cad873",
+  "en": "Event 4",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1147.004",
+  "sig": "f2c5c39a2b1c88c3f20f",
+  "en": "Event 5",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1147.005",
+  "sig": "466b8dfc70025b3b6a9f",
+  "en": "Finale",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.000",
+  "sig": "c280fdef4df21c27cd53",
+  "en": "The Ko-Chiba Trial",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.001",
+  "sig": "ad81970f69ba9f6a2ac6",
+  "en": "The Fencing Meet",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.002",
+  "sig": "47d7a411b5d4a2549c4b",
+  "en": "Burning the Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.003",
+  "sig": "d0294c159d68d87f6a29",
+  "en": "Burning the Yamatoya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.004",
+  "sig": "5975537bed02a92d1c74",
+  "en": "Escape from Yoshidaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.005",
+  "sig": "9e74634fe73491422b9d",
+  "en": "Escape from Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.006",
+  "sig": "3cbd47d41fdacf3882d7",
+  "en": "The Teradaya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.007",
+  "sig": "0285935ceab6fdbdf978",
+  "en": "The Omiya Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.008",
+  "sig": "35ab21d4e43d6589be9e",
+  "en": "The Kyohoji Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.009",
+  "sig": "3e8204e89af61d38f5ca",
+  "en": "The Great Bonfire",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.010",
+  "sig": "3d2f2e16a9dd09bd7966",
+  "en": "Osaka Sumo Brawl",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.011",
+  "sig": "abe0be077f006c5a2569",
+  "en": "The Ikedaya Raid",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.012",
+  "sig": "b91efecd6e81648ea692",
+  "en": "Killing Sakuma Shozan",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.013",
+  "sig": "7f75407cb6aef86b666a",
+  "en": "Killing Serizawa Kamo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.014",
+  "sig": "c4b8f13893fe931e10c8",
+  "en": "Killing Kiyokawa Hachiro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.015",
+  "sig": "7ede7351b07ff0c72b15",
+  "en": "Killing Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.016",
+  "sig": "21fbeeb55be3ccf90c3e",
+  "en": "Capturing Yamanami",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.017",
+  "sig": "0f5f55e48394ef4f4fcd",
+  "en": "Guarding Katsu Kaishu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.018",
+  "sig": "d09a3ce754bf87996dce",
+  "en": "The Choshu Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.019",
+  "sig": "ca4aa9bb905c6ccb49d7",
+  "en": "Satsuma-Choshu Alliance",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.020",
+  "sig": "12a44deb352cc3ee7692",
+  "en": "Showdown",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.021",
+  "sig": "c39f4b41f6339ae78a6e",
+  "en": "Afterglow",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.022",
+  "sig": "bd555db8051a0f10624b",
+  "en": "A Chance Meeting",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.023",
+  "sig": "15253109df9b3ab1958e",
+  "en": "Melee",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.024",
+  "sig": "ffeb76041d130681cc9e",
+  "en": "Secret Talks",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.025",
+  "sig": "81183e31132eb3fd2184",
+  "en": "Ambush",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.026",
+  "sig": "0a942686b031167b0b33",
+  "en": "Parting",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.027",
+  "sig": "ffb08333f45c7f138ac7",
+  "en": "Winds of Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.028",
+  "sig": "eada38d36b02bd4c9d05",
+  "en": "Burning Ambition",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.029",
+  "sig": "dbf15bd62510f8ce66a5",
+  "en": "A Pledge of Sincerity",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.030",
+  "sig": "2212515bcf802f9e5451",
+  "en": "Signs of a Storm",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.031",
+  "sig": "e28c9f9f6486a4538fb8",
+  "en": "A Breach of the Code",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.032",
+  "sig": "50f62c5dc85f7a9ab642",
+  "en": "Sword of Loyalty",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.033",
+  "sig": "29ee4b8b313c2388ca62",
+  "en": "Kyoto Mimawarigumi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.034",
+  "sig": "93df151553d0353a3652",
+  "en": "Second Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.035",
+  "sig": "82b98add6939014b7922",
+  "en": "Forbidden Gates Incident",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.036",
+  "sig": "615d8591084a8528c7a0",
+  "en": "Battle of Toba-Fushimi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.037",
+  "sig": "e315bfa65046ac90f7fe",
+  "en": "Assault on Hakodate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.038",
+  "sig": "2fc8892714334a01989a",
+  "en": "Battle of Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.039",
+  "sig": "4d590e66589c25374bdf",
+  "en": "Pursuit on Mount Tenno",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.040",
+  "sig": "01bdbc2dfdeae51b39d3",
+  "en": "Uprising at Kozanji",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1148.041",
+  "sig": "b2becd62c9233ed040e6",
+  "en": "First Choshu Campaign",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.000",
+  "sig": "91d971e8ecdf6e85e263",
+  "en": "Ikedaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.001",
+  "sig": "47db2e49c2114a32f567",
+  "en": "Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.002",
+  "sig": "329b678fc439d6d28d2f",
+  "en": "Yoshidaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.003",
+  "sig": "0ae4a79bea6398960e13",
+  "en": "Omiya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.004",
+  "sig": "53228309e8ee5ac0a409",
+  "en": "Outside Komatsu's House",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.005",
+  "sig": "0ac50513b11cb742394a",
+  "en": "Kiyamachi Street",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.006",
+  "sig": "e160f17c8a78bb9f0233",
+  "en": "Teramachi Street",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.007",
+  "sig": "108f1a0e028d641ca593",
+  "en": "Hamaguri Gate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.008",
+  "sig": "f5e4b25dc2ff4ad30224",
+  "en": "Fushimi Magistrate's Office",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.009",
+  "sig": "f7443a143b00cafc1412",
+  "en": "City Streets",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.010",
+  "sig": "cd5ca1ba1d75a0fedd09",
+  "en": "Fushimi Streets",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.011",
+  "sig": "741340af11ded10e4855",
+  "en": "Mount Tenno",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.012",
+  "sig": "5a54ef0511c42ea8237f",
+  "en": "Mountain Hideout",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.013",
+  "sig": "8a54b6a2e23534152ddf",
+  "en": "Yagi Residence",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.014",
+  "sig": "a07cf3643a94ddd9590a",
+  "en": "Mountain Path",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.015",
+  "sig": "5793b93151cd9f1005c1",
+  "en": "Kondo Isami's Home",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.016",
+  "sig": "bd9863268eed4b6fa847",
+  "en": "Outside the Yamatoya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.017",
+  "sig": "ae98be2bb5917ce84b15",
+  "en": "Ishibe Post Town",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.018",
+  "sig": "4734973ccd2d6eea6df7",
+  "en": "Ko-Chiba Dojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.019",
+  "sig": "b4389d9d7f0b98cf7fd9",
+  "en": "Katsu Kaishu's House",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.020",
+  "sig": "a2ac5a103c4921e5b163",
+  "en": "Tosa Residence",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.021",
+  "sig": "7a2abf20308a7e07633b",
+  "en": "Akabane Bridge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.022",
+  "sig": "ec6160f36f4d4ec198fa",
+  "en": "Honjo Post Town",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.023",
+  "sig": "3f129ad7dc3d3e5b3423",
+  "en": "Nagareyama",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.024",
+  "sig": "0784678da12314f20ec6",
+  "en": "British Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.025",
+  "sig": "79d6872f785e24cd8efa",
+  "en": "Outskirts",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.026",
+  "sig": "06129123054cdf8ca9e6",
+  "en": "Kyohoji Temple",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.027",
+  "sig": "7eee2d0087775310f3cf",
+  "en": "Mitajiri Harbor",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.028",
+  "sig": "9efaf9d641353f33732a",
+  "en": "Aka Village",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.029",
+  "sig": "a7c3b7d0098f56e4a787",
+  "en": "Tanoura",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.030",
+  "sig": "8f388bd264b306d6c6b4",
+  "en": "Outside a Samurai Estate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.031",
+  "sig": "c262b1eeabb4d84fb124",
+  "en": "Ippongi Checkpoint",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.032",
+  "sig": "ee2689363afab1ac4e61",
+  "en": "Tenmaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.033",
+  "sig": "dd279f9570a9b7625e0f",
+  "en": "Outside Takatsukasa Manor",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.034",
+  "sig": "cea55468d16137937a4e",
+  "en": "Takeda Road",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.035",
+  "sig": "f45cd459467fba7bde36",
+  "en": "Shijo Bridge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.036",
+  "sig": "44c48969a523463c43fb",
+  "en": "Ogakiya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.037",
+  "sig": "a3a4e726c3995d67d076",
+  "en": "Masuya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.038",
+  "sig": "d64ff77635ccf6c68e59",
+  "en": "Harimaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.039",
+  "sig": "b64eb4e5759003ce53ea",
+  "en": "Shijo Footbridge",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.040",
+  "sig": "2898f281a5b6e03ec6a5",
+  "en": "Aburanokoji",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.041",
+  "sig": "442f0146f2ee68a60a11",
+  "en": "Satsuma Residence",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.042",
+  "sig": "ecc4ef8e8370292bd515",
+  "en": "Dotonbori Restaurant",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.043",
+  "sig": "e5f52702d80ed5869901",
+  "en": "Ishikuraya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.044",
+  "sig": "c7ccb377073f70112776",
+  "en": "Okotsu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.045",
+  "sig": "16c3b1690473bd8dce0a",
+  "en": "Nomizu Pass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.046",
+  "sig": "383986dab14173e3c3f2",
+  "en": "Bishamondo West Approach",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.047",
+  "sig": "40fd74b342dadac6103e",
+  "en": "Bonari Pass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.048",
+  "sig": "848bd2a1781512971c3c",
+  "en": "Futamataguchi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.049",
+  "sig": "b2e81e6dcb7a2c56d68b",
+  "en": "Outside Kyoto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.050",
+  "sig": "f573fe0e52ff577ae831",
+  "en": "Shimabara",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.051",
+  "sig": "d837589ac17e6657841a",
+  "en": "Mountain Temple",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.052",
+  "sig": "52f8ec14ef76b1437f8b",
+  "en": "Pleasure Quarter",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.053",
+  "sig": "c7a89a0b195e9de4acdf",
+  "en": "Sanjo Riverbank",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.054",
+  "sig": "270b16a6008c1bded6c1",
+  "en": "Palace Grounds",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.055",
+  "sig": "b232284e7475a0bf2cf2",
+  "en": "Shrine",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.056",
+  "sig": "9e26d4ac9a9ffc6a1b7e",
+  "en": "Inn",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.057",
+  "sig": "c9d1f31b621aa0c31b72",
+  "en": "Merchant's House",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.058",
+  "sig": "2c1d9767cd297ae1af22",
+  "en": "Dojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.059",
+  "sig": "af71ffb942c8514b4a8f",
+  "en": "Mountain Pass",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.060",
+  "sig": "a86bda93bc9492db715e",
+  "en": "Samurai Estate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1159.061",
+  "sig": "7cfa18822d07ab9acb0e",
+  "en": "Dueling Grounds",
+  "status": "reviewed"
+ }
+]

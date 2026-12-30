@@ -1,0 +1,416 @@
+[
+ {
+  "id": "T1383.007",
+  "sig": "37af78887d6f6b04c526",
+  "en": "Defeat!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1384.007",
+  "sig": "1894e7f29e365e0074d4",
+  "en": "Repel!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1385.007",
+  "sig": "dfde720fa68e1fc4c7c9",
+  "en": "Capture!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1388.007",
+  "sig": "ad4aaf68adf4cabf8330",
+  "en": "Win!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1389.007",
+  "sig": "74c4d471fd6f463ad9fa",
+  "en": "Purge!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1390.007",
+  "sig": "01f253049b51ea7901dd",
+  "en": "Divine Justice!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1391.007",
+  "sig": "e76d7c5ab6cb4bddd506",
+  "en": "Slay!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1392.008",
+  "sig": "52d597d8633be5099aa1",
+  "en": "Wear robes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1392.009",
+  "sig": "138063f3f9e6db33d6d6",
+  "en": "A gift from Tsuyukusa",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1392.010",
+  "sig": "103f2dba2487ca6c01c4",
+  "en": "Robes",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1393.008",
+  "sig": "c2c44643a3d102a23168",
+  "en": "Wear suit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1393.009",
+  "sig": "138063f3f9e6db33d6d6",
+  "en": "A gift from Tsuyukusa",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1393.010",
+  "sig": "3bf826a18cb994e7b659",
+  "en": "Suit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1394.000",
+  "sig": "2d3b1d6b6578c537d4c9",
+  "en": "Alert!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1394.001",
+  "sig": "9c0c5c0f2449cd8eb9ae",
+  "en": "Special Mission Alert!",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1394.002",
+  "sig": "a3fd471a4fb12db25acd",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1394.003",
+  "sig": "5c0f520a0bc76ac15005",
+  "en": "Special",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1397.000",
+  "sig": "74d2b089573ffeeea54e",
+  "en": "Tenmaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1398.000",
+  "sig": "c2fca950e7e3186ea2ac",
+  "en": "Ishikuraya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1399.000",
+  "sig": "a8355a9a7a39deca862f",
+  "en": "Harimaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1400.000",
+  "sig": "62a27418421cbc17d64e",
+  "en": "Teradaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1401.000",
+  "sig": "0fb33c5be9c0b71298c8",
+  "en": "Katsu Estate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1402.000",
+  "sig": "bf6c2c8c10a2529b645b",
+  "en": "Ikedaya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1403.000",
+  "sig": "f97ba7deb660f43fd17b",
+  "en": "Outside Takatsukasa",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1404.000",
+  "sig": "e85692a869d07f97eb16",
+  "en": "Komatsu Manor",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1405.000",
+  "sig": "6f2176d4791efe2c1910",
+  "en": "Hamaguri Gate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1406.000",
+  "sig": "92befe8bd29a1385f9e4",
+  "en": "Ko-Chiba Dojo",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1407.000",
+  "sig": "d6e587dc988f27db01a7",
+  "en": "Omiya",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1408.000",
+  "sig": "c970cc490214efb464a0",
+  "en": "Outside British Legation",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1409.000",
+  "sig": "1df15003d3176eb37675",
+  "en": "Kyohoji",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1410.000",
+  "sig": "e9c45986f5cb12d727e7",
+  "en": "Later",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1411.000",
+  "sig": "509ddaa59cbb751bc40f",
+  "en": "Hours Later",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.003",
+  "sig": "dca591a35e56427e2c85",
+  "en": "Ueda Umanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.004",
+  "sig": "c297949b16a2b36a22c2",
+  "en": "Fujiura Tetsugoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.005",
+  "sig": "e7f6e01ede6d2152898c",
+  "en": "Hoshino Kikunosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.006",
+  "sig": "92d4dd9ec340aac36d82",
+  "en": "Katsura Kogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.007",
+  "sig": "3173dbee72389953da6f",
+  "en": "Oka Sanjuro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.008",
+  "sig": "273992d23a6c834a2ef1",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.009",
+  "sig": "f79e234c7e1bd4462870",
+  "en": "Takataki Chiyonosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.010",
+  "sig": "453aae5e9eb9d3de0549",
+  "en": "Aozasa Katsukichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1412.012",
+  "sig": "ed98254c85aa307924f0",
+  "en": "Round 1",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.003",
+  "sig": "dca591a35e56427e2c85",
+  "en": "Ueda Umanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.004",
+  "sig": "c297949b16a2b36a22c2",
+  "en": "Fujiura Tetsugoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.005",
+  "sig": "e7f6e01ede6d2152898c",
+  "en": "Hoshino Kikunosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.006",
+  "sig": "92d4dd9ec340aac36d82",
+  "en": "Katsura Kogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.007",
+  "sig": "3173dbee72389953da6f",
+  "en": "Oka Sanjuro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.008",
+  "sig": "273992d23a6c834a2ef1",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.009",
+  "sig": "f79e234c7e1bd4462870",
+  "en": "Takataki Chiyonosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.010",
+  "sig": "453aae5e9eb9d3de0549",
+  "en": "Aozasa Katsukichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1413.012",
+  "sig": "56ea800d2dcd1133854c",
+  "en": "Round 2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.003",
+  "sig": "dca591a35e56427e2c85",
+  "en": "Ueda Umanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.004",
+  "sig": "c297949b16a2b36a22c2",
+  "en": "Fujiura Tetsugoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.005",
+  "sig": "e7f6e01ede6d2152898c",
+  "en": "Hoshino Kikunosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.006",
+  "sig": "92d4dd9ec340aac36d82",
+  "en": "Katsura Kogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.007",
+  "sig": "3173dbee72389953da6f",
+  "en": "Oka Sanjuro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.008",
+  "sig": "273992d23a6c834a2ef1",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.009",
+  "sig": "f79e234c7e1bd4462870",
+  "en": "Takataki Chiyonosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.010",
+  "sig": "453aae5e9eb9d3de0549",
+  "en": "Aozasa Katsukichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1414.012",
+  "sig": "33f489bb3891921d9989",
+  "en": "Final",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.003",
+  "sig": "dca591a35e56427e2c85",
+  "en": "Ueda Umanosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.004",
+  "sig": "c297949b16a2b36a22c2",
+  "en": "Fujiura Tetsugoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.005",
+  "sig": "e7f6e01ede6d2152898c",
+  "en": "Hoshino Kikunosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.006",
+  "sig": "92d4dd9ec340aac36d82",
+  "en": "Katsura Kogoro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.007",
+  "sig": "3173dbee72389953da6f",
+  "en": "Oka Sanjuro",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.008",
+  "sig": "273992d23a6c834a2ef1",
+  "en": "Sakamoto Ryoma",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.009",
+  "sig": "f79e234c7e1bd4462870",
+  "en": "Takataki Chiyonosuke",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.010",
+  "sig": "453aae5e9eb9d3de0549",
+  "en": "Aozasa Katsukichi",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1415.012",
+  "sig": "2a2e0cfb85c3160069f3",
+  "en": "Champion",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1416.000",
+  "sig": "7e3431f56db27f3a102b",
+  "en": "Yoshidaya",
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,350 @@
+[
+ {
+  "id": "E374CC0",
+  "sig": "1d87ea64dae0f5c3aece",
+  "en": "Basics",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374CF0",
+  "sig": "3561a16a4a1e4540c29f",
+  "en": "Lock On",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374D20",
+  "sig": "1e8d686c734fdebf3d9a",
+  "en": "Attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374D50",
+  "sig": "824fa3619809d3582403",
+  "en": "Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374D80",
+  "sig": "f597d04c2891cc04790b",
+  "en": "Openings",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374DB0",
+  "sig": "1dfbd890cda01d0ad98f",
+  "en": "Guard Break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374DE0",
+  "sig": "77d4c71a5199f725def0",
+  "en": "Recovery",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374E10",
+  "sig": "4ac7746f6472512982e6",
+  "en": "Get Up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374E40",
+  "sig": "9c2d1cd9c740c3aed760",
+  "en": "Blade Clash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374E70",
+  "sig": "cc2ab6385cc4b281b95b",
+  "en": "Spear Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374EA0",
+  "sig": "fcc284f1aab91bfd08c6",
+  "en": "Formations",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374ED0",
+  "sig": "bdf8b56f820e7f27e16d",
+  "en": "Rescue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374F00",
+  "sig": "eb9e8ebbc38457780a31",
+  "en": "Team Moves",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374F30",
+  "sig": "c1f540f8cb745f2ed32f",
+  "en": "Spears",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374F60",
+  "sig": "b6f3ea4504a209c88aed",
+  "en": "Rifles",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374F90",
+  "sig": "151745cfd85e5661a48e",
+  "en": "Troops",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374FC0",
+  "sig": "9eaebd5b1a0a08684bba",
+  "en": "Rules",
+  "status": "reviewed"
+ },
+ {
+  "id": "E374FF0",
+  "sig": "d874fa3c35a2779efe00",
+  "en": "Abort",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398108",
+  "sig": "9c7181f8afdee28db412",
+  "en": "Draw",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398110",
+  "sig": "8bfebb45fb34c1b68761",
+  "en": "Sheathe",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398118",
+  "sig": "2c931829ec1b977f9e75",
+  "en": "Switch forms",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398120",
+  "sig": "2ed313fbd9100dca2fad",
+  "en": "Change target",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398130",
+  "sig": "0ac8331c49ecbb99ffe8",
+  "en": "Break away",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398138",
+  "sig": "1e8d686c734fdebf3d9a",
+  "en": "Attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398140",
+  "sig": "7fd431dd6861d7db1b9c",
+  "en": "Draw strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398150",
+  "sig": "824fa3619809d3582403",
+  "en": "Parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398158",
+  "sig": "2fb4cadbed41390f4ff6",
+  "en": "Riposte",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398168",
+  "sig": "f597d04c2891cc04790b",
+  "en": "Opening move",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398170",
+  "sig": "a265ff9a6b0505b7e081",
+  "en": "Open strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398180",
+  "sig": "1dfbd890cda01d0ad98f",
+  "en": "Guard break",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398188",
+  "sig": "5d37657bc528183d24a2",
+  "en": "Break strike",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398198",
+  "sig": "77d4c71a5199f725def0",
+  "en": "Recover",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3981A8",
+  "sig": "4ac7746f6472512982e6",
+  "en": "Get up",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3981B8",
+  "sig": "28855f40ad29d1a4430c",
+  "en": "Rising attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3981C8",
+  "sig": "9c2d1cd9c740c3aed760",
+  "en": "Blade clash",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3981D8",
+  "sig": "cc2ab6385cc4b281b95b",
+  "en": "Spear parry",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3981E0",
+  "sig": "ba9c0377d5a6c98a31ce",
+  "en": "Spear riposte",
+  "status": "reviewed"
+ },
+ {
+  "id": "E3981F0",
+  "sig": "7e4bf6c3f24f312e6a51",
+  "en": "Switch ranks",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398200",
+  "sig": "1021ec612b78f9eafeba",
+  "en": "Disband",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398210",
+  "sig": "bdf8b56f820e7f27e16d",
+  "en": "Rescue",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398220",
+  "sig": "eb9e8ebbc38457780a31",
+  "en": "Team move",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398228",
+  "sig": "c78410097e3bfea45edf",
+  "en": "Spear attack",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398230",
+  "sig": "df1f594b297c7f98379a",
+  "en": "Drop spear",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398238",
+  "sig": "529e8896acafbe18acad",
+  "en": "Shoot",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398240",
+  "sig": "17ace9ffc810c3c897b0",
+  "en": "Reload",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398248",
+  "sig": "dd6464c0505cdb26ac54",
+  "en": "Drop rifle",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398258",
+  "sig": "ea89eb54bf7fb34babeb",
+  "en": "Hit troops",
+  "status": "reviewed"
+ },
+ {
+  "id": "E398268",
+  "sig": "6364708fe4b2219b17da",
+  "en": "Event",
+  "status": "reviewed"
+ },
+ {
+  "id": "T984.013",
+  "sig": "b1c3da688238efd5173a",
+  "en": "Lessons|Practice|Explain",
+  "status": "reviewed"
+ },
+ {
+  "id": "T984.019",
+  "sig": "583dd796313c42f73170",
+  "en": "Overview",
+  "status": "reviewed"
+ },
+ {
+  "id": "T984.024",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.012",
+  "sig": "3de72a4a564b2c673a96",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.014",
+  "sig": "334e1155856bc550aea8",
+  "en": "Training",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.015",
+  "sig": "0acdd1099bf0292809bf",
+  "en": "Confirm to hear the lesson.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.016",
+  "sig": "77a803c681331d81b6ec",
+  "en": "Learn this skill with an instructor.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.017",
+  "sig": "e497191d159b5ecbe899",
+  "en": "Practice this skill freely.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.018",
+  "sig": "1464996ef06b40daba83",
+  "en": "Select a topic to read about it.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T997.019",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ }
+]

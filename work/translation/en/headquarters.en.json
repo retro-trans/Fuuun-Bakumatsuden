@@ -1,0 +1,650 @@
+[
+ {
+  "id": "E36D6B0",
+  "sig": "ae2cf40f86f744c13030",
+  "en": "Equip or change items.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36D730",
+  "sig": "96f65b3a78e1a1140998",
+  "en": "View allies who can join you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36D7B0",
+  "sig": "7a8a1d53e3ae60ec5eb1",
+  "en": "Pick gear to equip. Square shows info.",
+  "status": "reviewed"
+ },
+ {
+  "id": "E36D830",
+  "sig": "abddfa03815cc6107b3f",
+  "en": "Ally details.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.001",
+  "sig": "ea8a145d3dbf51fdee38",
+  "en": "AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.002",
+  "sig": "111ae47929b6b5bc2d2d",
+  "en": "HP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.004",
+  "sig": "04b178a7cc7427ec75c0",
+  "en": "STR",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.007",
+  "sig": "ef604ab25e048ffd5f5f",
+  "en": "Fame",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.008",
+  "sig": "b6c3b8ac6b003a264f9f",
+  "en": "Archives",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.009",
+  "sig": "9cf441bb9b0db9146018",
+  "en": "Edit Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.010",
+  "sig": "4a1446ebc6e124cd48bb",
+  "en": "System",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.011",
+  "sig": "6c78ade6af51dce8abe9",
+  "en": "Rest",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.012",
+  "sig": "d7e38cd2d362506c2505",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T976.013",
+  "sig": "d2f4a2c55643119d753c",
+  "en": "Status",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.001",
+  "sig": "ea8a145d3dbf51fdee38",
+  "en": "AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.002",
+  "sig": "111ae47929b6b5bc2d2d",
+  "en": "HP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.004",
+  "sig": "04b178a7cc7427ec75c0",
+  "en": "STR",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.007",
+  "sig": "ef604ab25e048ffd5f5f",
+  "en": "Fame",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.008",
+  "sig": "b6c3b8ac6b003a264f9f",
+  "en": "Archives",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.009",
+  "sig": "9cf441bb9b0db9146018",
+  "en": "Edit Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.010",
+  "sig": "58c752eb14df0cb99941",
+  "en": "Exit",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.011",
+  "sig": "6c78ade6af51dce8abe9",
+  "en": "Rest",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.012",
+  "sig": "d7e38cd2d362506c2505",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T1061.013",
+  "sig": "d2f4a2c55643119d753c",
+  "en": "Status",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.031",
+  "sig": "04b178a7cc7427ec75c0",
+  "en": "STR",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.032",
+  "sig": "111ae47929b6b5bc2d2d",
+  "en": "HP",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.033",
+  "sig": "ea8a145d3dbf51fdee38",
+  "en": "AGI",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.035",
+  "sig": "9324a9b6293d0a4463d1",
+  "en": "1|2|/2",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.039",
+  "sig": "752b8150a535142d43c8",
+  "en": "Inventory",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.041",
+  "sig": "82e4dc652ce1be2bd190",
+  "en": "Effect",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.051",
+  "sig": "23c11e56cc620c463115",
+  "en": "Unit|Fame|HP|Style|STR|AGI|Bond|Defeated|Rk|Violations",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.062",
+  "sig": "23c11e56cc620c463115",
+  "en": "Unit|Fame|HP|Style|STR|AGI|Bond|Defeated|Rk|Violations",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.067",
+  "sig": "23c11e56cc620c463115",
+  "en": "Unit|Fame|HP|Style|STR|AGI|Bond|Defeated|Rk|Violations",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.073",
+  "sig": "1f585ea384a05b55790d",
+  "en": "Equipment",
+  "status": "reviewed"
+ },
+ {
+  "id": "T980.074",
+  "sig": "2a41b14534306aafa4c9",
+  "en": "Allies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.004",
+  "sig": "4ed6fccd6d787041110f",
+  "en": "Locked",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.012",
+  "sig": "d9a713b0dc4ee17ed70e",
+  "en": "A|K|S|T|N|H|M|Y|W|Etc.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.017",
+  "sig": "7f676452968e5bb8cce2",
+  "en": "Found",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.039",
+  "sig": "a8aa953635dd97be966a",
+  "en": "Profiles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.040",
+  "sig": "62b59fe7e60d54fe9def",
+  "en": "Timeline",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.041",
+  "sig": "a8aa953635dd97be966a",
+  "en": "Profiles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.042",
+  "sig": "a8aa953635dd97be966a",
+  "en": "Profiles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.043",
+  "sig": "a8aa953635dd97be966a",
+  "en": "Profiles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.044",
+  "sig": "f664c27441cf35ce905f",
+  "en": "Movies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.052",
+  "sig": "902aa11f22cc4ee4e4f0",
+  "en": "Restoration",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.053",
+  "sig": "6fce230ac33954e17b8e",
+  "en": "Year|Era|Mo|Event",
+  "status": "reviewed"
+ },
+ {
+  "id": "T983.054",
+  "sig": "37a2f1b343233a549afb",
+  "en": "Shogunate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.012",
+  "sig": "8634c741c370d0e706d2",
+  "en": "Base",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.013",
+  "sig": "dcd211d37b42f0dbc0a0",
+  "en": "HQ",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.014",
+  "sig": "1674a2179def4bd7a6e7",
+  "en": "Estate",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.015",
+  "sig": "ce997ca689ca5423865b",
+  "en": "View detailed stats, equip items",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.016",
+  "sig": "9f06d36a6f51d076a950",
+  "en": "Edit your forms or switch between them.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.017",
+  "sig": "9c937305af51fcec5262",
+  "en": "You can also review the skills you know.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.018",
+  "sig": "f0972f0dab4c8f04737b",
+  "en": "Take on a mission. Each mission takes one day.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.019",
+  "sig": "61304e34e2fe8e399a50",
+  "en": "or change your settings.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.020",
+  "sig": "820142426f37a7b0d1ca",
+  "en": "View profiles and the timeline",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.021",
+  "sig": "2d95580865448ed0928c",
+  "en": "or replay movies you've seen.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.022",
+  "sig": "91d3772ddcc0d0b37d84",
+  "en": "Rest to recover HP. Resting takes one day.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.023",
+  "sig": "aa9999eefc292e372e4a",
+  "en": "Save or load your game",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.024",
+  "sig": "6ed747feff7d05415819",
+  "en": "or check on your allies.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.025",
+  "sig": "3de72a4a564b2c673a96",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.042",
+  "sig": "6bbfe492e908f4683f3d",
+  "en": "Status",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.043",
+  "sig": "43fff2cc3e78344e4bd9",
+  "en": "Equipment",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.044",
+  "sig": "a508317049eb9dbd2fbc",
+  "en": "Allies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.046",
+  "sig": "a788dd8a1a3e08579ade",
+  "en": "Rotate|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.047",
+  "sig": "21036a7f45585bee92fe",
+  "en": "Info|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.048",
+  "sig": "a90337c557eb2f53bfd9",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.049",
+  "sig": "88cdd6594f8f76a0cd58",
+  "en": "Rotate|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.064",
+  "sig": "fcef1347b9f3000f7e41",
+  "en": "Edit Arts",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.065",
+  "sig": "2ee6c50e39afe5b33aa4",
+  "en": "Draw Skills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.066",
+  "sig": "06cba4d98176d7d7c759",
+  "en": "Forms",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.067",
+  "sig": "648fcbf05bfac01885fe",
+  "en": "Skills",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.068",
+  "sig": "87bb6e8ff5af8789131a",
+  "en": "Auto",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.069",
+  "sig": "33c02ab24cccd6dfa556",
+  "en": "Combos",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.074",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.075",
+  "sig": "d8433e9eb1c0f1b9e3a6",
+  "en": "Rotate|Test|Demo|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.076",
+  "sig": "e81fc18862b7d3d76feb",
+  "en": "Rotate|End Test|Reset",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.077",
+  "sig": "42f47b6836b36186c72d",
+  "en": "Demo|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.078",
+  "sig": "5bb82f0e23d50f07630b",
+  "en": "Rotate|Test|Demo|OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.108",
+  "sig": "3da1ce3932f98b9eb597",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.110",
+  "sig": "3a2266c6ca23b5cd3535",
+  "en": "Mission",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.114",
+  "sig": "632f0bbf01f395e3c96b",
+  "en": "Missions",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.119",
+  "sig": "91bad9658f2d5221990a",
+  "en": "Allies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.120",
+  "sig": "149f75f9f53a18341c16",
+  "en": "Choose a mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.121",
+  "sig": "097ddb90dd221085bade",
+  "en": "Briefing",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.122",
+  "sig": "22c1f23efaa4970c9776",
+  "en": "Bringing an ally costs Fame equal to their rank.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.123",
+  "sig": "2439a3e249c001448670",
+  "en": "Choose Confirm to accept this mission.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.124",
+  "sig": "0de56efb136b8644caa8",
+  "en": "Choose allies to join you.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.125",
+  "sig": "60fec4baa54d01d98070",
+  "en": "Mission details.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.127",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.128",
+  "sig": "a90337c557eb2f53bfd9",
+  "en": "OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.141",
+  "sig": "0b3d6dfd5e658a66145c",
+  "en": "Archives",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.142",
+  "sig": "77cbd9df1cc085fbde5f",
+  "en": "Timeline",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.143",
+  "sig": "b6a6d4d86f96280cf773",
+  "en": "Profiles",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.144",
+  "sig": "cb4f2ac12102f8aba6c3",
+  "en": "Movies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.146",
+  "sig": "ed0cdf52ed1a8556afaf",
+  "en": "Choose a person to view their profile.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.147",
+  "sig": "39307403b521819335b4",
+  "en": "period.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.148",
+  "sig": "f31f376676ffe5813c52",
+  "en": "Explore key events of the Bakumatsu on the timeline.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.149",
+  "sig": "56b12b31c53e5485817c",
+  "en": "Replay movies you've seen in the game.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.150",
+  "sig": "e9783e1cfd238b11ca94",
+  "en": "View profiles of prominent figures from the Bakumatsu",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.151",
+  "sig": "329632e643208ebdf0a7",
+  "en": "marked Locked cannot be played.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.152",
+  "sig": "7be6b516e22c885a4285",
+  "en": "Choose an event to see a summary.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.153",
+  "sig": "84869d0ba0af8c424738",
+  "en": "Choose a movie to watch. Movies",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.154",
+  "sig": "2f7deb71955962544d91",
+  "en": "Key events of the Bakumatsu appear here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.156",
+  "sig": "dac1548d7de4fc79fdc3",
+  "en": "Toggle Info|Rotate|OK",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.157",
+  "sig": "7869e353096923e1741d",
+  "en": "Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.158",
+  "sig": "2cf5a18cee712a82a89a",
+  "en": "OK|Back",
+  "status": "reviewed"
+ },
+ {
+  "id": "T964.159",
+  "sig": "a7db360e71acb42a786e",
+  "en": "Switch Model",
+  "status": "reviewed"
+ }
+]

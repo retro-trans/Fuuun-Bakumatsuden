@@ -1,0 +1,344 @@
+[
+ {
+  "id": "D1309.000",
+  "sig": "debe87c9120547ee3957",
+  "en": "%p090Who are you? Such insolence!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.001",
+  "sig": "84c633d6c91755f2dbbd",
+  "en": "%p090Aah!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.002",
+  "sig": "35dad588bd324305cc93",
+  "en": "%p090Help! Is anyone there?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.003",
+  "sig": "cda51787801a698503f1",
+  "en": "%p090What are you doing?! What took you so long?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.004",
+  "sig": "4099737f4fb3e1c6bf96",
+  "en": "%p005What's the matter? You look pale.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.005",
+  "sig": "e95cef2edec8376002eb",
+  "en": "%p009I've just cut down a dog.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.006",
+  "sig": "58447aab714e930ba2d7",
+  "en": "%p005Oh? To Gensai the Manslayer, even\nSakuma Shozan is no more than a dog?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.007",
+  "sig": "ec8be2667eb434929260",
+  "en": "%p009How did you know?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.008",
+  "sig": "ffd04c47eed057fe91a1",
+  "en": "%p005I know everything.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.009",
+  "sig": "ceba98c58e7dccd6cbbb",
+  "en": "%p005Well? How did it feel\nto kill the shogunate's dog?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.010",
+  "sig": "0a5cbe3bea99e75f5d25",
+  "en": "%p009I was chilled to the bone.\nAfter tonight I'm done being a Manslayer.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.011",
+  "sig": "30de503bfb15ae41d70c",
+  "en": "%p005Yes, I think that's for the best.\nLife is precious.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.012",
+  "sig": "0b83f272f82e2f35bb4d",
+  "en": "%p009Yes...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.013",
+  "sig": "0b91f93137a06965c976",
+  "en": "%p064At last, the Imperial Palace.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.014",
+  "sig": "d2ff9157121d98aca9f4",
+  "en": "%p021Yes, my lord. But tread carefully.\nIt won't be so easy from here on.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.015",
+  "sig": "d5f11158e0e95c85996c",
+  "en": "%p064There's no need to worry.\nWe have Gensai with us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.016",
+  "sig": "24929014eb8cce989bc3",
+  "en": "%p021We're counting on you, Kawakami.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.017",
+  "sig": "83248fbba523c65056cd",
+  "en": "%p009If my sword can be of service...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.018",
+  "sig": "5e3d4cc657a5ab00b9ca",
+  "en": "%p064Gensai, Matabei, I know I can count on you both.\nLet's storm the palace in one rush!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.019",
+  "sig": "e4c8d2e75075eb288bec",
+  "en": "%p021Yes, my lord!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.020",
+  "sig": "39a8c1760c166e53743f",
+  "en": "%p021Damn, this is bad!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.021",
+  "sig": "4a2583c6fcdcf35008d5",
+  "en": "%p021Damn Satsuma! Once again...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.022",
+  "sig": "b2383160b72aac7ced50",
+  "en": "%p007I can't let Choshu force its way through.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.023",
+  "sig": "e5a3de979a82f97bf473",
+  "en": "%p021We have to fall back. Kawakami,\nI leave Lord Kunishi in your hands!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.024",
+  "sig": "7eeb78bdc63a048045d4",
+  "en": "%p009Understood!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.025",
+  "sig": "6cb6aafc06489208b510",
+  "en": "%p009Kijima!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.026",
+  "sig": "5157a19149be6c42a48c",
+  "en": "%p021Heh heh... This doesn't look good.\nIt's up to you now, Kawakami.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.027",
+  "sig": "512731f785d3f1303752",
+  "en": "%p009What are you going to do?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.028",
+  "sig": "832b2d591d8dc2629521",
+  "en": "%p021I'm the captain of the Yugekitai.\nI'll get one blow in before I go to hell!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.029",
+  "sig": "052bd70f53f552f023ec",
+  "en": "%p064Kijima!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.030",
+  "sig": "a12235d042386e744fda",
+  "en": "%p009We've lost! Let's return to Choshu!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.031",
+  "sig": "e8356743f4f16eaefc6d",
+  "en": "%p064We have no choice. But we'll have\nto answer for invading the palace grounds.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.032",
+  "sig": "a330f49075338ea8864c",
+  "en": "%p009It won't be easy getting through here.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.033",
+  "sig": "1a71ff4ab43e74fb1349",
+  "en": "%p009The shogunate's forces are pulling back.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.034",
+  "sig": "be1a8f87aee00b78a27e",
+  "en": "%p006Oh, hell! I've had enough of this stupidity.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.035",
+  "sig": "9e557676f2b65d186840",
+  "en": "%p009Takasugi.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.036",
+  "sig": "38cdb9709dad075dd26c",
+  "en": "%p006The conservatives ordered seppuku for Kunishi\nand the others, then bowed to the shogunate!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.037",
+  "sig": "cf3610c8ca7033489e7a",
+  "en": "%p006I wanted to feign remorse while we built\nup our forces. Now that's gone to hell!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.038",
+  "sig": "b2f82dca493777a5cbc7",
+  "en": "%p006That's why the shogunate\nthinks it can walk all over us.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.039",
+  "sig": "fe34a563f29650848918",
+  "en": "%p006Just you wait! I'll wake\nthe whole damn world up!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.040",
+  "sig": "4c13767326a08a10bf68",
+  "en": "%p265It looks like they're ready\non the Okubo coast, too.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.041",
+  "sig": "85982cef83c4159ae5d7",
+  "en": "%p009I see.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.042",
+  "sig": "d87dfce43e8426c2839a",
+  "en": "%p009I hope Yamagata and his men can pull it off...",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.043",
+  "sig": "050adfa650671bb7d2de",
+  "en": "%p265At last, our counterattack! Let's give\nthe shogunate a real shock this time.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.044",
+  "sig": "216cb41d6e9bde81d3a8",
+  "en": "%p009It's begun. Let's go!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.045",
+  "sig": "3fc0a0ae19cff265dd3f",
+  "en": "%p091We're safe now, men! Join up with our forces!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.046",
+  "sig": "8379ae4d0410ba990b7f",
+  "en": "%p091N-Not here, too!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.047",
+  "sig": "876be9e520178db81920",
+  "en": "%p091From behind as well?!",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.048",
+  "sig": "df9eb91caa452726d22e",
+  "en": "%p009Your luck ran out.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.049",
+  "sig": "a78862c9d87f3cfe0b14",
+  "en": "%p022Whew... I'll leave this to you, then.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.050",
+  "sig": "c796c84a5a20518bba57",
+  "en": "%p022We've won.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.051",
+  "sig": "874aea4c72f263181260",
+  "en": "%p009This is just the beginning.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.052",
+  "sig": "fda7ad63f133053e1efd",
+  "en": "%p022You're right. There's no\nturning back now, is there?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.053",
+  "sig": "83cebe9745630d77125a",
+  "en": "%p009There's no need to turn back.\nLet's press on into a new age.",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.054",
+  "sig": "bcd857de94ed15cdb9bc",
+  "en": "%p022Can we really do that?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.055",
+  "sig": "7c3b2e21619d853d89fa",
+  "en": "%p009If we don't believe we can, who will?",
+  "status": "reviewed"
+ },
+ {
+  "id": "D1309.056",
+  "sig": "7ad4a85cfbb7655726dc",
+  "en": "%p022Hmm... I suppose you're right...",
+  "status": "reviewed"
+ }
+]
