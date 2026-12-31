@@ -15,7 +15,7 @@ import speakers,estate,boards,summary_ui
 import arts,legend_menu,mode_labels,trials,mode_results,banners
 import captions,archive_extras,event_art,event_names,extra_labels,legacy_ui
 import demo_panels,noto
-VERSION='0.1.55'
+VERSION='0.8.0'
 OUTPUT=ROOT/'work/output'/f'Fuuun-Bakumatsuden-EN-{VERSION}.iso'
 def sha(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()

@@ -1,5 +1,13 @@
 # English patch changelog
 
+## 0.8.0 · First public English patch
+
+- Added a full xdelta patch for the original Japanese PS2 ISO (SLPM-65813 v1.04) and support for Retro Trans Automatic.
+- Includes Story, Legends, training, menus, briefings, biographies, equipment, movie subtitles and the proportional Noto Sans layout from 0.1.55.
+- The English disc and patch bytes match 0.1.55. No previous public version is required.
+- ISO SHA-256 `ce0321ebc222580d0454bc6342bc74252008522e922420ab5dfd73cd2f10ee1a`
+- Patch SHA-256 `d2f74f4b7ec2b908770453e9d886f2b25ba090d393cd05324aaf299208d0d310`
+
 ## Repository setup
 
 - Added contributor and build instructions, credited pow as project lead and linked the Retro Trans Discord. The game build remains at 0.1.55.
